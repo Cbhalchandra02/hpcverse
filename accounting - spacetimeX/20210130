@@ -1,0 +1,30 @@
+01/30/2021 08:52:09;Q;59896.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 08:52:50;Q;59897.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:19:26;Q;59898.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:20:09;Q;59899.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:49:09;Q;59901.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:49:16;Q;59902.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:49:22;Q;59903.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:49:27;Q;59904.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:49:31;Q;59905.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:49:35;Q;59906.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:49:40;Q;59907.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:49:45;Q;59908.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:49:49;Q;59909.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:49:53;Q;59910.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 10:58:00;Q;59911.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:04:38;Q;59912.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:11:18;Q;59913.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:11:24;Q;59914.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:11:29;Q;59915.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:11:34;Q;59916.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:11:39;Q;59917.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:11:43;Q;59918.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:11:48;Q;59919.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:11:52;Q;59920.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:11:57;Q;59921.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:12:03;Q;59922.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 11:19:11;Q;59923.hn1.corona2.iitb.ac.in;queue=workq
+01/30/2021 15:18:42;D;59774.hn1.corona2.iitb.ac.in;requestor=admin@login01
+01/30/2021 17:21:19;R;59840.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=syn-re-top-cyp-high-mod1b queue=workq ctime=1611897566 qtime=1611897566 etime=1611897566 start=1611897566 exec_host=cn024/0*24 exec_vnode=(cn024:ncpus=24) Resource_List.mpiprocs=24 Resource_List.ncpus=24 Resource_List.nodect=1 Resource_List.nodes=1:ppn=24 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=24:mpiprocs=24 Resource_List.walltime=144:00:00 session=26527 end=1612007479 Exit_status=-20 run_count=1
+01/30/2021 17:21:19;R;59840.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=syn-re-top-cyp-high-mod1b queue=workq ctime=1611897566 qtime=1611897566 etime=1611897566 start=1611897566 exec_host=cn024/0*24 exec_vnode=(cn024:ncpus=24) Resource_List.mpiprocs=24 Resource_List.ncpus=24 Resource_List.nodect=1 Resource_List.nodes=1:ppn=24 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=24:mpiprocs=24 Resource_List.walltime=144:00:00 session=26527 end=1612007479 run_count=1

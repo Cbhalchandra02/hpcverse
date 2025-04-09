@@ -1,0 +1,150 @@
+12/05/2020 00:11:59;Q;59762.hn1.corona2.iitb.ac.in;queue=workq
+12/05/2020 00:11:59;S;59762.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon59 queue=workq ctime=1607107319 qtime=1607107319 etime=1607107319 start=1607107319 exec_host=cn024/2*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 00:12:00;E;59762.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon59 queue=workq ctime=1607107319 qtime=1607107319 etime=1607107319 start=1607107319 exec_host=cn024/2*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=12184 end=1607107320 Exit_status=0 resources_used.cpupercent=0 resources_used.cput=00:00:00 resources_used.mem=0kb resources_used.ncpus=8 resources_used.vmem=0kb resources_used.walltime=00:00:01 run_count=1
+12/05/2020 00:12:04;Q;59763.hn1.corona2.iitb.ac.in;queue=workq
+12/05/2020 00:12:04;S;59763.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon60 queue=workq ctime=1607107324 qtime=1607107324 etime=1607107324 start=1607107324 exec_host=cn024/2*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 00:12:06;E;59763.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon60 queue=workq ctime=1607107324 qtime=1607107324 etime=1607107324 start=1607107324 exec_host=cn024/2*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=12248 end=1607107326 Exit_status=0 resources_used.cpupercent=0 resources_used.cput=00:00:00 resources_used.mem=0kb resources_used.ncpus=8 resources_used.vmem=0kb resources_used.walltime=00:00:01 run_count=1
+12/05/2020 00:12:07;Q;59764.hn1.corona2.iitb.ac.in;queue=workq
+12/05/2020 00:12:07;S;59764.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon61 queue=workq ctime=1607107327 qtime=1607107327 etime=1607107327 start=1607107327 exec_host=cn024/2*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 00:12:24;E;59764.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon61 queue=workq ctime=1607107327 qtime=1607107327 etime=1607107327 start=1607107327 exec_host=cn024/2*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=12325 end=1607107344 Exit_status=0 resources_used.cpupercent=690 resources_used.cput=00:01:50 resources_used.mem=1219648kb resources_used.ncpus=8 resources_used.vmem=17972808kb resources_used.walltime=00:00:16 run_count=1
+12/05/2020 00:15:06;Q;59765.hn1.corona2.iitb.ac.in;queue=workq
+12/05/2020 00:15:06;S;59765.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon59 queue=workq ctime=1607107505 qtime=1607107506 etime=1607107506 start=1607107506 exec_host=cn024/2*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 00:15:11;Q;59766.hn1.corona2.iitb.ac.in;queue=workq
+12/05/2020 00:15:11;S;59766.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon60 queue=workq ctime=1607107511 qtime=1607107511 etime=1607107511 start=1607107511 exec_host=cn025/0*8 exec_vnode=(cn025:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 00:20:49;E;59765.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon59 queue=workq ctime=1607107505 qtime=1607107506 etime=1607107506 start=1607107506 exec_host=cn024/2*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=13171 end=1607107849 Exit_status=0 resources_used.cpupercent=724 resources_used.cput=00:41:46 resources_used.mem=1432308kb resources_used.ncpus=8 resources_used.vmem=17974408kb resources_used.walltime=00:05:43 run_count=1
+12/05/2020 00:26:34;E;59766.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon60 queue=workq ctime=1607107511 qtime=1607107511 etime=1607107511 start=1607107511 exec_host=cn025/0*8 exec_vnode=(cn025:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=31728 end=1607108194 Exit_status=0 resources_used.cpupercent=745 resources_used.cput=01:25:20 resources_used.mem=593184kb resources_used.ncpus=8 resources_used.vmem=17975268kb resources_used.walltime=00:11:25 run_count=1
+12/05/2020 00:36:43;Q;59767.hn1.corona2.iitb.ac.in;queue=workq
+12/05/2020 00:36:43;S;59767.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon62 queue=workq ctime=1607108802 qtime=1607108803 etime=1607108803 start=1607108803 exec_host=cn024/2*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 01:25:42;E;59731.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=r-1 queue=workq ctime=1606662028 qtime=1606662028 etime=1606662028 start=1607074797 exec_host=cn022/0*8 exec_vnode=(cn022:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=5060 end=1607111742 Exit_status=0 resources_used.cpupercent=198 resources_used.cput=20:30:06 resources_used.mem=873764kb resources_used.ncpus=8 resources_used.vmem=17589756kb resources_used.walltime=10:15:45 run_count=1
+12/05/2020 03:35:30;E;59759.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon55 queue=workq ctime=1607105874 qtime=1607105874 etime=1607105874 start=1607105874 exec_host=cn022/2*8 exec_vnode=(cn022:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=11080 end=1607119530 Exit_status=0 resources_used.cpupercent=800 resources_used.cput=30:12:26 resources_used.mem=4887452kb resources_used.ncpus=8 resources_used.vmem=18034300kb resources_used.walltime=03:47:36 run_count=1
+12/05/2020 06:12:48;E;59742.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=hypo1_0412 queue=workq ctime=1607072997 qtime=1607072997 etime=1607072997 start=1607084827 exec_host=cn017/0*8 exec_vnode=(cn017:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=16622 end=1607128968 Exit_status=0 resources_used.cpupercent=1940 resources_used.cput=237:56:55 resources_used.mem=6936668kb resources_used.ncpus=8 resources_used.vmem=15126960kb resources_used.walltime=12:15:39 run_count=2
+12/05/2020 06:45:26;R;59760.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon56 queue=workq ctime=1607105877 qtime=1607105877 etime=1607105877 start=1607105877 exec_host=cn024/0*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=5988 end=1607130926 Exit_status=-20 run_count=1
+12/05/2020 06:45:26;R;59760.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon56 queue=workq ctime=1607105877 qtime=1607105877 etime=1607105877 start=1607105877 exec_host=cn024/0*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=5988 end=1607130926 run_count=1
+12/05/2020 06:45:26;R;59761.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon57 queue=workq ctime=1607105883 qtime=1607105883 etime=1607105883 start=1607105883 exec_host=cn024/1*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=6092 end=1607130926 Exit_status=-20 run_count=1
+12/05/2020 06:45:26;R;59761.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon57 queue=workq ctime=1607105883 qtime=1607105883 etime=1607105883 start=1607105883 exec_host=cn024/1*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=6092 end=1607130926 run_count=1
+12/05/2020 06:45:26;R;59767.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon62 queue=workq ctime=1607108802 qtime=1607108803 etime=1607108803 start=1607108803 exec_host=cn024/2*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=19559 end=1607130926 Exit_status=-20 run_count=1
+12/05/2020 06:45:26;R;59767.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon62 queue=workq ctime=1607108802 qtime=1607108803 etime=1607108803 start=1607108803 exec_host=cn024/2*8 exec_vnode=(cn024:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=19559 end=1607130926 run_count=1
+12/05/2020 06:45:26;S;59761.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon57 queue=workq ctime=1607105883 qtime=1607105883 etime=1607105883 start=1607130926 exec_host=cn022/0*8 exec_vnode=(cn022:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 06:45:26;S;59767.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon62 queue=workq ctime=1607108802 qtime=1607108803 etime=1607108803 start=1607130926 exec_host=cn022/2*8 exec_vnode=(cn022:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 06:45:27;S;59760.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon56 queue=workq ctime=1607105877 qtime=1607105877 etime=1607105877 start=1607130927 exec_host=cn017/0*8 exec_vnode=(cn017:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 07:19:37;E;59749.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon54 queue=workq ctime=1607102247 qtime=1607102247 etime=1607102247 start=1607102247 exec_host=cn017/1*8 exec_vnode=(cn017:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=28100 end=1607132977 Exit_status=0 resources_used.cpupercent=799 resources_used.cput=35:00:25 resources_used.mem=12103560kb resources_used.ncpus=8 resources_used.vmem=17976376kb resources_used.walltime=08:32:07 run_count=1
+12/05/2020 11:24:05;Q;59768.hn1.corona2.iitb.ac.in;queue=workq
+12/05/2020 11:24:05;S;59768.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=hypo_0512 queue=workq ctime=1607147645 qtime=1607147645 etime=1607147645 start=1607147645 exec_host=cn017/1*8 exec_vnode=(cn017:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 11:24:57;Q;59769.hn1.corona2.iitb.ac.in;queue=workq
+12/05/2020 11:24:58;S;59769.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=hypo1_ircf queue=workq ctime=1607147697 qtime=1607147697 etime=1607147697 start=1607147698 exec_host=cn025/0*8 exec_vnode=(cn025:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 11:25:31;Q;59770.hn1.corona2.iitb.ac.in;queue=workq
+12/05/2020 11:25:31;S;59770.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=hypo1_ircr queue=workq ctime=1607147731 qtime=1607147731 etime=1607147731 start=1607147731 exec_host=cn025/1*8 exec_vnode=(cn025:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 11:29:01;D;59741.hn1.corona2.iitb.ac.in;requestor=admin@login01
+12/05/2020 11:29:26;E;59741.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=hypo_0412 queue=workq ctime=1607072358 qtime=1607072358 etime=1607072358 start=1607084827 exec_host=cn016/2*8 exec_vnode=(cn016:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=17391 end=1607147966 Exit_status=143 resources_used.cpupercent=800 resources_used.cput=135:36:03 resources_used.mem=7038988kb resources_used.ncpus=8 resources_used.vmem=15130536kb resources_used.walltime=17:32:08 run_count=2
+12/05/2020 11:47:43;Q;59771.hn1.corona2.iitb.ac.in;queue=workq
+12/05/2020 11:47:44;S;59771.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=oats_0512 queue=workq ctime=1607149063 qtime=1607149063 etime=1607149063 start=1607149064 exec_host=cn016/2*8 exec_vnode=(cn016:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 12:37:38;Q;59772.hn1.corona2.iitb.ac.in;queue=workq
+12/05/2020 12:37:39;S;59772.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon63 queue=workq ctime=1607152058 qtime=1607152058 etime=1607152058 start=1607152059 exec_host=cn025/2*8 exec_vnode=(cn025:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 
+12/05/2020 13:06:30;R;59748.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon53 queue=workq ctime=1607097979 qtime=1607097979 etime=1607097979 start=1607097979 exec_host=cn013/0*8 exec_vnode=(cn013:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=6883 end=1607153790 Exit_status=-20 run_count=1
+12/05/2020 13:06:30;R;59748.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=argon53 queue=workq ctime=1607097979 qtime=1607097979 etime=1607097979 start=1607097979 exec_host=cn013/0*8 exec_vnode=(cn013:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=6883 end=1607153790 run_count=1
+12/05/2020 13:06:30;R;59734.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=r-3 queue=workq ctime=1606663394 qtime=1606663394 etime=1606663394 start=1607100786 exec_host=cn013/1*8 exec_vnode=(cn013:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=18902 end=1607153790 Exit_status=-20 run_count=2
+12/05/2020 13:06:30;R;59734.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=r-3 queue=workq ctime=1606663394 qtime=1606663394 etime=1606663394 start=1607100786 exec_host=cn013/1*8 exec_vnode=(cn013:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=18902 end=1607153790 run_count=2
+12/05/2020 13:06:30;R;59735.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=r-4 queue=workq ctime=1606666087 qtime=1606666088 etime=1606666088 start=1607100786 exec_host=cn013/2*8 exec_vnode=(cn013:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=18903 end=1607153790 Exit_status=-20 run_count=2
+12/05/2020 13:06:30;R;59735.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=r-4 queue=workq ctime=1606666087 qtime=1606666088 etime=1606666088 start=1607100786 exec_host=cn013/2*8 exec_vnode=(cn013:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 session=18903 end=1607153790 run_count=2
+12/05/2020 13:09:15;D;59483.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:15;D;59484.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59485.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59518.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59552.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59554.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59564.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59570.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59578.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59581.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59584.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59585.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59602.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59603.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59604.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59605.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59606.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59619.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59620.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59621.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:16;D;59626.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59628.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59629.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59638.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59640.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59642.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59643.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59644.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59648.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59649.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59650.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59651.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59652.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59653.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59654.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59655.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59658.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59659.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:17;D;59660.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59661.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59662.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59663.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59665.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59666.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59667.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59668.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59669.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59672.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59674.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59675.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59676.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59677.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59679.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59680.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59681.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59682.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59683.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:18;D;59684.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59685.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59702.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59703.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59704.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59705.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59706.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59707.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59708.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59709.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59710.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59711.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59712.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59713.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59714.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59715.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59716.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59718.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59719.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:19;D;59720.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59721.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59722.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59723.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59724.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59725.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59726.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59727.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59728.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59729.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59730.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59732.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59734.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59735.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59746.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59747.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59748.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59753.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59760.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:20;D;59761.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:21;D;59767.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:21;D;59768.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:21;D;59769.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:21;D;59770.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:21;D;59771.hn1.corona2.iitb.ac.in;requestor=root@hn1
+12/05/2020 13:09:21;D;59772.hn1.corona2.iitb.ac.in;requestor=root@hn1

@@ -1,0 +1,91 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main Heading */
+h1 {
+    color: #4CAF50;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Subheadings */
+h2, h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+table, th, td {
+    border: 1px solid #ddd;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Responsive Container for All Charts */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px; /* Add spacing between sections */
+}
+
+/* Flexbox for Side-by-Side Charts */
+.qstat-charts, .usage-charts {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px; /* Add spacing between charts */
+}
+
+/* Individual Chart Container */
+.chart-container {
+    margin-bottom: 30px;
+}
+
+/* Chart Styles */
+.qstat-chart {
+    height: 400px;
+}
+
+/* Specific Widths for Charts */
+.chart-40 {
+    flex: 0 0 40%; /* Flexible width: 40% */
+}
+.chart-60 {
+    flex: 0 0 60%; /* Flexible width: 60% */
+}
+.chart-33 {
+    flex: 0 0 33.3%; /* Flexible width: 33.3% */
+}
+
+/* Canvas Styling */
+canvas {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive Adjustments for Smaller Screens */
+@media screen and (max-width: 768px) {
+    .qstat-charts, .usage-charts {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .chart-40, .chart-60, .chart-33 {
+        flex: 0 0 100%; /* Full width on smaller screens */
+    }
+}

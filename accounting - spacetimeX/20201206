@@ -1,0 +1,2 @@
+12/06/2020 16:45:31;Q;59773.hn1.corona2.iitb.ac.in;queue=workq
+12/06/2020 16:45:31;S;59773.hn1.corona2.iitb.ac.in;user=admin group=admin project=_pbs_project_default jobname=t7 queue=workq ctime=1607253331 qtime=1607253331 etime=1607253331 start=1607253331 exec_host=cn010/0*8 exec_vnode=(cn010:ncpus=8) Resource_List.mpiprocs=8 Resource_List.ncpus=8 Resource_List.nodect=1 Resource_List.nodes=1:ppn=8 Resource_List.place=scatter Resource_List.pmem=5120mb Resource_List.select=1:ncpus=8:mpiprocs=8 Resource_List.walltime=100:00:00 resource_assigned.ncpus=8 

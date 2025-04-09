@@ -1,0 +1,10 @@
+Queue	Que	Run	Hld	Tot
+----------------------------
+little	1	31	0	32
+little_1tb	0	29	0	29
+regular	102	14	0	116
+small	311	95	0	406
+himem	3	2	0	5
+devel	2	1	0	3
+gpuq	32	53	0	85
+gputest	0	0	0	0

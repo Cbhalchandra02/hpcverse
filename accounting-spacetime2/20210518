@@ -1,0 +1,1353 @@
+05/18/2021 21:23:11;D;63993.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;67942.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;183844.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;206451.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;206456.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;214064.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;215435.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;239473.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;355128.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;442702.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;452068.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;490163.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;491532.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;491534.sdb;requestor=root@sdb
+05/18/2021 21:23:11;D;491705.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;491707.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;491708.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;491709.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;491711.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;491712.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;707093.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;707107.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;707109.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;732199.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;732201.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;732328.sdb;requestor=root@sdb
+05/18/2021 21:23:12;D;732330.sdb;requestor=root@sdb
+05/18/2021 21:23:13;D;736784.sdb;requestor=root@sdb
+05/18/2021 21:23:13;D;742886.sdb;requestor=root@sdb
+05/18/2021 21:23:13;D;753093.sdb;requestor=root@sdb
+05/18/2021 21:23:13;D;753683.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;757079.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;757082.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;759073.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;759183.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;759208.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;759913.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;759919.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;759961.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;760021.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;760038.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;760189.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;760212.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;760317.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;760477.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;760850.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;760858.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;760877.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;760929.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;761027.sdb;requestor=root@sdb
+05/18/2021 21:23:14;D;761042.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;762985.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;763324.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;763329.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;763334.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;763786.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;763794.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;763811.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;763815.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;763845.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;763853.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;763859.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;765255.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;765810.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;765811.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767558.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767560.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767561.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767562.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767564.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767565.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767566.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767568.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767569.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767571.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767614.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767815.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;767831.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;768216.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;768221.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;768226.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;768231.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;768235.sdb;requestor=root@sdb
+05/18/2021 21:23:15;D;768476.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;768979.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;768994.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;768998.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;769001.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;769867.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;769871.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;772199.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;772203.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;772271.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;775739.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;775741.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;775751.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;775753.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;775756.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;775758.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;775762.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776050.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776052.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776103.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776546.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776558.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776566.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776572.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776581.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776588.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776598.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776605.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776616.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776627.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776730.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776897.sdb;requestor=root@sdb
+05/18/2021 21:23:16;D;776912.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;776914.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;776932.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;776941.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;776945.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;776995.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;777279.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;777374.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;777400.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;777430.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;777447.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;777449.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;777488.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;777653.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;777671.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;777672.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;778067.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;778072.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;778076.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;778081.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;778163.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;778296.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;778381.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;778438.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;778731.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;778852.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;778896.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779034.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779075.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779095.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779096.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779097.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779098.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779122.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779142.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779314.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779634.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779696.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779811.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;779994.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;780049.sdb;requestor=root@sdb
+05/18/2021 21:23:17;D;780081.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780123.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780129.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780139.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780148.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780240.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780251.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780341.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780432.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780465.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780764.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780939.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;780996.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;781025.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;781043.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;781298.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;781536.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;781542.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;781566.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;781609.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;781673.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;781690.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;781706.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;781766.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;782105.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;782358.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;782694.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;784226.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;784434.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;784982.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;785028.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;785904.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;785972.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;785974.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;786268.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;786464.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;786485.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;786582.sdb;requestor=root@sdb
+05/18/2021 21:23:18;D;786845.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787303.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787384.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787387.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787527.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787533.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787535.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787536.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787633.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787635.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787636.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787638.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787639.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787641.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787642.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787644.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787719.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787721.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787722.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787724.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787737.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787741.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787744.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787746.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787780.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787782.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787783.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787785.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787863.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787867.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;787901.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;788072.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;788110.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;789039.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;789044.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;789048.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;789051.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;789056.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;789059.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;789063.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;789068.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;789249.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;789302.sdb;requestor=root@sdb
+05/18/2021 21:23:19;D;789321.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;789493.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;789506.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;790144.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;790332.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;790831.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;790988.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;790997.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;791490.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;791494.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;791498.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;791606.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;792046.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;792068.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;792134.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;793342.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;793343.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;793603.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;793904.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;793915.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;794916.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;795161.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;796064.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;796066.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;796069.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;796076.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;796107.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;796127.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;796357.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;796705.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;796874.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;796879.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;796986.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;797081.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;797166.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;797989.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;797991.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;797993.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;797994.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;798093.sdb;requestor=root@sdb
+05/18/2021 21:23:20;D;799188.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799201.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799210.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799231.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799252.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799283.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799300.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799335.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799425.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799441.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799701.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799866.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799867.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799869.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799870.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799871.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799883.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799884.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799891.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799900.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799901.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799902.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799903.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799904.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;799925.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800007.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800013.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800022.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800048.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800100.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800199.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800204.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800239.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800252.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800304.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800460.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800467.sdb;requestor=root@sdb
+05/18/2021 21:23:21;D;800516.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;800815.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;800834.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;800872.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;800906.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;801098.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;801215.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;803013.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;803305.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;803335.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;803339.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;803342.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;803347.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;803355.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;803369.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;803428.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;803440.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;803543.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;804681.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;805026.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;805031.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;805524.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;805527.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;805531.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;805535.sdb;requestor=root@sdb
+05/18/2021 21:23:22;D;805539.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;806488.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;806494.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;807344.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;807463.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;807468.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;807478.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;807481.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;807486.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;807859.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;807863.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;807866.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;808025.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;808314.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;808371.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;808378.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;808496.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;808615.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;808621.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;808622.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;808623.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;808624.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;809081.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;809082.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;809083.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;809096.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;809329.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;809330.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;809353.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;809693.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;809929.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;809952.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;809975.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;810172.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;810177.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;810187.sdb;requestor=root@sdb
+05/18/2021 21:23:23;D;810868.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;810869.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;811913.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;811930.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;811939.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812066.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812094.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812156.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812194.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812204.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812207.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812241.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812258.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812276.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812357.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812379.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812774.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;812776.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;814042.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;814161.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;814232.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;814269.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;814583.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;814586.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;815553.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;815554.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;815558.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;815559.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;815563.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;816212.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;816691.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;817264.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;817588.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;817609.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;817626.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;817672.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;817716.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;818026.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;818039.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;818066.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;818067.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;818068.sdb;requestor=root@sdb
+05/18/2021 21:23:24;D;818081.sdb;requestor=root@sdb
+05/18/2021 21:23:25;D;818187.sdb;requestor=root@sdb
+05/18/2021 21:23:25;D;818188.sdb;requestor=root@sdb
+05/18/2021 21:23:25;D;818189.sdb;requestor=root@sdb
+05/18/2021 21:23:25;D;818190.sdb;requestor=root@sdb
+05/18/2021 21:23:25;D;818196.sdb;requestor=root@sdb
+05/18/2021 21:23:25;D;818198.sdb;requestor=root@sdb
+05/18/2021 21:23:25;D;818199.sdb;requestor=root@sdb
+05/18/2021 21:23:25;D;818200.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818255.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818257.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818258.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818259.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818260.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818261.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818263.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818264.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818266.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818269.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818270.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818272.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818273.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818274.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818275.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818276.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818277.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818278.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818279.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818280.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818282.sdb;requestor=root@sdb
+05/18/2021 21:23:26;D;818283.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;694844.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;703281.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;703792.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;704169.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;706202.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;706449.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;706538.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;706609.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;707000.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;707062.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;707090.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;707792.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;707793.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;708225.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;708226.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;708227.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;708228.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;708229.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;708230.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;711836.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;711838.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;717517.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;725366.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;731170.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;731202.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;731665.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;731666.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;731845.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;731857.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;731868.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;731888.sdb;requestor=root@sdb
+05/18/2021 21:23:38;D;731889.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;731902.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;732009.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;732013.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;732031.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;732338.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;732340.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;732343.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;732658.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;732758.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;732791.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;733145.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;733160.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;733602.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;733609.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;733611.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;734274.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;734485.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;734511.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;734701.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;735278.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;736777.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;736779.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;736780.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;736782.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;739729.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;739887.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;739941.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;739984.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;740201.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;740203.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;740245.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;740257.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;740409.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;740420.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;740963.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;742307.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;742310.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;742313.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;742325.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;742330.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;742343.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;742347.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;742351.sdb;requestor=root@sdb
+05/18/2021 21:23:39;D;744486.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;745034.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;745416.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;745524.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;746231.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;746237.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;746243.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;746248.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;749179.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;749212.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;749229.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;749492.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;749753.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;750004.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;750562.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;751330.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;752481.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;752496.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;752498.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;752500.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;752502.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;752835.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;752964.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;752967.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;752969.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;752973.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;753067.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;753072.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;753078.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;753084.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;753088.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;753934.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;754034.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;757332.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;757356.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;757409.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;757502.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;757557.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;758128.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;758443.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;758514.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;758563.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;758789.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;758791.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;758880.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;758968.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;759004.sdb;requestor=root@sdb
+05/18/2021 21:23:40;D;759009.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;759023.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;759028.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;759063.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;759067.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;759174.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;759354.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;759355.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;759425.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;759685.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;760083.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;760350.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;760492.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;760494.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;761924.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;761968.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;761996.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762025.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762046.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762066.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762094.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762126.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762186.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762202.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762236.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762384.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762436.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762437.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;762445.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;765157.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;767726.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;767800.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;767804.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;767812.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;767873.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;767954.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;768783.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;768791.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;768805.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;768850.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;768852.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;770478.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;770479.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;772245.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;772253.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;774108.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;774116.sdb;requestor=root@sdb
+05/18/2021 21:23:41;D;774117.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;774118.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;774119.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;774120.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;774121.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;774131.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;774145.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;778507.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;778687.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;778718.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;779598.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;779600.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;779602.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;779604.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;781071.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;781091.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;781169.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;781172.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;781174.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;781179.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;785582.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;785583.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;785644.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;785646.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;785648.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;786058.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;786139.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;787665.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;788295.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;788297.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;788302.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;790226.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;790904.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;790918.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;794001.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;794007.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;794664.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;794671.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;798112.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;798145.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;799748.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;799853.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;800557.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;800558.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;800559.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;800560.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;800561.sdb;requestor=root@sdb
+05/18/2021 21:23:42;D;800562.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800766.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800767.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800768.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800769.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800770.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800771.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800782.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800783.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800784.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800785.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800786.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800787.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800901.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800902.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800903.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800904.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;800905.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;803721.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;804303.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;804488.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805617.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805619.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805621.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805623.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805627.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805632.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805634.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805637.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805642.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805648.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805649.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805651.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805653.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805655.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805930.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805932.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;805935.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;806437.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;807710.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;808425.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;808441.sdb;requestor=root@sdb
+05/18/2021 21:23:43;D;808456.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;808469.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;808483.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;808716.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;808731.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;809090.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;809091.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;809093.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;809094.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;809095.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;809338.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;810407.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;811934.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;812083.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;813058.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;816013.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;816015.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;816043.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;816044.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818089.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818097.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818098.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818103.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818104.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818106.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818109.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818111.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818115.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818116.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818117.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818118.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818120.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818121.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818122.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818123.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818124.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818129.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818130.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818151.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818152.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818153.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818154.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818155.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818156.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818157.sdb;requestor=root@sdb
+05/18/2021 21:23:44;D;818158.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818159.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818160.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818161.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818162.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818163.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818164.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818165.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818166.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818167.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818168.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818169.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818170.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818172.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818173.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818174.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818175.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818176.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818186.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818203.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818206.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818207.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818208.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818209.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818210.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818211.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818212.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818213.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818214.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818215.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818216.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818217.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818218.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818219.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818220.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818221.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818222.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818223.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818224.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818225.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818226.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818227.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818228.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818229.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818230.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818231.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818232.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818233.sdb;requestor=root@sdb
+05/18/2021 21:23:45;D;818234.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818235.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818236.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818237.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818238.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818239.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818240.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818241.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818242.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818243.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818244.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818245.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818246.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818254.sdb;requestor=root@sdb
+05/18/2021 21:23:46;D;818268.sdb;requestor=root@sdb
+05/18/2021 22:07:41;Q;818884.sdb;queue=regular
+05/18/2021 22:07:41;Q;818885.sdb;queue=regular
+05/18/2021 22:07:41;Q;818886.sdb;queue=regular
+05/18/2021 22:07:41;Q;818887.sdb;queue=regular
+05/18/2021 22:07:41;Q;818888.sdb;queue=regular
+05/18/2021 22:07:41;Q;818889.sdb;queue=regular
+05/18/2021 22:07:41;Q;818890.sdb;queue=regular
+05/18/2021 22:07:41;Q;818891.sdb;queue=regular
+05/18/2021 22:08:06;Q;818897.sdb;queue=small
+05/18/2021 22:08:06;Q;818898.sdb;queue=small
+05/18/2021 22:08:07;Q;818899.sdb;queue=small
+05/18/2021 22:08:07;Q;818900.sdb;queue=small
+05/18/2021 22:08:07;Q;818901.sdb;queue=small
+05/18/2021 22:08:07;Q;818902.sdb;queue=small
+05/18/2021 22:08:07;Q;818903.sdb;queue=regular
+05/18/2021 22:08:07;Q;818904.sdb;queue=regular
+05/18/2021 22:08:07;Q;818905.sdb;queue=small
+05/18/2021 22:08:07;Q;818906.sdb;queue=small
+05/18/2021 22:08:07;Q;818907.sdb;queue=small
+05/18/2021 22:08:08;Q;818908.sdb;queue=small
+05/18/2021 22:08:08;Q;818909.sdb;queue=small
+05/18/2021 22:08:08;Q;818910.sdb;queue=small
+05/18/2021 22:08:08;Q;818911.sdb;queue=small
+05/18/2021 22:08:08;Q;818912.sdb;queue=small
+05/18/2021 22:08:08;Q;818913.sdb;queue=small
+05/18/2021 22:18:08;S;818884.sdb;user=harishpvv group=MatSim project=_pbs_project_default jobname=inter1 queue=regular ctime=1621355861 qtime=1621355861 etime=1621355861 start=1621356488 exec_host=mom1/0*40+mom1/1*40 exec_vnode=(iitb-xc50_148:ncpus=40)+(iitb-xc50_152:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:18:08;S;818885.sdb;user=harishpvv group=MatSim project=_pbs_project_default jobname=inter1 queue=regular ctime=1621355861 qtime=1621355861 etime=1621355861 start=1621356488 exec_host=mom2/0*40+mom2/1*40 exec_vnode=(iitb-xc50_172:ncpus=40)+(iitb-xc50_82:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:18:08;S;818886.sdb;user=harishpvv group=MatSim project=_pbs_project_default jobname=inter2 queue=regular ctime=1621355861 qtime=1621355861 etime=1621355861 start=1621356488 exec_host=mom1/2*40+mom1/3*40 exec_vnode=(iitb-xc50_84:ncpus=40)+(iitb-xc50_83:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:18:08;S;818887.sdb;user=harishpvv group=MatSim project=_pbs_project_default jobname=inter2 queue=regular ctime=1621355861 qtime=1621355861 etime=1621355861 start=1621356488 exec_host=mom2/2*40+mom2/3*40 exec_vnode=(iitb-xc50_85:ncpus=40)+(iitb-xc50_86:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:18:08;S;818903.sdb;user=sohammujumdar group=HPSML project=_pbs_project_default jobname=regular_72 queue=regular ctime=1621355887 qtime=1621355887 etime=1621355887 start=1621356488 exec_host=mom1/4*40+mom1/5*40 exec_vnode=(iitb-xc50_87:ncpus=40)+(iitb-xc50_89:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:18:08;S;818904.sdb;user=sohammujumdar group=HPSML project=_pbs_project_default jobname=regular_73 queue=regular ctime=1621355887 qtime=1621355887 etime=1621355887 start=1621356488 exec_host=mom2/4*40+mom2/5*40 exec_vnode=(iitb-xc50_90:ncpus=40)+(iitb-xc50_91:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:18:08;S;818897.sdb;user=sohammujumdar group=HPSML project=_pbs_project_default jobname=small_35 queue=small ctime=1621355886 qtime=1621355886 etime=1621355886 start=1621356488 exec_host=mom2/6*40 exec_vnode=(iitb-xc50_124:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818900.sdb;user=sohammujumdar group=HPSML project=_pbs_project_default jobname=small_38 queue=small ctime=1621355887 qtime=1621355887 etime=1621355887 start=1621356488 exec_host=mom2/7*40 exec_vnode=(iitb-xc50_69:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818905.sdb;user=shravan.godse group=HPSML project=_pbs_project_default jobname=small_140 queue=small ctime=1621355887 qtime=1621355887 etime=1621355887 start=1621356488 exec_host=mom2/8*40 exec_vnode=(iitb-xc50_71:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818907.sdb;user=30003986 group=HPSML project=_pbs_project_default jobname=small_70 queue=small ctime=1621355887 qtime=1621355887 etime=1621355887 start=1621356488 exec_host=mom2/9*40 exec_vnode=(iitb-xc50_73:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818909.sdb;user=amey2618 group=MatSim project=_pbs_project_default jobname=small_23 queue=small ctime=1621355888 qtime=1621355888 etime=1621355888 start=1621356488 exec_host=mom2/10*40 exec_vnode=(iitb-xc50_80:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818898.sdb;user=sohammujumdar group=HPSML project=_pbs_project_default jobname=small_36 queue=small ctime=1621355886 qtime=1621355886 etime=1621355886 start=1621356488 exec_host=mom1/6*40 exec_vnode=(iitb-xc50_72:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818899.sdb;user=sohammujumdar group=HPSML project=_pbs_project_default jobname=small_37 queue=small ctime=1621355887 qtime=1621355887 etime=1621355887 start=1621356488 exec_host=mom1/7*40 exec_vnode=(iitb-xc50_68:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818901.sdb;user=sohammujumdar group=HPSML project=_pbs_project_default jobname=small_39 queue=small ctime=1621355887 qtime=1621355887 etime=1621355887 start=1621356488 exec_host=mom1/8*40 exec_vnode=(iitb-xc50_70:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818906.sdb;user=30003986 group=HPSML project=_pbs_project_default jobname=small_69 queue=small ctime=1621355887 qtime=1621355887 etime=1621355887 start=1621356488 exec_host=mom1/9*40 exec_vnode=(iitb-xc50_74:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818908.sdb;user=amey2618 group=MatSim project=_pbs_project_default jobname=small_22 queue=small ctime=1621355888 qtime=1621355888 etime=1621355888 start=1621356488 exec_host=mom1/10*40 exec_vnode=(iitb-xc50_75:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818910.sdb;user=amey2618 group=MatSim project=_pbs_project_default jobname=small_24 queue=small ctime=1621355888 qtime=1621355888 etime=1621355888 start=1621356488 exec_host=mom1/11*40 exec_vnode=(iitb-xc50_81:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818912.sdb;user=amey2618 group=MatSim project=_pbs_project_default jobname=small_26 queue=small ctime=1621355888 qtime=1621355888 etime=1621355888 start=1621356488 exec_host=mom1/12*40 exec_vnode=(iitb-xc50_184:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:18:08;S;818911.sdb;user=amey2618 group=MatSim project=_pbs_project_default jobname=small_25 queue=small ctime=1621355888 qtime=1621355888 etime=1621355888 start=1621356488 exec_host=mom2/11*40 exec_vnode=(iitb-xc50_182:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:19:11;Q;818980.sdb;queue=gpuq
+05/18/2021 22:19:11;S;818980.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=HGY_scf queue=gpuq ctime=1621356551 qtime=1621356551 etime=1621356551 start=1621356551 exec_host=mom2/12*18 exec_vnode=(iitb-xc50_30:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=True:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 22:20:22;Q;818988.sdb;queue=gpuq
+05/18/2021 22:20:22;S;818988.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=hgy_hse_24 queue=gpuq ctime=1621356622 qtime=1621356622 etime=1621356622 start=1621356622 exec_host=mom1/13*18 exec_vnode=(iitb-xc50_2:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=True:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 22:22:54;Q;819005.sdb;queue=regular
+05/18/2021 22:22:54;S;819005.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=5H_vdw queue=regular ctime=1621356774 qtime=1621356774 etime=1621356774 start=1621356774 exec_host=mom2/13*40+mom2/14*40 exec_vnode=(iitb-xc50_92:ncpus=40)+(iitb-xc50_93:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:23:13;Q;819008.sdb;queue=regular
+05/18/2021 22:23:13;S;819008.sdb;user=a_jain group=MatSim project=_pbs_project_default jobname=regular_0 queue=regular ctime=1621356793 qtime=1621356793 etime=1621356793 start=1621356793 exec_host=mom1/14*40+mom1/15*40+mom1/16*40+mom1/17*40 exec_vnode=(iitb-xc50_94:ncpus=40)+(iitb-xc50_95:ncpus=40)+(iitb-xc50_116:ncpus=40)+(iitb-xc50_100:ncpus=40) Resource_List.ncpus=160 Resource_List.nodect=4 Resource_List.place=scatter Resource_List.select=4:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=805306368kb resource_assigned.ncpus=160 
+05/18/2021 22:23:31;Q;819010.sdb;queue=regular
+05/18/2021 22:23:31;S;819010.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=3H_vdw queue=regular ctime=1621356811 qtime=1621356811 etime=1621356811 start=1621356811 exec_host=mom2/15*40+mom2/16*40 exec_vnode=(iitb-xc50_102:ncpus=40)+(iitb-xc50_101:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:23:57;Q;819014.sdb;queue=regular
+05/18/2021 22:23:57;S;819014.sdb;user=a_jain group=MatSim project=_pbs_project_default jobname=regular_1 queue=regular ctime=1621356837 qtime=1621356837 etime=1621356837 start=1621356837 exec_host=mom1/18*40+mom1/19*40+mom1/20*40+mom1/21*40 exec_vnode=(iitb-xc50_103:ncpus=40)+(iitb-xc50_104:ncpus=40)+(iitb-xc50_105:ncpus=40)+(iitb-xc50_106:ncpus=40) Resource_List.ncpus=160 Resource_List.nodect=4 Resource_List.place=scatter Resource_List.select=4:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=805306368kb resource_assigned.ncpus=160 
+05/18/2021 22:24:02;Q;819015.sdb;queue=regular
+05/18/2021 22:24:02;Q;819016.sdb;queue=regular
+05/18/2021 22:24:02;Q;819017.sdb;queue=regular
+05/18/2021 22:24:02;Q;819018.sdb;queue=small
+05/18/2021 22:24:02;Q;819019.sdb;queue=small
+05/18/2021 22:24:02;S;819015.sdb;user=sundheep.rk group=MatSim project=_pbs_project_default jobname=regular_32 queue=regular ctime=1621356842 qtime=1621356842 etime=1621356842 start=1621356842 exec_host=mom2/17*40+mom2/18*40 exec_vnode=(iitb-xc50_112:ncpus=40)+(iitb-xc50_127:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:24:02;S;819016.sdb;user=sundheep.rk group=MatSim project=_pbs_project_default jobname=regular_33 queue=regular ctime=1621356842 qtime=1621356842 etime=1621356842 start=1621356842 exec_host=mom1/22*40+mom1/23*40 exec_vnode=(iitb-xc50_113:ncpus=40)+(iitb-xc50_107:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:24:02;Q;819020.sdb;queue=small
+05/18/2021 22:24:02;Q;819021.sdb;queue=small
+05/18/2021 22:24:02;S;819017.sdb;user=sundheep.rk group=MatSim project=_pbs_project_default jobname=regular_34 queue=regular ctime=1621356842 qtime=1621356842 etime=1621356842 start=1621356842 exec_host=mom2/19*40+mom2/20*40 exec_vnode=(iitb-xc50_115:ncpus=40)+(iitb-xc50_114:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:24:02;S;819018.sdb;user=sundheep.rk group=MatSim project=_pbs_project_default jobname=small_25 queue=small ctime=1621356842 qtime=1621356842 etime=1621356842 start=1621356842 exec_host=mom1/24*40 exec_vnode=(iitb-xc50_185:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:24:02;S;819019.sdb;user=sundheep.rk group=MatSim project=_pbs_project_default jobname=small_26 queue=small ctime=1621356842 qtime=1621356842 etime=1621356842 start=1621356842 exec_host=mom2/21*40 exec_vnode=(iitb-xc50_187:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:24:02;S;819020.sdb;user=sundheep.rk group=MatSim project=_pbs_project_default jobname=small_27 queue=small ctime=1621356842 qtime=1621356842 etime=1621356842 start=1621356842 exec_host=mom1/25*40 exec_vnode=(iitb-xc50_186:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:24:02;S;819021.sdb;user=sundheep.rk group=MatSim project=_pbs_project_default jobname=small_28 queue=small ctime=1621356842 qtime=1621356842 etime=1621356842 start=1621356842 exec_host=mom2/22*40 exec_vnode=(iitb-xc50_194:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:24:04;Q;819023.sdb;queue=regular
+05/18/2021 22:24:04;S;819023.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=Ag_cat queue=regular ctime=1621356844 qtime=1621356844 etime=1621356844 start=1621356844 exec_host=mom1/26*40+mom1/27*40 exec_vnode=(iitb-xc50_118:ncpus=40)+(iitb-xc50_117:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:24:18;Q;819025.sdb;queue=regular
+05/18/2021 22:24:18;S;819025.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=Au_cat queue=regular ctime=1621356858 qtime=1621356858 etime=1621356858 start=1621356858 exec_host=mom2/23*40+mom2/24*40 exec_vnode=(iitb-xc50_120:ncpus=40)+(iitb-xc50_119:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:24:30;Q;819027.sdb;queue=regular
+05/18/2021 22:24:32;Q;819028.sdb;queue=regular
+05/18/2021 22:24:32;S;819028.sdb;user=a_jain group=MatSim project=_pbs_project_default jobname=regular_3 queue=regular ctime=1621356872 qtime=1621356872 etime=1621356872 start=1621356872 exec_host=mom1/28*40+mom1/29*40+mom1/30*40+mom1/31*40 exec_vnode=(iitb-xc50_121:ncpus=40)+(iitb-xc50_122:ncpus=40)+(iitb-xc50_125:ncpus=40)+(iitb-xc50_123:ncpus=40) Resource_List.ncpus=160 Resource_List.nodect=4 Resource_List.place=scatter Resource_List.select=4:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=805306368kb resource_assigned.ncpus=160 
+05/18/2021 22:24:42;Q;819030.sdb;queue=regular
+05/18/2021 22:24:43;Q;819032.sdb;queue=regular
+05/18/2021 22:24:54;Q;819034.sdb;queue=small
+05/18/2021 22:24:54;Q;819035.sdb;queue=small
+05/18/2021 22:24:55;Q;819036.sdb;queue=small
+05/18/2021 22:24:55;Q;819037.sdb;queue=small
+05/18/2021 22:24:55;Q;819038.sdb;queue=small
+05/18/2021 22:24:55;S;819034.sdb;user=a_jain group=MatSim project=_pbs_project_default jobname=small_40 queue=small ctime=1621356894 qtime=1621356894 etime=1621356894 start=1621356895 exec_host=mom2/25*40 exec_vnode=(iitb-xc50_195:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:24:55;Q;819039.sdb;queue=small
+05/18/2021 22:24:55;S;819035.sdb;user=a_jain group=MatSim project=_pbs_project_default jobname=small_41 queue=small ctime=1621356894 qtime=1621356894 etime=1621356894 start=1621356895 exec_host=mom1/32*40 exec_vnode=(iitb-xc50_193:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:24:55;Q;819040.sdb;queue=small
+05/18/2021 22:24:55;Q;819041.sdb;queue=small
+05/18/2021 22:24:55;Q;819042.sdb;queue=small
+05/18/2021 22:24:55;Q;819043.sdb;queue=small
+05/18/2021 22:24:55;S;819036.sdb;user=a_jain group=MatSim project=_pbs_project_default jobname=small_42 queue=small ctime=1621356895 qtime=1621356895 etime=1621356895 start=1621356895 exec_host=mom2/26*40 exec_vnode=(iitb-xc50_197:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:24:55;S;819037.sdb;user=a_jain group=MatSim project=_pbs_project_default jobname=small_43 queue=small ctime=1621356895 qtime=1621356895 etime=1621356895 start=1621356895 exec_host=mom1/33*40 exec_vnode=(iitb-xc50_198:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:24:55;S;819038.sdb;user=a_jain group=MatSim project=_pbs_project_default jobname=small_44 queue=small ctime=1621356895 qtime=1621356895 etime=1621356895 start=1621356895 exec_host=mom2/27*40 exec_vnode=(iitb-xc50_199:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:24:55;Q;819044.sdb;queue=small
+05/18/2021 22:24:55;S;819044.sdb;user=14i170002 group=fuelcells_batteries project=_pbs_project_default jobname=CO2_ads queue=small ctime=1621356895 qtime=1621356895 etime=1621356895 start=1621356895 exec_host=mom1/34*40 exec_vnode=(iitb-xc50_200:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=95:23:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:25:02;Q;819045.sdb;queue=small
+05/18/2021 22:25:02;Q;819046.sdb;queue=small
+05/18/2021 22:25:02;S;819045.sdb;user=194109001 group=MatSim project=_pbs_project_default jobname=small_70 queue=small ctime=1621356902 qtime=1621356902 etime=1621356902 start=1621356902 exec_host=mom2/28*40 exec_vnode=(iitb-xc50_201:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:25:02;S;819046.sdb;user=194109001 group=MatSim project=_pbs_project_default jobname=small_71 queue=small ctime=1621356902 qtime=1621356902 etime=1621356902 start=1621356902 exec_host=mom1/35*40 exec_vnode=(iitb-xc50_204:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:25:05;Q;819048.sdb;queue=regular
+05/18/2021 22:25:14;Q;819050.sdb;queue=small
+05/18/2021 22:25:14;Q;819051.sdb;queue=small
+05/18/2021 22:25:14;Q;819052.sdb;queue=small
+05/18/2021 22:25:14;Q;819053.sdb;queue=small
+05/18/2021 22:25:14;Q;819054.sdb;queue=small
+05/18/2021 22:25:14;S;819050.sdb;user=194109001 group=MatSim project=_pbs_project_default jobname=small_72 queue=small ctime=1621356914 qtime=1621356914 etime=1621356914 start=1621356914 exec_host=mom2/29*40 exec_vnode=(iitb-xc50_203:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:25:14;Q;819055.sdb;queue=small
+05/18/2021 22:25:14;S;819051.sdb;user=194109001 group=MatSim project=_pbs_project_default jobname=small_73 queue=small ctime=1621356914 qtime=1621356914 etime=1621356914 start=1621356914 exec_host=mom1/36*40 exec_vnode=(iitb-xc50_205:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:25:14;Q;819056.sdb;queue=small
+05/18/2021 22:25:14;S;819052.sdb;user=194109001 group=MatSim project=_pbs_project_default jobname=small_74 queue=small ctime=1621356914 qtime=1621356914 etime=1621356914 start=1621356914 exec_host=mom2/30*40 exec_vnode=(iitb-xc50_206:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:25:14;Q;819057.sdb;queue=small
+05/18/2021 22:25:14;Q;819058.sdb;queue=regular
+05/18/2021 22:25:14;Q;819059.sdb;queue=regular
+05/18/2021 22:25:14;Q;819060.sdb;queue=regular
+05/18/2021 22:25:14;Q;819061.sdb;queue=regular
+05/18/2021 22:25:19;Q;819062.sdb;queue=regular
+05/18/2021 22:25:29;Q;819064.sdb;queue=gpuq
+05/18/2021 22:25:29;S;819064.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=Pd_str1 queue=gpuq ctime=1621356929 qtime=1621356929 etime=1621356929 start=1621356929 exec_host=mom1/37*18 exec_vnode=(iitb-xc50_0:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=True:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 22:25:30;Q;819066.sdb;queue=small
+05/18/2021 22:25:30;Q;819067.sdb;queue=small
+05/18/2021 22:25:30;Q;819068.sdb;queue=small
+05/18/2021 22:25:30;Q;819069.sdb;queue=small
+05/18/2021 22:25:30;Q;819070.sdb;queue=small
+05/18/2021 22:25:30;Q;819071.sdb;queue=small
+05/18/2021 22:25:30;Q;819072.sdb;queue=small
+05/18/2021 22:25:30;Q;819073.sdb;queue=small
+05/18/2021 22:25:30;Q;819074.sdb;queue=small
+05/18/2021 22:25:30;Q;819075.sdb;queue=small
+05/18/2021 22:25:30;Q;819076.sdb;queue=regular
+05/18/2021 22:25:30;S;819066.sdb;user=194106017 group=MatSim project=_pbs_project_default jobname=small_69 queue=small ctime=1621356930 qtime=1621356930 etime=1621356930 start=1621356930 exec_host=mom2/31*40 exec_vnode=(iitb-xc50_207:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:25:30;S;819068.sdb;user=194106017 group=MatSim project=_pbs_project_default jobname=small_71 queue=small ctime=1621356930 qtime=1621356930 etime=1621356930 start=1621356930 exec_host=mom2/32*40 exec_vnode=(iitb-xc50_210:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:25:30;S;819070.sdb;user=194106017 group=MatSim project=_pbs_project_default jobname=small_73 queue=small ctime=1621356930 qtime=1621356930 etime=1621356930 start=1621356930 exec_host=mom2/33*40 exec_vnode=(iitb-xc50_212:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:25:30;S;819067.sdb;user=194106017 group=MatSim project=_pbs_project_default jobname=small_70 queue=small ctime=1621356930 qtime=1621356930 etime=1621356930 start=1621356930 exec_host=mom1/38*40 exec_vnode=(iitb-xc50_208:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:25:30;S;819069.sdb;user=194106017 group=MatSim project=_pbs_project_default jobname=small_72 queue=small ctime=1621356930 qtime=1621356930 etime=1621356930 start=1621356930 exec_host=mom1/39*40 exec_vnode=(iitb-xc50_211:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:25:40;Q;819078.sdb;queue=gpuq
+05/18/2021 22:25:54;Q;819081.sdb;queue=small
+05/18/2021 22:25:54;Q;819082.sdb;queue=small
+05/18/2021 22:25:54;Q;819083.sdb;queue=small
+05/18/2021 22:25:54;Q;819084.sdb;queue=small
+05/18/2021 22:26:18;Q;819087.sdb;queue=small
+05/18/2021 22:26:18;Q;819088.sdb;queue=small
+05/18/2021 22:26:18;Q;819089.sdb;queue=small
+05/18/2021 22:26:18;Q;819090.sdb;queue=small
+05/18/2021 22:26:18;Q;819091.sdb;queue=small
+05/18/2021 22:26:18;Q;819092.sdb;queue=small
+05/18/2021 22:26:18;S;819087.sdb;user=dhvaneel.visaria group=MatSim project=_pbs_project_default jobname=small_34 queue=small ctime=1621356977 qtime=1621356978 etime=1621356978 start=1621356978 exec_host=mom1/40*40 exec_vnode=(iitb-xc50_214:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:26:18;S;819088.sdb;user=dhvaneel.visaria group=MatSim project=_pbs_project_default jobname=small_35 queue=small ctime=1621356978 qtime=1621356978 etime=1621356978 start=1621356978 exec_host=mom2/34*40 exec_vnode=(iitb-xc50_215:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:26:18;S;819089.sdb;user=dhvaneel.visaria group=MatSim project=_pbs_project_default jobname=small_36 queue=small ctime=1621356978 qtime=1621356978 etime=1621356978 start=1621356978 exec_host=mom1/41*40 exec_vnode=(iitb-xc50_213:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:26:18;S;819090.sdb;user=dhvaneel.visaria group=MatSim project=_pbs_project_default jobname=small_37 queue=small ctime=1621356978 qtime=1621356978 etime=1621356978 start=1621356978 exec_host=mom2/35*40 exec_vnode=(iitb-xc50_216:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:26:18;S;819091.sdb;user=dhvaneel.visaria group=MatSim project=_pbs_project_default jobname=small_38 queue=small ctime=1621356978 qtime=1621356978 etime=1621356978 start=1621356978 exec_host=mom1/42*40 exec_vnode=(iitb-xc50_219:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:26:34;Q;819095.sdb;queue=small
+05/18/2021 22:26:34;S;819095.sdb;user=14i170002 group=fuelcells_batteries project=_pbs_project_default jobname=CO2_ads queue=small ctime=1621356994 qtime=1621356994 etime=1621356994 start=1621356994 exec_host=mom2/36*40 exec_vnode=(iitb-xc50_220:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=95:23:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:26:36;Q;819096.sdb;queue=gpuq
+05/18/2021 22:26:36;S;819096.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=hse06_bn queue=gpuq ctime=1621356996 qtime=1621356996 etime=1621356996 start=1621356996 exec_host=mom1/43*18 exec_vnode=(iitb-xc50_4:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=True:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 22:26:40;Q;819097.sdb;queue=small
+05/18/2021 22:26:40;S;819097.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=cu queue=small ctime=1621357000 qtime=1621357000 etime=1621357000 start=1621357000 exec_host=mom2/37*40 exec_vnode=(iitb-xc50_221:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:26:46;Q;819099.sdb;queue=small
+05/18/2021 22:26:46;Q;819100.sdb;queue=small
+05/18/2021 22:26:46;Q;819101.sdb;queue=small
+05/18/2021 22:26:46;Q;819102.sdb;queue=small
+05/18/2021 22:27:00;Q;819104.sdb;queue=gpuq
+05/18/2021 22:27:00;S;819104.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=hse_hgy_96 queue=gpuq ctime=1621357020 qtime=1621357020 etime=1621357020 start=1621357020 exec_host=mom1/44*18 exec_vnode=(iitb-xc50_1:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=True:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 22:27:06;Q;819106.sdb;queue=small
+05/18/2021 22:27:06;S;819106.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=Mg queue=small ctime=1621357026 qtime=1621357026 etime=1621357026 start=1621357026 exec_host=mom2/38*40 exec_vnode=(iitb-xc50_222:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:27:19;Q;819108.sdb;queue=gpuq
+05/18/2021 22:27:31;Q;819110.sdb;queue=regular
+05/18/2021 22:27:31;S;819110.sdb;user=sohammujumdar group=HPSML project=_pbs_project_default jobname=regular_b1 queue=regular ctime=1621357051 qtime=1621357051 etime=1621357051 start=1621357051 exec_host=mom1/45*40+mom1/46*40+mom1/47*40+mom1/48*40 exec_vnode=(iitb-xc50_129:ncpus=40)+(iitb-xc50_130:ncpus=40)+(iitb-xc50_128:ncpus=40)+(iitb-xc50_131:ncpus=40) Resource_List.ncpus=160 Resource_List.nodect=4 Resource_List.place=scatter Resource_List.select=4:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=805306368kb resource_assigned.ncpus=160 
+05/18/2021 22:27:34;Q;819112.sdb;queue=small
+05/18/2021 22:27:34;S;819112.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=Na queue=small ctime=1621357054 qtime=1621357054 etime=1621357054 start=1621357054 exec_host=mom2/39*40 exec_vnode=(iitb-xc50_224:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:27:50;Q;819114.sdb;queue=regular
+05/18/2021 22:27:50;S;819114.sdb;user=sohammujumdar group=HPSML project=_pbs_project_default jobname=regular_b2 queue=regular ctime=1621357070 qtime=1621357070 etime=1621357070 start=1621357070 exec_host=mom1/49*40+mom1/50*40+mom1/51*40+mom1/52*40 exec_vnode=(iitb-xc50_134:ncpus=40)+(iitb-xc50_133:ncpus=40)+(iitb-xc50_135:ncpus=40)+(iitb-xc50_136:ncpus=40) Resource_List.ncpus=160 Resource_List.nodect=4 Resource_List.place=scatter Resource_List.select=4:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=805306368kb resource_assigned.ncpus=160 
+05/18/2021 22:27:57;Q;819116.sdb;queue=small
+05/18/2021 22:27:57;S;819116.sdb;user=14i170010 group=HydrogenStorageLab project=_pbs_project_default jobname=ni37-la2o3 queue=small ctime=1621357077 qtime=1621357077 etime=1621357077 start=1621357077 exec_host=mom2/40*40 exec_vnode=(iitb-xc50_226:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=95:23:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:28:02;Q;819117.sdb;queue=small
+05/18/2021 22:28:02;S;819117.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=Ni queue=small ctime=1621357082 qtime=1621357082 etime=1621357082 start=1621357082 exec_host=mom1/53*40 exec_vnode=(iitb-xc50_225:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:28:25;Q;819121.sdb;queue=small
+05/18/2021 22:28:25;S;819121.sdb;user=14i170010 group=HydrogenStorageLab project=_pbs_project_default jobname=ni37-la2o3 queue=small ctime=1621357105 qtime=1621357105 etime=1621357105 start=1621357105 exec_host=mom2/41*40 exec_vnode=(iitb-xc50_229:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=95:23:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:28:29;Q;819122.sdb;queue=regular
+05/18/2021 22:28:29;S;819122.sdb;user=30003986 group=HPSML project=_pbs_project_default jobname=regular_0 queue=regular ctime=1621357109 qtime=1621357109 etime=1621357109 start=1621357109 exec_host=mom1/54*40+mom1/55*40+mom1/56*40+mom1/57*40 exec_vnode=(iitb-xc50_137:ncpus=40)+(iitb-xc50_139:ncpus=40)+(iitb-xc50_140:ncpus=40)+(iitb-xc50_141:ncpus=40) Resource_List.ncpus=160 Resource_List.nodect=4 Resource_List.place=scatter Resource_List.select=4:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=805306368kb resource_assigned.ncpus=160 
+05/18/2021 22:28:33;Q;819124.sdb;queue=small
+05/18/2021 22:28:33;S;819124.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=Pt queue=small ctime=1621357113 qtime=1621357113 etime=1621357113 start=1621357113 exec_host=mom2/42*40 exec_vnode=(iitb-xc50_227:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:28:33;Q;819125.sdb;queue=regular
+05/18/2021 22:28:33;S;819125.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=sir_vcr_BN_lessK queue=regular ctime=1621357113 qtime=1621357113 etime=1621357113 start=1621357113 exec_host=mom1/58*40+mom1/59*40 exec_vnode=(iitb-xc50_142:ncpus=40)+(iitb-xc50_143:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:28:54;Q;819128.sdb;queue=regular
+05/18/2021 22:28:54;S;819128.sdb;user=30003986 group=HPSML project=_pbs_project_default jobname=regular_b2 queue=regular ctime=1621357134 qtime=1621357134 etime=1621357134 start=1621357134 exec_host=mom2/43*40+mom2/44*40+mom2/45*40+mom2/46*40 exec_vnode=(iitb-xc50_144:ncpus=40)+(iitb-xc50_145:ncpus=40)+(iitb-xc50_160:ncpus=40)+(iitb-xc50_146:ncpus=40) Resource_List.ncpus=160 Resource_List.nodect=4 Resource_List.place=scatter Resource_List.select=4:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=805306368kb resource_assigned.ncpus=160 
+05/18/2021 22:29:02;Q;819129.sdb;queue=small
+05/18/2021 22:29:08;Q;819131.sdb;queue=regular
+05/18/2021 22:29:08;S;819131.sdb;user=30003986 group=HPSML project=_pbs_project_default jobname=regular_b3 queue=regular ctime=1621357148 qtime=1621357148 etime=1621357148 start=1621357148 exec_host=mom1/60*40+mom1/61*40+mom1/62*40+mom1/63*40 exec_vnode=(iitb-xc50_147:ncpus=40)+(iitb-xc50_149:ncpus=40)+(iitb-xc50_150:ncpus=40)+(iitb-xc50_153:ncpus=40) Resource_List.ncpus=160 Resource_List.nodect=4 Resource_List.place=scatter Resource_List.select=4:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=805306368kb resource_assigned.ncpus=160 
+05/18/2021 22:29:25;Q;819134.sdb;queue=regular
+05/18/2021 22:29:25;S;819134.sdb;user=30003986 group=HPSML project=_pbs_project_default jobname=regular_b4 queue=regular ctime=1621357165 qtime=1621357165 etime=1621357165 start=1621357165 exec_host=mom2/47*40+mom2/48*40+mom2/49*40+mom2/50*40 exec_vnode=(iitb-xc50_154:ncpus=40)+(iitb-xc50_151:ncpus=40)+(iitb-xc50_156:ncpus=40)+(iitb-xc50_157:ncpus=40) Resource_List.ncpus=160 Resource_List.nodect=4 Resource_List.place=scatter Resource_List.select=4:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=805306368kb resource_assigned.ncpus=160 
+05/18/2021 22:29:36;Q;819136.sdb;queue=small
+05/18/2021 22:29:38;Q;819137.sdb;queue=small
+05/18/2021 22:29:38;Q;819138.sdb;queue=small
+05/18/2021 22:29:38;Q;819139.sdb;queue=small
+05/18/2021 22:29:38;Q;819140.sdb;queue=small
+05/18/2021 22:29:38;Q;819141.sdb;queue=small
+05/18/2021 22:29:38;Q;819142.sdb;queue=small
+05/18/2021 22:29:38;S;819137.sdb;user=30003986 group=HPSML project=_pbs_project_default jobname=small_71 queue=small ctime=1621357178 qtime=1621357178 etime=1621357178 start=1621357178 exec_host=mom1/64*40 exec_vnode=(iitb-xc50_228:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:29:38;Q;819143.sdb;queue=small
+05/18/2021 22:29:38;S;819138.sdb;user=30003986 group=HPSML project=_pbs_project_default jobname=small_72 queue=small ctime=1621357178 qtime=1621357178 etime=1621357178 start=1621357178 exec_host=mom2/51*40 exec_vnode=(iitb-xc50_230:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:29:38;Q;819144.sdb;queue=small
+05/18/2021 22:29:38;S;819139.sdb;user=30003986 group=HPSML project=_pbs_project_default jobname=small_73 queue=small ctime=1621357178 qtime=1621357178 etime=1621357178 start=1621357178 exec_host=mom1/65*40 exec_vnode=(iitb-xc50_241:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:29:45;Q;819146.sdb;queue=small
+05/18/2021 22:30:02;Q;819148.sdb;queue=regular
+05/18/2021 22:30:02;Q;819149.sdb;queue=regular
+05/18/2021 22:30:02;Q;819150.sdb;queue=regular
+05/18/2021 22:30:02;Q;819151.sdb;queue=regular
+05/18/2021 22:30:02;S;819148.sdb;user=shravan.godse group=HPSML project=_pbs_project_default jobname=regular_113 queue=regular ctime=1621357202 qtime=1621357202 etime=1621357202 start=1621357202 exec_host=mom2/52*40+mom2/53*40 exec_vnode=(iitb-xc50_159:ncpus=40)+(iitb-xc50_158:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:30:02;S;819149.sdb;user=shravan.godse group=HPSML project=_pbs_project_default jobname=regular_114 queue=regular ctime=1621357202 qtime=1621357202 etime=1621357202 start=1621357202 exec_host=mom1/66*40+mom1/67*40 exec_vnode=(iitb-xc50_161:ncpus=40)+(iitb-xc50_162:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:30:09;Q;819153.sdb;queue=regular
+05/18/2021 22:30:09;S;819153.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=pd_str1_gpu queue=regular ctime=1621357209 qtime=1621357209 etime=1621357209 start=1621357209 exec_host=mom2/54*40+mom2/55*40 exec_vnode=(iitb-xc50_163:ncpus=40)+(iitb-xc50_165:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:30:09;Q;819154.sdb;queue=small
+05/18/2021 22:30:09;Q;819155.sdb;queue=small
+05/18/2021 22:30:09;Q;819156.sdb;queue=small
+05/18/2021 22:30:09;Q;819157.sdb;queue=small
+05/18/2021 22:30:09;Q;819158.sdb;queue=small
+05/18/2021 22:30:09;Q;819159.sdb;queue=small
+05/18/2021 22:30:09;Q;819160.sdb;queue=small
+05/18/2021 22:30:09;Q;819161.sdb;queue=small
+05/18/2021 22:30:09;Q;819162.sdb;queue=small
+05/18/2021 22:30:09;S;819154.sdb;user=shravan.godse group=HPSML project=_pbs_project_default jobname=small_141 queue=small ctime=1621357209 qtime=1621357209 etime=1621357209 start=1621357209 exec_host=mom1/68*40 exec_vnode=(iitb-xc50_231:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:30:09;S;819156.sdb;user=shravan.godse group=HPSML project=_pbs_project_default jobname=small_143 queue=small ctime=1621357209 qtime=1621357209 etime=1621357209 start=1621357209 exec_host=mom1/69*40 exec_vnode=(iitb-xc50_233:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:30:09;S;819155.sdb;user=shravan.godse group=HPSML project=_pbs_project_default jobname=small_142 queue=small ctime=1621357209 qtime=1621357209 etime=1621357209 start=1621357209 exec_host=mom2/56*40 exec_vnode=(iitb-xc50_232:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:30:09;S;819157.sdb;user=shravan.godse group=HPSML project=_pbs_project_default jobname=small_144 queue=small ctime=1621357209 qtime=1621357209 etime=1621357209 start=1621357209 exec_host=mom2/57*40 exec_vnode=(iitb-xc50_235:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:30:47;Q;819167.sdb;queue=small
+05/18/2021 22:31:12;Q;819170.sdb;queue=regular
+05/18/2021 22:31:12;S;819170.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=P1_5prcnt_x queue=regular ctime=1621357272 qtime=1621357272 etime=1621357272 start=1621357272 exec_host=mom1/70*40+mom1/71*40 exec_vnode=(iitb-xc50_164:ncpus=40)+(iitb-xc50_166:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:31:21;Q;819172.sdb;queue=himem
+05/18/2021 22:31:21;S;819172.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=Pd_bridge queue=himem ctime=1621357281 qtime=1621357281 etime=1621357281 start=1621357281 exec_host=mom2/58*40+mom2/59*40 exec_vnode=(iitb-xc50_190:ncpus=40)+(iitb-xc50_191:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=48:00:00 resource_assigned.mem=3221225472kb resource_assigned.ncpus=80 
+05/18/2021 22:32:19;Q;819179.sdb;queue=regular
+05/18/2021 22:32:19;S;819179.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=P2_10prcnt_x queue=regular ctime=1621357339 qtime=1621357339 etime=1621357339 start=1621357339 exec_host=mom1/72*40+mom1/73*40 exec_vnode=(iitb-xc50_167:ncpus=40)+(iitb-xc50_168:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:32:32;Q;819182.sdb;queue=small
+05/18/2021 22:32:33;S;819182.sdb;user=vinaypd group=CFDLab project=_pbs_project_default jobname=RUN queue=small ctime=1621357352 qtime=1621357352 etime=1621357352 start=1621357353 exec_host=mom2/60*40 exec_vnode=(iitb-xc50_247:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:32:37;Q;819183.sdb;queue=regular
+05/18/2021 22:32:46;Q;819185.sdb;queue=regular
+05/18/2021 22:33:31;Q;819190.sdb;queue=regular
+05/18/2021 22:34:41;Q;819198.sdb;queue=regular
+05/18/2021 22:36:05;Q;819208.sdb;queue=regular
+05/18/2021 22:36:05;S;819208.sdb;user=dmonder group=fuelcells_batteries project=_pbs_project_default jobname=CO2_ads queue=regular ctime=1621357565 qtime=1621357565 etime=1621357565 start=1621357565 exec_host=mom1/74*40+mom1/75*40 exec_vnode=(iitb-xc50_169:ncpus=40)+(iitb-xc50_170:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=95:23:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:36:21;Q;819210.sdb;queue=small
+05/18/2021 22:36:21;S;819210.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=Cu_trib queue=small ctime=1621357581 qtime=1621357581 etime=1621357581 start=1621357581 exec_host=mom2/61*40 exec_vnode=(iitb-xc50_234:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:37:01;Q;819215.sdb;queue=small
+05/18/2021 22:37:01;S;819215.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=Mg_trib queue=small ctime=1621357621 qtime=1621357621 etime=1621357621 start=1621357621 exec_host=mom1/76*40 exec_vnode=(iitb-xc50_236:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:37:24;Q;819219.sdb;queue=small
+05/18/2021 22:37:24;S;819219.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=Na_tribe queue=small ctime=1621357644 qtime=1621357644 etime=1621357644 start=1621357644 exec_host=mom2/62*40 exec_vnode=(iitb-xc50_238:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:37:51;Q;819222.sdb;queue=small
+05/18/2021 22:37:51;S;819222.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=Ni_tribe queue=small ctime=1621357671 qtime=1621357671 etime=1621357671 start=1621357671 exec_host=mom1/77*40 exec_vnode=(iitb-xc50_242:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:38:30;Q;819227.sdb;queue=small
+05/18/2021 22:38:30;S;819227.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=Na_tribe queue=small ctime=1621357710 qtime=1621357710 etime=1621357710 start=1621357710 exec_host=mom2/63*40 exec_vnode=(iitb-xc50_239:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:38:54;Q;819231.sdb;queue=regular
+05/18/2021 22:38:54;S;819231.sdb;user=dmonder group=fuelcells_batteries project=_pbs_project_default jobname=CO2_ads queue=regular ctime=1621357734 qtime=1621357734 etime=1621357734 start=1621357734 exec_host=mom1/78*40+mom1/79*40 exec_vnode=(iitb-xc50_171:ncpus=40)+(iitb-xc50_173:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=95:23:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:39:23;D;819227.sdb;requestor=vikram.physics@nid00049
+05/18/2021 22:39:30;E;819227.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default accounting_id="0x320000002e" jobname=Na_tribe queue=small ctime=1621357710 qtime=1621357710 etime=1621357710 start=1621357710 exec_host=mom2/63*40 exec_vnode=(iitb-xc50_239:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=25816 alt_id=65052 end=1621357770 Exit_status=271 resources_used.cpupercent=10 resources_used.cput=00:00:01 resources_used.mem=13580kb resources_used.ncpus=40 resources_used.vmem=218316kb resources_used.walltime=00:00:58 run_count=1
+05/18/2021 22:40:07;Q;819239.sdb;queue=small
+05/18/2021 22:40:07;S;819239.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=Pd_tribe queue=small ctime=1621357807 qtime=1621357807 etime=1621357807 start=1621357807 exec_host=mom2/63*40 exec_vnode=(iitb-xc50_239:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:40:17;Q;819241.sdb;queue=small
+05/18/2021 22:40:21;Q;819242.sdb;queue=regular
+05/18/2021 22:40:21;S;819242.sdb;user=dmonder group=fuelcells_batteries project=_pbs_project_default jobname=CO2_ads queue=regular ctime=1621357821 qtime=1621357821 etime=1621357821 start=1621357821 exec_host=mom2/64*40+mom2/65*40 exec_vnode=(iitb-xc50_174:ncpus=40)+(iitb-xc50_175:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=95:23:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 22:40:23;Q;819244.sdb;queue=small
+05/18/2021 22:40:29;Q;819245.sdb;queue=small
+05/18/2021 22:40:43;Q;819248.sdb;queue=himem
+05/18/2021 22:40:51;D;819219.sdb;requestor=vikram.physics@nid00049
+05/18/2021 22:41:02;E;819219.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default accounting_id="0x320000002d" jobname=Na_tribe queue=small ctime=1621357644 qtime=1621357644 etime=1621357644 start=1621357644 exec_host=mom2/62*40 exec_vnode=(iitb-xc50_238:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=25491 alt_id=65050 end=1621357862 Exit_status=271 resources_used.cpupercent=50 resources_used.cput=00:00:01 resources_used.mem=13408kb resources_used.ncpus=40 resources_used.vmem=218320kb resources_used.walltime=00:03:35 run_count=1
+05/18/2021 22:41:02;S;819241.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=Pt_tribe queue=small ctime=1621357817 qtime=1621357817 etime=1621357817 start=1621357862 exec_host=mom2/62*40 exec_vnode=(iitb-xc50_238:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:41:19;Q;819252.sdb;queue=small
+05/18/2021 22:43:53;Q;819270.sdb;queue=small
+05/18/2021 22:44:22;Q;819273.sdb;queue=small
+05/18/2021 22:54:20;Q;819334.sdb;queue=himem
+05/18/2021 22:54:23;Q;819336.sdb;queue=himem
+05/18/2021 22:54:32;Q;819337.sdb;queue=himem
+05/18/2021 22:54:35;Q;819339.sdb;queue=himem
+05/18/2021 22:55:13;Q;819344.sdb;queue=small
+05/18/2021 22:55:13;S;819344.sdb;user=15D110022 group=materlab project=_pbs_project_default jobname=lon-si-31x-1 queue=small ctime=1621358713 qtime=1621358713 etime=1621358713 start=1621358713 exec_host=mom1/80*40 exec_vnode=(iitb-xc50_243:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:55:18;Q;819345.sdb;queue=small
+05/18/2021 22:55:18;S;819345.sdb;user=15D110022 group=materlab project=_pbs_project_default jobname=lon-si-31x-1 queue=small ctime=1621358718 qtime=1621358718 etime=1621358718 start=1621358718 exec_host=mom2/66*40 exec_vnode=(iitb-xc50_244:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:55:40;D;819345.sdb;requestor=15D110022@nid00049
+05/18/2021 22:55:59;E;819345.sdb;user=15D110022 group=materlab project=_pbs_project_default accounting_id="0x3200000032" jobname=lon-si-31x-1 queue=small ctime=1621358718 qtime=1621358718 etime=1621358718 start=1621358718 exec_host=mom2/66*40 exec_vnode=(iitb-xc50_244:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=28390 alt_id=65058 end=1621358759 Exit_status=271 resources_used.cpupercent=10 resources_used.cput=00:00:01 resources_used.mem=12280kb resources_used.ncpus=40 resources_used.vmem=214352kb resources_used.walltime=00:00:39 run_count=1
+05/18/2021 22:56:36;Q;819354.sdb;queue=small
+05/18/2021 22:56:36;S;819354.sdb;user=15D110022 group=materlab project=_pbs_project_default jobname=lon-si-31x-2 queue=small ctime=1621358796 qtime=1621358796 etime=1621358796 start=1621358796 exec_host=mom2/66*40 exec_vnode=(iitb-xc50_244:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:56:40;Q;819355.sdb;queue=small
+05/18/2021 22:56:40;S;819355.sdb;user=15D110022 group=materlab project=_pbs_project_default jobname=lon-si-31x-3 queue=small ctime=1621358800 qtime=1621358800 etime=1621358800 start=1621358800 exec_host=mom1/81*40 exec_vnode=(iitb-xc50_249:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:56:44;Q;819357.sdb;queue=small
+05/18/2021 22:56:44;S;819357.sdb;user=15D110022 group=materlab project=_pbs_project_default jobname=lon-si-31x-4 queue=small ctime=1621358804 qtime=1621358804 etime=1621358804 start=1621358804 exec_host=mom2/67*40 exec_vnode=(iitb-xc50_245:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:56:49;Q;819358.sdb;queue=small
+05/18/2021 22:56:49;S;819358.sdb;user=15D110022 group=materlab project=_pbs_project_default jobname=lon-si-31x-5 queue=small ctime=1621358809 qtime=1621358809 etime=1621358809 start=1621358809 exec_host=mom1/82*40 exec_vnode=(iitb-xc50_251:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 22:56:53;Q;819360.sdb;queue=small
+05/18/2021 22:56:59;Q;819361.sdb;queue=small
+05/18/2021 22:57:04;Q;819363.sdb;queue=small
+05/18/2021 22:57:08;Q;819364.sdb;queue=small
+05/18/2021 22:57:13;Q;819365.sdb;queue=small
+05/18/2021 22:59:03;D;819108.sdb;requestor=vikram.physics@nid00049
+05/18/2021 22:59:06;Q;819378.sdb;queue=gpuq
+05/18/2021 23:00:21;Q;819386.sdb;queue=small
+05/18/2021 23:00:21;S;819386.sdb;user=194033049 group=phosphorus project=_pbs_project_default jobname=j52 queue=small ctime=1621359021 qtime=1621359021 etime=1621359021 start=1621359021 exec_host=mom2/68*40 exec_vnode=(iitb-xc50_254:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:02:33;Q;819401.sdb;queue=small
+05/18/2021 23:02:33;S;819401.sdb;user=vinaypd group=CFDLab project=_pbs_project_default jobname=RUN queue=small ctime=1621359153 qtime=1621359153 etime=1621359153 start=1621359153 exec_host=mom1/83*40 exec_vnode=(iitb-xc50_253:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:06:18;D;819064.sdb;requestor=vikram.physics@nid00049
+05/18/2021 23:06:27;Q;819425.sdb;queue=gpuq
+05/18/2021 23:06:37;E;819064.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default accounting_id="0x1300000017" jobname=Pd_str1 queue=gpuq ctime=1621356929 qtime=1621356929 etime=1621356929 start=1621356929 exec_host=mom1/37*18 exec_vnode=(iitb-xc50_0:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=True:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 session=20971 alt_id=65005 end=1621359397 Exit_status=271 resources_used.cpupercent=9 resources_used.cput=00:00:01 resources_used.mem=13504kb resources_used.ncpus=18 resources_used.vmem=218320kb resources_used.walltime=00:41:05 run_count=1
+05/18/2021 23:06:37;S;819378.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=7h2_big2_vdw queue=gpuq ctime=1621358946 qtime=1621358946 etime=1621358946 start=1621359397 exec_host=mom1/37*18 exec_vnode=(iitb-xc50_0:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=True:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:07:35;D;819153.sdb;requestor=vikram.physics@nid00049
+05/18/2021 23:08:09;E;819153.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default accounting_id="0x3200000027" jobname=pd_str1_gpu queue=regular ctime=1621357209 qtime=1621357209 etime=1621357209 start=1621357209 exec_host=mom2/54*40+mom2/55*40 exec_vnode=(iitb-xc50_163:ncpus=40)+(iitb-xc50_165:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=23630 alt_id=65038 end=1621359489 Exit_status=271 resources_used.cpupercent=0 resources_used.cput=00:00:00 resources_used.mem=12604kb resources_used.ncpus=80 resources_used.vmem=217964kb resources_used.walltime=00:37:28 run_count=1
+05/18/2021 23:08:09;S;819183.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default jobname=p3_15prc_bn queue=regular ctime=1621357357 qtime=1621357357 etime=1621357357 start=1621359489 exec_host=mom2/54*40+mom2/55*40 exec_vnode=(iitb-xc50_163:ncpus=40)+(iitb-xc50_165:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 23:08:10;R;819183.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default accounting_id="0x3200000036" jobname=p3_15prc_bn queue=regular ctime=1621357357 qtime=1621357357 etime=1621357357 start=1621359489 exec_host=mom2/54*40+mom2/55*40 exec_vnode=(iitb-xc50_163:ncpus=40)+(iitb-xc50_165:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=0 alt_id=-1 end=1621359490 Exit_status=-3 resources_used.cpupercent=0 resources_used.cput=00:00:00 resources_used.mem=0kb resources_used.ncpus=80 resources_used.vmem=0kb resources_used.walltime=00:00:00 run_count=1
+05/18/2021 23:08:10;S;819183.sdb;user=vikram.physics group=shuklagroup project=_pbs_project_default accounting_id="0x3200000036" jobname=p3_15prc_bn queue=regular ctime=1621357357 qtime=1621357357 etime=1621357357 start=1621359490 exec_host=mom2/54*40+mom2/55*40 exec_vnode=(iitb-xc50_163:ncpus=40)+(iitb-xc50_165:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 23:08:15;Q;819437.sdb;queue=regular
+05/18/2021 23:10:47;Q;819453.sdb;queue=small
+05/18/2021 23:10:47;S;819453.sdb;user=vinaypd group=CFDLab project=_pbs_project_default jobname=RUN queue=small ctime=1621359647 qtime=1621359647 etime=1621359647 start=1621359647 exec_host=mom2/69*40 exec_vnode=(iitb-xc50_257:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:13:42;Q;819472.sdb;queue=small
+05/18/2021 23:13:42;S;819472.sdb;user=194030006 group=sunoj project=_pbs_project_default jobname=ab43 queue=small ctime=1621359822 qtime=1621359822 etime=1621359822 start=1621359822 exec_host=mom1/84*40 exec_vnode=(iitb-xc50_255:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:15:23;Q;819483.sdb;queue=small
+05/18/2021 23:15:23;Q;819484.sdb;queue=small
+05/18/2021 23:15:23;S;819483.sdb;user=154030022 group=phosphorus project=_pbs_project_default jobname=j32 queue=small ctime=1621359923 qtime=1621359923 etime=1621359923 start=1621359923 exec_host=mom2/70*40 exec_vnode=(iitb-xc50_258:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:15:23;S;819484.sdb;user=194030006 group=sunoj project=_pbs_project_default jobname=ab44 queue=small ctime=1621359923 qtime=1621359923 etime=1621359923 start=1621359923 exec_host=mom1/85*40 exec_vnode=(iitb-xc50_259:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:15:39;Q;819486.sdb;queue=devel
+05/18/2021 23:15:39;S;819486.sdb;user=194123022 group=ElectronicStructure project=_pbs_project_default jobname=MaheshB queue=devel ctime=1621359939 qtime=1621359939 etime=1621359939 start=1621359939 exec_host=mom2/71*40 exec_vnode=(iitb-xc50_248:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=00:40:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:16:10;E;819486.sdb;user=194123022 group=ElectronicStructure project=_pbs_project_default accounting_id="0x320000003a" jobname=MaheshB queue=devel ctime=1621359939 qtime=1621359939 etime=1621359939 start=1621359939 exec_host=mom2/71*40 exec_vnode=(iitb-xc50_248:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=00:40:00 session=34083 alt_id=65072 end=1621359970 Exit_status=0 resources_used.cpupercent=10 resources_used.cput=00:00:02 resources_used.mem=12488kb resources_used.ncpus=40 resources_used.vmem=217544kb resources_used.walltime=00:00:26 run_count=1
+05/18/2021 23:16:43;D;819386.sdb;requestor=194033049@nid00077
+05/18/2021 23:17:03;E;819386.sdb;user=194033049 group=phosphorus project=_pbs_project_default accounting_id="0x3200000035" jobname=j52 queue=small ctime=1621359021 qtime=1621359021 etime=1621359021 start=1621359021 exec_host=mom2/68*40 exec_vnode=(iitb-xc50_254:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=29382 alt_id=65063 end=1621360023 Exit_status=271 resources_used.cpupercent=0 resources_used.cput=00:00:00 resources_used.mem=13484kb resources_used.ncpus=40 resources_used.vmem=214984kb resources_used.walltime=00:16:38 run_count=1
+05/18/2021 23:17:21;D;819437.sdb;requestor=vikram.physics@nid00049
+05/18/2021 23:17:48;Q;819501.sdb;queue=small
+05/18/2021 23:17:48;S;819501.sdb;user=194033049 group=phosphorus project=_pbs_project_default jobname=j49 queue=small ctime=1621360068 qtime=1621360068 etime=1621360068 start=1621360068 exec_host=mom2/68*40 exec_vnode=(iitb-xc50_254:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:17:54;Q;819503.sdb;queue=regular
+05/18/2021 23:18:07;Q;819505.sdb;queue=small
+05/18/2021 23:18:08;S;819505.sdb;user=194033049 group=phosphorus project=_pbs_project_default jobname=j50 queue=small ctime=1621360087 qtime=1621360087 etime=1621360087 start=1621360088 exec_host=mom2/71*40 exec_vnode=(iitb-xc50_261:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:18:26;Q;819508.sdb;queue=small
+05/18/2021 23:18:26;S;819508.sdb;user=121030012 group=MolecularModelling project=_pbs_project_default jobname=Mn-Fe_ori-core_O2-2_+OH queue=small ctime=1621360106 qtime=1621360106 etime=1621360106 start=1621360106 exec_host=mom1/86*40 exec_vnode=(iitb-xc50_265:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:18:28;Q;819509.sdb;queue=small
+05/18/2021 23:18:28;S;819509.sdb;user=194033049 group=phosphorus project=_pbs_project_default jobname=j51 queue=small ctime=1621360108 qtime=1621360108 etime=1621360108 start=1621360108 exec_host=mom2/72*40 exec_vnode=(iitb-xc50_267:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:19:06;Q;819514.sdb;queue=small
+05/18/2021 23:19:06;S;819514.sdb;user=194033049 group=phosphorus project=_pbs_project_default jobname=j52 queue=small ctime=1621360146 qtime=1621360146 etime=1621360146 start=1621360146 exec_host=mom1/87*40 exec_vnode=(iitb-xc50_266:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:19:34;Q;819518.sdb;queue=small
+05/18/2021 23:19:34;S;819518.sdb;user=121030012 group=MolecularModelling project=_pbs_project_default jobname=m1 queue=small ctime=1621360174 qtime=1621360174 etime=1621360174 start=1621360174 exec_host=mom2/73*40 exec_vnode=(iitb-xc50_269:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:19:40;Q;819519.sdb;queue=regular
+05/18/2021 23:19:40;S;819519.sdb;user=121030012 group=MolecularModelling project=_pbs_project_default jobname=m1 queue=regular ctime=1621360180 qtime=1621360180 etime=1621360180 start=1621360180 exec_host=mom1/88*40+mom1/89*40 exec_vnode=(iitb-xc50_176:ncpus=40)+(iitb-xc50_177:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 23:19:46;Q;819521.sdb;queue=regular
+05/18/2021 23:19:46;S;819521.sdb;user=121030012 group=MolecularModelling project=_pbs_project_default jobname=m1 queue=regular ctime=1621360186 qtime=1621360186 etime=1621360186 start=1621360186 exec_host=mom2/74*40+mom2/75*40 exec_vnode=(iitb-xc50_179:ncpus=40)+(iitb-xc50_178:ncpus=40) Resource_List.ncpus=80 Resource_List.nodect=2 Resource_List.place=scatter Resource_List.select=2:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=402653184kb resource_assigned.ncpus=80 
+05/18/2021 23:19:53;Q;819523.sdb;queue=small
+05/18/2021 23:19:53;S;819523.sdb;user=121030012 group=MolecularModelling project=_pbs_project_default jobname=m1 queue=small ctime=1621360193 qtime=1621360193 etime=1621360193 start=1621360193 exec_host=mom1/90*40 exec_vnode=(iitb-xc50_270:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:19:57;Q;819524.sdb;queue=gpuq
+05/18/2021 23:19:57;S;819524.sdb;user=nawaf.a group=ThinFilmPV project=_pbs_project_default jobname=PN6 queue=gpuq ctime=1621360197 qtime=1621360197 etime=1621360197 start=1621360197 exec_host=mom2/76*18 exec_vnode=(iitb-xc50_5:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:20:01;Q;819525.sdb;queue=small
+05/18/2021 23:20:01;S;819525.sdb;user=194033050 group=phosphorus project=_pbs_project_default jobname=j59 queue=small ctime=1621360201 qtime=1621360201 etime=1621360201 start=1621360201 exec_host=mom1/91*40 exec_vnode=(iitb-xc50_271:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:20:02;Q;819526.sdb;queue=small
+05/18/2021 23:20:02;S;819526.sdb;user=121030012 group=MolecularModelling project=_pbs_project_default jobname=m1 queue=small ctime=1621360202 qtime=1621360202 etime=1621360202 start=1621360202 exec_host=mom2/77*40 exec_vnode=(iitb-xc50_273:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:20:06;Q;819528.sdb;queue=gpuq
+05/18/2021 23:20:06;S;819528.sdb;user=nawaf.a group=ThinFilmPV project=_pbs_project_default jobname=PN5 queue=gpuq ctime=1621360206 qtime=1621360206 etime=1621360206 start=1621360206 exec_host=mom1/92*18 exec_vnode=(iitb-xc50_8:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:20:13;Q;819530.sdb;queue=regular
+05/18/2021 23:20:20;Q;819531.sdb;queue=gpuq
+05/18/2021 23:20:20;S;819531.sdb;user=nawaf.a group=ThinFilmPV project=_pbs_project_default jobname=HPT5 queue=gpuq ctime=1621360220 qtime=1621360220 etime=1621360220 start=1621360220 exec_host=mom2/78*18 exec_vnode=(iitb-xc50_7:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:20:24;Q;819533.sdb;queue=regular
+05/18/2021 23:20:26;Q;819534.sdb;queue=small
+05/18/2021 23:20:26;S;819534.sdb;user=194033050 group=phosphorus project=_pbs_project_default jobname=j60 queue=small ctime=1621360226 qtime=1621360226 etime=1621360226 start=1621360226 exec_host=mom1/93*40 exec_vnode=(iitb-xc50_274:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:20:28;Q;819535.sdb;queue=gpuq
+05/18/2021 23:20:28;S;819535.sdb;user=nawaf.a group=ThinFilmPV project=_pbs_project_default jobname=HPT4 queue=gpuq ctime=1621360228 qtime=1621360228 etime=1621360228 start=1621360228 exec_host=mom2/79*18 exec_vnode=(iitb-xc50_9:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:20:30;E;819531.sdb;user=nawaf.a group=ThinFilmPV project=_pbs_project_default accounting_id="0x3200000042" jobname=HPT5 queue=gpuq ctime=1621360220 qtime=1621360220 etime=1621360220 start=1621360220 exec_host=mom2/78*18 exec_vnode=(iitb-xc50_7:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 session=36509 alt_id=65086 end=1621360230 Exit_status=1 resources_used.cpupercent=19 resources_used.cput=00:00:01 resources_used.mem=0kb resources_used.ncpus=18 resources_used.vmem=0kb resources_used.walltime=00:00:05 run_count=1
+05/18/2021 23:20:31;Q;819537.sdb;queue=regular
+05/18/2021 23:20:46;Q;819540.sdb;queue=small
+05/18/2021 23:20:46;S;819540.sdb;user=194033050 group=phosphorus project=_pbs_project_default jobname=j61 queue=small ctime=1621360246 qtime=1621360246 etime=1621360246 start=1621360246 exec_host=mom2/78*40 exec_vnode=(iitb-xc50_275:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:20:55;D;819270.sdb;requestor=vikram.physics@nid00049
+05/18/2021 23:20:58;Q;819542.sdb;queue=small
+05/18/2021 23:21:05;Q;819544.sdb;queue=small
+05/18/2021 23:21:05;S;819544.sdb;user=121030012 group=MolecularModelling project=_pbs_project_default jobname=Mn-Fe_ori-core_O2_+OH queue=small ctime=1621360265 qtime=1621360265 etime=1621360265 start=1621360265 exec_host=mom1/94*40 exec_vnode=(iitb-xc50_289:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:21:41;Q;819548.sdb;queue=small
+05/18/2021 23:21:41;S;819548.sdb;user=194033049 group=phosphorus project=_pbs_project_default jobname=j46 queue=small ctime=1621360301 qtime=1621360301 etime=1621360301 start=1621360301 exec_host=mom2/80*40 exec_vnode=(iitb-xc50_291:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:21:45;Q;819550.sdb;queue=small
+05/18/2021 23:21:54;Q;819552.sdb;queue=small
+05/18/2021 23:22:29;Q;819556.sdb;queue=small
+05/18/2021 23:22:29;S;819556.sdb;user=194033050 group=phosphorus project=_pbs_project_default jobname=j58 queue=small ctime=1621360349 qtime=1621360349 etime=1621360349 start=1621360349 exec_host=mom1/95*40 exec_vnode=(iitb-xc50_293:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:22:43;Q;819559.sdb;queue=small
+05/18/2021 23:22:55;Q;819561.sdb;queue=gpuq
+05/18/2021 23:22:55;S;819561.sdb;user=nawaf.a group=ThinFilmPV project=_pbs_project_default jobname=HPT queue=gpuq ctime=1621360375 qtime=1621360375 etime=1621360375 start=1621360375 exec_host=mom2/81*18 exec_vnode=(iitb-xc50_7:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:23:17;Q;819564.sdb;queue=small
+05/18/2021 23:23:17;S;819564.sdb;user=184033040 group=phosphorus project=_pbs_project_default jobname=j39 queue=small ctime=1621360397 qtime=1621360397 etime=1621360397 start=1621360397 exec_host=mom1/96*40 exec_vnode=(iitb-xc50_290:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:23:29;Q;819566.sdb;queue=gpuq
+05/18/2021 23:23:29;S;819566.sdb;user=184363001 group=SMCF project=_pbs_project_default jobname=k_raju_0_1.00 queue=gpuq ctime=1621360409 qtime=1621360409 etime=1621360409 start=1621360409 exec_host=mom2/82*18 exec_vnode=(iitb-xc50_10:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=true:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:23:39;Q;819568.sdb;queue=gpuq
+05/18/2021 23:23:39;S;819568.sdb;user=184363001 group=SMCF project=_pbs_project_default jobname=k_raju_1.05_2.00 queue=gpuq ctime=1621360419 qtime=1621360419 etime=1621360419 start=1621360419 exec_host=mom1/97*18 exec_vnode=(iitb-xc50_11:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=true:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:23:44;Q;819570.sdb;queue=gpuq
+05/18/2021 23:23:44;S;819570.sdb;user=184363001 group=SMCF project=_pbs_project_default jobname=k_raju_2.05_3.00 queue=gpuq ctime=1621360424 qtime=1621360424 etime=1621360424 start=1621360424 exec_host=mom2/83*18 exec_vnode=(iitb-xc50_12:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=true:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:23:46;Q;819571.sdb;queue=gpuq
+05/18/2021 23:23:46;S;819571.sdb;user=nawaf.a group=ThinFilmPV project=_pbs_project_default jobname=HPT5 queue=gpuq ctime=1621360426 qtime=1621360426 etime=1621360426 start=1621360426 exec_host=mom1/98*18 exec_vnode=(iitb-xc50_13:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:23:56;E;819571.sdb;user=nawaf.a group=ThinFilmPV project=_pbs_project_default accounting_id="0x1300000042" jobname=HPT5 queue=gpuq ctime=1621360426 qtime=1621360426 etime=1621360426 start=1621360426 exec_host=mom1/98*18 exec_vnode=(iitb-xc50_13:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 session=1667 alt_id=65098 end=1621360436 Exit_status=1 resources_used.cpupercent=19 resources_used.cput=00:00:01 resources_used.mem=0kb resources_used.ncpus=18 resources_used.vmem=0kb resources_used.walltime=00:00:05 run_count=1
+05/18/2021 23:24:00;Q;819573.sdb;queue=small
+05/18/2021 23:24:00;S;819573.sdb;user=164033048 group=macrocycliclab project=_pbs_project_default jobname=1-H queue=small ctime=1621360440 qtime=1621360440 etime=1621360440 start=1621360440 exec_host=mom1/98*40 exec_vnode=(iitb-xc50_294:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:24:06;Q;819575.sdb;queue=small
+05/18/2021 23:24:07;S;819575.sdb;user=164033048 group=macrocycliclab project=_pbs_project_default jobname=OO queue=small ctime=1621360446 qtime=1621360446 etime=1621360446 start=1621360447 exec_host=mom2/84*40 exec_vnode=(iitb-xc50_298:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:24:13;Q;819577.sdb;queue=small
+05/18/2021 23:24:13;S;819577.sdb;user=164033048 group=macrocycliclab project=_pbs_project_default jobname=1-H queue=small ctime=1621360453 qtime=1621360453 etime=1621360453 start=1621360453 exec_host=mom1/99*40 exec_vnode=(iitb-xc50_295:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:24:49;Q;819581.sdb;queue=small
+05/18/2021 23:24:49;S;819581.sdb;user=184033040 group=phosphorus project=_pbs_project_default jobname=j40 queue=small ctime=1621360489 qtime=1621360489 etime=1621360489 start=1621360489 exec_host=mom2/85*40 exec_vnode=(iitb-xc50_297:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:25:10;Q;819584.sdb;queue=small
+05/18/2021 23:25:10;S;819584.sdb;user=164033048 group=macrocycliclab project=_pbs_project_default jobname=1-H queue=small ctime=1621360510 qtime=1621360510 etime=1621360510 start=1621360510 exec_host=mom1/100*40 exec_vnode=(iitb-xc50_299:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:25:42;Q;819588.sdb;queue=gpuq
+05/18/2021 23:25:42;S;819588.sdb;user=184363001 group=SMCF project=_pbs_project_default jobname=k_raju_2.05_3.00 queue=gpuq ctime=1621360542 qtime=1621360542 etime=1621360542 start=1621360542 exec_host=mom2/86*18 exec_vnode=(iitb-xc50_13:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=true:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:25:46;Q;819590.sdb;queue=small
+05/18/2021 23:25:46;S;819590.sdb;user=164033048 group=macrocycliclab project=_pbs_project_default jobname=1-H queue=small ctime=1621360546 qtime=1621360546 etime=1621360546 start=1621360546 exec_host=mom1/101*40 exec_vnode=(iitb-xc50_302:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:26:01;Q;819592.sdb;queue=small
+05/18/2021 23:26:01;S;819592.sdb;user=vinaypd group=CFDLab project=_pbs_project_default jobname=RUN queue=small ctime=1621360561 qtime=1621360561 etime=1621360561 start=1621360561 exec_host=mom2/87*40 exec_vnode=(iitb-xc50_303:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:26:03;Q;819594.sdb;queue=small
+05/18/2021 23:26:11;Q;819595.sdb;queue=small
+05/18/2021 23:26:22;Q;819597.sdb;queue=small
+05/18/2021 23:26:31;Q;819599.sdb;queue=small
+05/18/2021 23:26:31;S;819599.sdb;user=194030006 group=sunoj project=_pbs_project_default jobname=ab41 queue=small ctime=1621360591 qtime=1621360591 etime=1621360591 start=1621360591 exec_host=mom1/102*40 exec_vnode=(iitb-xc50_301:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:27:05;D;819032.sdb;requestor=a_jain@nid00077
+05/18/2021 23:27:14;Q;819605.sdb;queue=small
+05/18/2021 23:27:14;S;819605.sdb;user=vinaypd group=CFDLab project=_pbs_project_default jobname=RUN queue=small ctime=1621360634 qtime=1621360634 etime=1621360634 start=1621360634 exec_host=mom2/88*40 exec_vnode=(iitb-xc50_305:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40 Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:27:15;Q;819606.sdb;queue=regular
+05/18/2021 23:27:22;Q;819607.sdb;queue=gpuq
+05/18/2021 23:27:22;S;819607.sdb;user=nawaf.a group=ThinFilmPV project=_pbs_project_default jobname=HPT5 queue=gpuq ctime=1621360642 qtime=1621360642 etime=1621360642 start=1621360642 exec_host=mom1/103*18 exec_vnode=(iitb-xc50_15:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:27:23;Q;819609.sdb;queue=small
+05/18/2021 23:27:23;S;819609.sdb;user=184033040 group=phosphorus project=_pbs_project_default jobname=j41 queue=small ctime=1621360643 qtime=1621360643 etime=1621360643 start=1621360643 exec_host=mom2/89*40 exec_vnode=(iitb-xc50_217:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:27:46;Q;819612.sdb;queue=small
+05/18/2021 23:27:46;S;819612.sdb;user=184033040 group=phosphorus project=_pbs_project_default jobname=j42 queue=small ctime=1621360666 qtime=1621360666 etime=1621360666 start=1621360666 exec_host=mom1/104*40 exec_vnode=(iitb-xc50_307:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:28:17;Q;819616.sdb;queue=small
+05/18/2021 23:28:57;Q;819621.sdb;queue=gpuq
+05/18/2021 23:28:57;S;819621.sdb;user=174303024 group=ProteinCrystalGrp project=_pbs_project_default jobname=gmx_gpu queue=gpuq ctime=1621360737 qtime=1621360737 etime=1621360737 start=1621360737 exec_host=mom2/90*18 exec_vnode=(iitb-xc50_21:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:29:14;D;819609.sdb;requestor=184033040@nid00077
+05/18/2021 23:29:20;E;819609.sdb;user=184033040 group=phosphorus project=_pbs_project_default accounting_id="0x320000004e" jobname=j41 queue=small ctime=1621360643 qtime=1621360643 etime=1621360643 start=1621360643 exec_host=mom2/89*40 exec_vnode=(iitb-xc50_217:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=3160 alt_id=65110 end=1621360760 Exit_status=271 resources_used.cpupercent=0 resources_used.cput=00:00:00 resources_used.mem=13268kb resources_used.ncpus=40 resources_used.vmem=214976kb resources_used.walltime=00:01:53 run_count=1
+05/18/2021 23:29:49;Q;819627.sdb;queue=small
+05/18/2021 23:29:56;Q;819629.sdb;queue=small
+05/18/2021 23:30:03;Q;819631.sdb;queue=small
+05/18/2021 23:30:04;Q;819632.sdb;queue=gpuq
+05/18/2021 23:30:04;S;819632.sdb;user=k.sharma group=SMRL project=_pbs_project_default jobname=k_raju_0_1.00 queue=gpuq ctime=1621360804 qtime=1621360804 etime=1621360804 start=1621360804 exec_host=mom2/89*18 exec_vnode=(iitb-xc50_20:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=true:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:30:16;Q;819634.sdb;queue=gpuq
+05/18/2021 23:30:17;S;819634.sdb;user=k.sharma group=SMRL project=_pbs_project_default jobname=k_raju_1.05_2.00 queue=gpuq ctime=1621360816 qtime=1621360816 etime=1621360816 start=1621360817 exec_host=mom1/105*18 exec_vnode=(iitb-xc50_23:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=true:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:30:22;Q;819636.sdb;queue=small
+05/18/2021 23:30:23;Q;819637.sdb;queue=small
+05/18/2021 23:30:23;S;819637.sdb;user=184033040 group=phosphorus project=_pbs_project_default jobname=j43 queue=small ctime=1621360823 qtime=1621360823 etime=1621360823 start=1621360823 exec_host=mom2/91*40 exec_vnode=(iitb-xc50_217:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:30:30;Q;819638.sdb;queue=small
+05/18/2021 23:30:30;Q;819639.sdb;queue=small
+05/18/2021 23:30:30;S;819638.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default jobname=a queue=small ctime=1621360830 qtime=1621360830 etime=1621360830 start=1621360830 exec_host=mom1/106*40 exec_vnode=(iitb-xc50_306:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:30:37;E;819638.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default accounting_id="0x130000004b" jobname=a queue=small ctime=1621360830 qtime=1621360830 etime=1621360830 start=1621360830 exec_host=mom1/106*40 exec_vnode=(iitb-xc50_306:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=4770 alt_id=65116 end=1621360837 Exit_status=0 resources_used.cpupercent=19 resources_used.cput=00:00:01 resources_used.mem=0kb resources_used.ncpus=40 resources_used.vmem=0kb resources_used.walltime=00:00:05 run_count=1
+05/18/2021 23:30:49;Q;819642.sdb;queue=small
+05/18/2021 23:30:49;S;819642.sdb;user=194030006 group=sunoj project=_pbs_project_default jobname=ab42 queue=small ctime=1621360849 qtime=1621360849 etime=1621360849 start=1621360849 exec_host=mom1/106*40 exec_vnode=(iitb-xc50_306:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:30:52;Q;819643.sdb;queue=small
+05/18/2021 23:30:52;S;819643.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default jobname=a queue=small ctime=1621360852 qtime=1621360852 etime=1621360852 start=1621360852 exec_host=mom2/92*40 exec_vnode=(iitb-xc50_132:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:31:29;E;819643.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default accounting_id="0x3200000052" jobname=a queue=small ctime=1621360852 qtime=1621360852 etime=1621360852 start=1621360852 exec_host=mom2/92*40 exec_vnode=(iitb-xc50_132:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=4616 alt_id=65118 end=1621360889 Exit_status=0 resources_used.cpupercent=14 resources_used.cput=00:00:01 resources_used.mem=12332kb resources_used.ncpus=40 resources_used.vmem=172544kb resources_used.walltime=00:00:33 run_count=1
+05/18/2021 23:31:40;Q;819649.sdb;queue=small
+05/18/2021 23:31:40;S;819649.sdb;user=154030022 group=phosphorus project=_pbs_project_default jobname=j32 queue=small ctime=1621360900 qtime=1621360900 etime=1621360900 start=1621360900 exec_host=mom2/92*40 exec_vnode=(iitb-xc50_132:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:31:52;D;819649.sdb;requestor=154030022@nid00077
+05/18/2021 23:32:03;E;819649.sdb;user=154030022 group=phosphorus project=_pbs_project_default accounting_id="0x3200000053" jobname=j32 queue=small ctime=1621360900 qtime=1621360900 etime=1621360900 start=1621360900 exec_host=mom2/92*40 exec_vnode=(iitb-xc50_132:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=4948 alt_id=65119 end=1621360923 Exit_status=271 resources_used.cpupercent=0 resources_used.cput=00:00:00 resources_used.mem=13344kb resources_used.ncpus=40 resources_used.vmem=214968kb resources_used.walltime=00:00:21 run_count=1
+05/18/2021 23:32:07;Q;819653.sdb;queue=small
+05/18/2021 23:32:07;S;819653.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default jobname=a queue=small ctime=1621360927 qtime=1621360927 etime=1621360927 start=1621360927 exec_host=mom2/92*40 exec_vnode=(iitb-xc50_132:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:32:26;Q;819656.sdb;queue=regular
+05/18/2021 23:32:33;Q;819658.sdb;queue=small
+05/18/2021 23:32:33;S;819658.sdb;user=154030022 group=phosphorus project=_pbs_project_default jobname=j31 queue=small ctime=1621360953 qtime=1621360953 etime=1621360953 start=1621360953 exec_host=mom2/93*40 exec_vnode=(iitb-xc50_246:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:32:45;E;819658.sdb;user=154030022 group=phosphorus project=_pbs_project_default accounting_id="0x3200000055" jobname=j31 queue=small ctime=1621360953 qtime=1621360953 etime=1621360953 start=1621360953 exec_host=mom2/93*40 exec_vnode=(iitb-xc50_246:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=5437 alt_id=65121 end=1621360965 Exit_status=0 resources_used.cpupercent=0 resources_used.cput=00:00:00 resources_used.mem=0kb resources_used.ncpus=40 resources_used.vmem=0kb resources_used.walltime=00:00:08 run_count=1
+05/18/2021 23:32:49;Q;819660.sdb;queue=small
+05/18/2021 23:32:49;S;819660.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default jobname=a queue=small ctime=1621360969 qtime=1621360969 etime=1621360969 start=1621360969 exec_host=mom2/93*40 exec_vnode=(iitb-xc50_246:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:32:56;Q;819662.sdb;queue=small
+05/18/2021 23:32:56;S;819662.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default jobname=a queue=small ctime=1621360976 qtime=1621360976 etime=1621360976 start=1621360976 exec_host=mom1/107*40 exec_vnode=(iitb-xc50_126:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:33:04;Q;819664.sdb;queue=small
+05/18/2021 23:33:04;S;819664.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default jobname=a queue=small ctime=1621360984 qtime=1621360984 etime=1621360984 start=1621360984 exec_host=mom2/94*40 exec_vnode=(iitb-xc50_192:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:33:04;E;819662.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default accounting_id="0x130000004d" jobname=a queue=small ctime=1621360976 qtime=1621360976 etime=1621360976 start=1621360976 exec_host=mom1/107*40 exec_vnode=(iitb-xc50_126:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=6049 alt_id=65123 end=1621360984 Exit_status=0 resources_used.cpupercent=33 resources_used.cput=00:00:01 resources_used.mem=0kb resources_used.ncpus=40 resources_used.vmem=0kb resources_used.walltime=00:00:03 run_count=1
+05/18/2021 23:33:09;Q;819665.sdb;queue=small
+05/18/2021 23:33:09;S;819665.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default jobname=a queue=small ctime=1621360989 qtime=1621360989 etime=1621360989 start=1621360989 exec_host=mom1/107*40 exec_vnode=(iitb-xc50_126:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:33:13;E;819664.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default accounting_id="0x3200000057" jobname=a queue=small ctime=1621360984 qtime=1621360984 etime=1621360984 start=1621360984 exec_host=mom2/94*40 exec_vnode=(iitb-xc50_192:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=5961 alt_id=65124 end=1621360993 Exit_status=0 resources_used.cpupercent=25 resources_used.cput=00:00:01 resources_used.mem=0kb resources_used.ncpus=40 resources_used.vmem=0kb resources_used.walltime=00:00:04 run_count=1
+05/18/2021 23:33:15;Q;819667.sdb;queue=gpuq
+05/18/2021 23:33:15;S;819667.sdb;user=k.sharma group=SMRL project=_pbs_project_default jobname=k_raju_0_1.00 queue=gpuq ctime=1621360995 qtime=1621360995 etime=1621360995 start=1621360995 exec_host=mom1/108*18 exec_vnode=(iitb-xc50_24:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=true:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:33:16;E;819665.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default accounting_id="0x130000004e" jobname=a queue=small ctime=1621360989 qtime=1621360989 etime=1621360989 start=1621360989 exec_host=mom1/107*40 exec_vnode=(iitb-xc50_126:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=6337 alt_id=65125 end=1621360996 Exit_status=0 resources_used.cpupercent=25 resources_used.cput=00:00:01 resources_used.mem=0kb resources_used.ncpus=40 resources_used.vmem=0kb resources_used.walltime=00:00:04 run_count=1
+05/18/2021 23:33:19;Q;819668.sdb;queue=small
+05/18/2021 23:33:19;S;819668.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default jobname=a queue=small ctime=1621360999 qtime=1621360999 etime=1621360999 start=1621360999 exec_host=mom2/94*40 exec_vnode=(iitb-xc50_126:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:33:27;Q;819670.sdb;queue=gpuq
+05/18/2021 23:33:27;S;819670.sdb;user=k.sharma group=SMRL project=_pbs_project_default jobname=k_raju_1.05_2.00 queue=gpuq ctime=1621361007 qtime=1621361007 etime=1621361007 start=1621361007 exec_host=mom1/107*18 exec_vnode=(iitb-xc50_22:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=true:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:33:27;E;819668.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default accounting_id="0x3200000058" jobname=a queue=small ctime=1621360999 qtime=1621360999 etime=1621360999 start=1621360999 exec_host=mom2/94*40 exec_vnode=(iitb-xc50_126:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=6249 alt_id=65127 end=1621361007 Exit_status=0 resources_used.cpupercent=25 resources_used.cput=00:00:01 resources_used.mem=0kb resources_used.ncpus=40 resources_used.vmem=0kb resources_used.walltime=00:00:04 run_count=1
+05/18/2021 23:33:32;Q;819671.sdb;queue=gpuq
+05/18/2021 23:33:32;S;819671.sdb;user=k.sharma group=SMRL project=_pbs_project_default jobname=k_raju_2.05_3.00 queue=gpuq ctime=1621361012 qtime=1621361012 etime=1621361012 start=1621361012 exec_host=mom2/94*18 exec_vnode=(iitb-xc50_25:ncpus=18) Resource_List.ncpus=18 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=18:accelerator=true:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:33:39;Q;819673.sdb;queue=small
+05/18/2021 23:33:39;S;819673.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default jobname=a queue=small ctime=1621361019 qtime=1621361019 etime=1621361019 start=1621361019 exec_host=mom2/95*40 exec_vnode=(iitb-xc50_126:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:33:47;Q;819675.sdb;queue=small
+05/18/2021 23:33:47;S;819675.sdb;user=164033049 group=AdvMaterialsGrp project=_pbs_project_default jobname=a queue=small ctime=1621361027 qtime=1621361027 etime=1621361027 start=1621361027 exec_host=mom1/109*40 exec_vnode=(iitb-xc50_192:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:34:22;Q;819679.sdb;queue=small
+05/18/2021 23:34:35;Q;819682.sdb;queue=small
+05/18/2021 23:35:12;Q;819686.sdb;queue=small
+05/18/2021 23:36:28;Q;819695.sdb;queue=small
+05/18/2021 23:37:22;Q;819701.sdb;queue=small
+05/18/2021 23:37:28;Q;819703.sdb;queue=small
+05/18/2021 23:37:47;D;819701.sdb;requestor=164033049@nid00077
+05/18/2021 23:37:51;Q;819706.sdb;queue=small
+05/18/2021 23:38:55;Q;819714.sdb;queue=regular
+05/18/2021 23:39:10;Q;819716.sdb;queue=small
+05/18/2021 23:39:22;Q;819718.sdb;queue=regular
+05/18/2021 23:39:38;D;819703.sdb;requestor=194030006@nid00077
+05/18/2021 23:39:50;Q;819722.sdb;queue=small
+05/18/2021 23:40:13;Q;819726.sdb;queue=small
+05/18/2021 23:40:18;Q;819727.sdb;queue=small
+05/18/2021 23:40:24;Q;819729.sdb;queue=small
+05/18/2021 23:40:30;Q;819730.sdb;queue=small
+05/18/2021 23:40:37;Q;819732.sdb;queue=small
+05/18/2021 23:40:41;Q;819733.sdb;queue=small
+05/18/2021 23:40:54;Q;819736.sdb;queue=small
+05/18/2021 23:41:18;Q;819739.sdb;queue=small
+05/18/2021 23:41:24;Q;819741.sdb;queue=small
+05/18/2021 23:41:48;Q;819744.sdb;queue=small
+05/18/2021 23:41:50;Q;819745.sdb;queue=small
+05/18/2021 23:41:55;Q;819747.sdb;queue=small
+05/18/2021 23:42:30;Q;819751.sdb;queue=small
+05/18/2021 23:42:39;Q;819753.sdb;queue=small
+05/18/2021 23:42:45;Q;819755.sdb;queue=small
+05/18/2021 23:42:50;Q;819756.sdb;queue=small
+05/18/2021 23:43:03;Q;819759.sdb;queue=small
+05/18/2021 23:43:11;Q;819760.sdb;queue=small
+05/18/2021 23:43:28;Q;819763.sdb;queue=small
+05/18/2021 23:43:30;Q;819764.sdb;queue=small
+05/18/2021 23:43:37;Q;819766.sdb;queue=small
+05/18/2021 23:43:52;Q;819768.sdb;queue=small
+05/18/2021 23:45:12;Q;819777.sdb;queue=regular
+05/18/2021 23:45:14;Q;819779.sdb;queue=small
+05/18/2021 23:45:33;Q;819782.sdb;queue=regular
+05/18/2021 23:45:34;Q;819783.sdb;queue=small
+05/18/2021 23:45:56;Q;819786.sdb;queue=gpuq
+05/18/2021 23:45:57;Q;819787.sdb;queue=small
+05/18/2021 23:46:17;Q;819790.sdb;queue=small
+05/18/2021 23:46:23;Q;819792.sdb;queue=small
+05/18/2021 23:46:43;Q;819795.sdb;queue=small
+05/18/2021 23:46:50;Q;819796.sdb;queue=small
+05/18/2021 23:47:17;Q;819800.sdb;queue=small
+05/18/2021 23:47:52;Q;819804.sdb;queue=small
+05/18/2021 23:48:11;Q;819807.sdb;queue=small
+05/18/2021 23:48:28;Q;819810.sdb;queue=small
+05/18/2021 23:49:30;Q;819817.sdb;queue=small
+05/18/2021 23:50:13;Q;819823.sdb;queue=small
+05/18/2021 23:52:13;Q;819836.sdb;queue=small
+05/18/2021 23:52:19;Q;819837.sdb;queue=small
+05/18/2021 23:52:34;Q;819840.sdb;queue=small
+05/18/2021 23:52:41;Q;819841.sdb;queue=small
+05/18/2021 23:53:14;Q;819846.sdb;queue=regular
+05/18/2021 23:53:50;E;819124.sdb;user=184123006 group=shuklagroup project=_pbs_project_default accounting_id="0x3200000022" jobname=Pt queue=small ctime=1621357113 qtime=1621357113 etime=1621357113 start=1621357113 exec_host=mom2/42*40 exec_vnode=(iitb-xc50_227:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 session=22666 alt_id=65028 end=1621362230 Exit_status=0 resources_used.cpupercent=8 resources_used.cput=00:00:01 resources_used.mem=13144kb resources_used.ncpus=40 resources_used.vmem=218396kb resources_used.walltime=01:25:13 run_count=1
+05/18/2021 23:53:52;S;819129.sdb;user=184123006 group=shuklagroup project=_pbs_project_default jobname=Sc queue=small ctime=1621357142 qtime=1621357142 etime=1621357142 start=1621362232 exec_host=mom2/42*40 exec_vnode=(iitb-xc50_227:ncpus=40) Resource_List.ncpus=40 Resource_List.nodect=1 Resource_List.place=pack Resource_List.select=1:ncpus=40:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=96:00:00 resource_assigned.mem=201326592kb resource_assigned.ncpus=40 
+05/18/2021 23:54:27;Q;819854.sdb;queue=gpuq
+05/18/2021 23:57:13;Q;819872.sdb;queue=small
+05/18/2021 23:58:02;Q;819877.sdb;queue=gpuq
+05/18/2021 23:58:02;S;819877.sdb;user=174033020 group=NSMgroup project=_pbs_project_default jobname=3 queue=gpuq ctime=1621362482 qtime=1621362482 etime=1621362482 start=1621362482 exec_host=mom1/110 exec_vnode=(iitb-xc50_27:ncpus=1) Resource_List.ncpus=1 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=1:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
+05/18/2021 23:58:12;E;819877.sdb;user=174033020 group=NSMgroup project=_pbs_project_default accounting_id="0x1300000052" jobname=3 queue=gpuq ctime=1621362482 qtime=1621362482 etime=1621362482 start=1621362482 exec_host=mom1/110 exec_vnode=(iitb-xc50_27:ncpus=1) Resource_List.ncpus=1 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=1:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 session=12301 alt_id=65133 end=1621362492 Exit_status=1 resources_used.cpupercent=19 resources_used.cput=00:00:01 resources_used.mem=0kb resources_used.ncpus=1 resources_used.vmem=0kb resources_used.walltime=00:00:05 run_count=1
+05/18/2021 23:59:32;Q;819887.sdb;queue=small
+05/18/2021 23:59:39;Q;819889.sdb;queue=gpuq
+05/18/2021 23:59:39;S;819889.sdb;user=174033020 group=NSMgroup project=_pbs_project_default jobname=3 queue=gpuq ctime=1621362579 qtime=1621362579 etime=1621362579 start=1621362579 exec_host=mom1/110 exec_vnode=(iitb-xc50_27:ncpus=1) Resource_List.ncpus=1 Resource_List.nodect=1 Resource_List.place=scatter Resource_List.select=1:ncpus=1:vntype=cray_compute Resource_List.vntype=cray_compute Resource_List.walltime=120:00:00 resource_assigned.mem=67108864kb resource_assigned.ncpus=18 resource_assigned.naccelerators=1 resource_assigned.accelerator_memory=16384mb 
