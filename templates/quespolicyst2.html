@@ -22,10 +22,11 @@
 
         /* Sticky Header and Navigation */
         .header-nav-container {
-            position: sticky;
+        /*  position: sticky;  */
             top: 0;
             background-color: #f0f8ff; /* Match body background */
             z-index: 100; /* Ensure it's above other content */
+            
         }
 
         h1 {
@@ -239,19 +240,299 @@
         background-color: black;
         color: white;
     }
+
+     /* Responsive */
+     @media (max-width: 768px) {
+        nav ul {
+            flex-direction: column;
+            display: none;
+            width: 100%;
+        }
+
+        nav ul.active {
+            display: flex;
+        }
+
+        .hamburger {
+            display: flex;
+        }
+
+        nav li {
+            width: 100%;
+        }
+
+        nav li a {
+            padding: 10px 15px;
+        }
+
+        .dropdown, .nested-dropdown {
+            position: static;
+        }
+
+        nav li:hover > .dropdown,
+        .dropdown li:hover > .nested-dropdown {
+            display: none;
+        }
+
+        nav li:focus-within > .dropdown,
+        .dropdown li:focus-within > .nested-dropdown {
+            display: block;
+        }
+    }
+
+    @media (max-width: 1024px) {
+        .header-nav-container {
+            padding: 0.5rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .header-nav-container {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .header-nav-container {
+            padding: 0.25rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        nav ul {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        nav ul li {
+            width: 100%;
+            text-align: center;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .qstat-container {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .chart-container, 
+        .qstat-container img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .info-section {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .info-box {
+            width: 100%;
+            padding: 10px 0;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .team-member {
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .team-container {
+            justify-content: center;
+        }
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 20px;
+    }
+
+    nav li {
+        position: relative;
+    }
+
+    nav li a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        padding: 10px;
+        display: block;
+    }
+
+    /* Dropdowns */
+    .dropdown, .nested-dropdown {
+        display: none;
+        position: absolute;
+        left: 0;
+        background-color: #f9f9f9;
+        padding: 0;
+        z-index: 999;
+    }
+
+    nav li:hover > .dropdown {
+        display: block;
+    }
+
+    .dropdown li:hover > .nested-dropdown {
+        display: block;
+        left: 100%;
+        top: 0;
+    }
+
+    /* Hamburger */
+    .hamburger {
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 25px;
+        height: 18px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        margin: 10px;
+    }
+
+    .hamburger span {
+        display: block;
+        height: 3px;
+        background-color: black;
+        border-radius: 2px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        nav ul {
+            flex-direction: column;
+            display: none;
+            width: 100%;
+        }
+
+        nav ul.active {
+            display: flex;
+        }
+
+        .hamburger {
+            display: flex;
+        }
+
+        nav li {
+            width: 100%;
+        }
+
+        nav li a {
+            padding: 10px 15px;
+        }
+
+        .dropdown, .nested-dropdown {
+            position: static;
+        }
+
+        nav li:hover > .dropdown,
+        .dropdown li:hover > .nested-dropdown {
+            display: none;
+        }
+
+        nav li:focus-within > .dropdown,
+        .dropdown li:focus-within > .nested-dropdown {
+            display: block;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .qstat-container img {
+            display: none;
+        }
+    }
     
+    .table-container {
+        overflow-x: auto;
+        margin: 0 auto;
+        max-width: 100%;
+        padding: 1rem;
+        box-sizing: border-box;
+        text-align: center;
+        }
+
+        table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 0 auto;
+        min-width: 600px; /* Ensures horizontal scroll on mobile */
+        }
+
+        th, td {
+        padding: 10px;
+        border: 1px solid #ccc;
+        text-align: center;
+        white-space: nowrap;
+        }
+
+        @media (max-width: 768px) {
+        table {
+            min-width: 700px;
+        }
+        }
+
+        .footer-section {
+    background-color: #e0e0e0; /* Slightly darker grey */
+    /* padding: 40px 20px; */
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #f2f2f2; /* Match website background */
+    padding: 10px 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.logo {
+    height: 60px;
+    background-color: #f2f2f2; /* Match site background if needed */
+    border-radius: 8px; /* Optional: for smoother edge look */
+}
+
+.bottom-logo {
+    display: block;
+    width: 100%;         /* Make image fill its container's width */
+    height: auto;        /* Maintain aspect ratio */
+    max-width: 150px;    /* Optional: limit max width if needed */
+    margin-top: 10px;    /* Space from the text above */
+}
+
     </style>
 </head>
 <body>
 
     <div class="header-nav-container">
-        <h1>
+        <h1 class="header-title">
             <a href="{{ url_for('index') }}">
-                <img src="{{ url_for('static', filename='image.png') }}" alt="IITB Logo" class="logo">
+                <img src="{{ url_for('static', filename='download.jpeg') }}" alt="IITB Logo" class="logo">
             </a>
             High Performance And AI / ML Computing Facility IITB
-        </h1>        
+        </h1>       
         
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button> 
+
         <nav>
             <ul>
                 <li><a href="{{ url_for('index') }}">HOME</a></li>
@@ -264,16 +545,16 @@
                                 <li>
                                     <a href="{{ url_for('applicationst2') }}">Spacetime-2 (CrayXc50)</a>
                                 </li>                                
-                                <li><a href="#">HPC-2 (HpeCray)</a></li>
-                                <li><a href="#">Pragya (AiML)</a></li>
+                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
+                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
                             </ul>
                         </li>
                         <li>
                             <a href="#">Platform</a>
                             <ul class="nested-dropdown">
                                 <li><a href="{{ url_for('platformst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <li><a href="#">HPC-2 (HpeCray)</a></li>
-                                <li><a href="#">Pragya (AiML)</a></li>
+                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
+                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
                             </ul>
                         </li>
                     </ul>
@@ -285,16 +566,16 @@
                             <a href="#">General Terms and Conditions</a>
                             <ul class="nested-dropdown">
                                 <li><a href="{{ url_for('tncst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <li><a href="#">HPC-2 (HpeCray)</a></li>
-                                <li><a href="#">Pragya (AiML)</a></li>
+                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
+                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
                             </ul>
                         </li>
                         <li>
                             <a href="#">Job Queue Policy</a>
                             <ul class="nested-dropdown">
                                 <li><a href="{{ url_for('quespolicyst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <li><a href="#">HPC-2 (HpeCray)</a></li>
-                                <li><a href="#">Pragya (AiML)</a></li>
+                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
+                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
                             </ul>
                         </li>
                     </ul>
@@ -303,8 +584,8 @@
                     <a href="#">MANUALS</a>
                     <ul class="dropdown">
                         <li><a href="{{ url_for('st2manuals') }}">Spacetime-2 (CrayXc50)</a></li>
-                        <li><a href="#">HPC-2 (HpeCray)</a></li>
-                        <li><a href="#">Pragya (AiML)</a></li>
+                        <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
+                        <!-- <li><a href="#">Pragya (AiML)</a></li> -->
                     </ul>
                 </li>
                 <li><a href="{{ url_for('our_team') }}">OUR TEAM</a></li>
@@ -313,101 +594,114 @@
         </nav>
     </div>
 
-    <h2>Queue Limits</h2>
-    <table>
-        <tr>
-            <th>Queue</th>
-            <th>Node Type</th>
-            <th>Max Nodes per Job (assoc'd cores)</th>
-            <th>Max Duration</th>
-            <th>Max Jobs in Queue</th>
-            <th>Max Jobs Running at a Time</th>
-        </tr>
-        <tr>
-            <td>devel</td>
-            <td>CPU</td>
-            <td>2 (80 cores)</td>
-            <td>40 Minutes</td>
-            <td>2</td>
-            <td>1</td>
-        </tr>
-        <tr>
-            <td>small</td>
-            <td>CPU only</td>
-            <td>1 (40 cores)</td>
-            <td>96 hours</td>
-            <td>50 (for group), 10 (for any user)</td>
-            <td>35 (for group), 5 (for any user)</td>
-        </tr>
-        <tr>
-            <td>regular</td>
-            <td>CPU only</td>
-            <td>2 to 32 (80 to 1280 cores)</td>
-            <td>96 hours</td>
-            <td>20 (for group), 8 (for any user)</td>
-            <td>10 (for group), 4 (for any user)</td>
-        </tr>
-        <tr>
-            <td>gpuq</td>
-            <td>GPU</td>
-            <td>3 (3 P100 cards)</td>
-            <td>120 hours</td>
-            <td>8</td>
-            <td>5</td>
-        </tr>
-        <tr>
-            <td>himem</td>
-            <td>CPU with 1.5 TB of RAM</td>
-            <td>2 (80 cores)</td>
-            <td>48 hours</td>
-            <td>2</td>
-            <td>1</td>
-        </tr>
-        <tr>
-            <td>little</td>
-            <td>CPU only (serial jobs)</td>
-            <td>1 (1 core)</td>
-            <td>192 hours</td>
-            <td>60 (for group), 20 (for any user)</td>
-            <td>40</td>
-        </tr>
-        <tr>
-            <td>little_1tb</td>
-            <td>CPU only (serial jobs) (mem/core > 16 GB)</td>
-            <td>1 (1 core)</td>
-            <td>192 hours</td>
-            <td>40</td>
-            <td>20</td>
-        </tr>
-    </table>
+    <h2 style="text-align: center;">Queue Limits</h2>
 
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>Queue</th>
+        <th>Node Type</th>
+        <th>Max Nodes per Job (assoc'd cores)</th>
+        <th>Max Duration</th>
+        <th>Max Jobs in Queue</th>
+        <th>Max Jobs Running at a Time</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>devel</td>
+        <td>CPU</td>
+        <td>2 (80 cores)</td>
+        <td>40 Minutes</td>
+        <td>2</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>small</td>
+        <td>CPU only</td>
+        <td>1 (40 cores)</td>
+        <td>96 hours</td>
+        <td>50 (for group), 10 (for any user)</td>
+        <td>35 (for group), 5 (for any user)</td>
+      </tr>
+      <tr>
+        <td>regular</td>
+        <td>CPU only</td>
+        <td>2 to 32 (80 to 1280 cores)</td>
+        <td>96 hours</td>
+        <td>20 (for group), 8 (for any user)</td>
+        <td>10 (for group), 4 (for any user)</td>
+      </tr>
+      <tr>
+        <td>gpuq</td>
+        <td>GPU</td>
+        <td>3 (3 P100 cards)</td>
+        <td>120 hours</td>
+        <td>8</td>
+        <td>5</td>
+      </tr>
+      <tr>
+        <td>himem</td>
+        <td>CPU with 1.5 TB of RAM</td>
+        <td>2 (80 cores)</td>
+        <td>48 hours</td>
+        <td>2</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>little</td>
+        <td>CPU only (serial jobs)</td>
+        <td>1 (1 core)</td>
+        <td>192 hours</td>
+        <td>60 (for group), 20 (for any user)</td>
+        <td>40</td>
+      </tr>
+      <tr>
+        <td>little_1tb</td>
+        <td>CPU only (serial jobs) (mem/core > 16 GB)</td>
+        <td>1 (1 core)</td>
+        <td>192 hours</td>
+        <td>40</td>
+        <td>20</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+    <script>
+        function toggleMenu() {
+        document.querySelector('nav ul').classList.toggle('active');
+    }
+    </script>
+
+<div class="footer-section">
     <div class="info-section">
         <!-- Left Column: Problem Reporting -->
         <div class="info-box">
             <h2 class="left-title">Problem Reporting</h2>
             <div class="underline"></div>
-                <p class="info-text">
-                    Faculty members can fill out the form to report any issues or concerns clearly, specifying the problem details.
-                    Please provide a brief description of the issue you are facing and any steps taken to resolve it.
-                </p>
-                <button class="request-btn" onclick="window.open('https://help.cc.iitb.ac.in/', '_blank');">
-                    ✅ Report Problem Here
-                </button>
-                
-                
-            </h2>
+            <p class="info-text">
+                Faculty members can fill out the form to report any issues or concerns clearly, specifying the problem details.
+                Please provide a brief description of the issue you are facing and any steps taken to resolve it.
+            </p>
+            <button class="request-btn" onclick="window.open('https://help.cc.iitb.ac.in/', '_blank');">
+                ✅ Report Problem Here
+            </button>
         </div>
-    
+
         <!-- Center Column: Computer Centre -->
         <div class="info-box">
             <h2 class="center-title">
                 <a href="https://www.cc.iitb.ac.in" target="_blank">
                     Computer Centre <br>
                     <span class="small-text">Indian Institute of Technology Bombay</span>
+                    <img src="{{ url_for('static', filename='iitb_diamond.png') }}" alt="IITB Logo" class="bottom-logo">
                 </a>
             </h2>
         </div>
-    
+
         <!-- Right Column: Get an Account -->
         <div class="info-box">
             <h2 class="right-title">GET AN ACCOUNT</h2>
@@ -422,6 +716,7 @@
             </button>
         </div>
     </div>
+</div>
 
 </body>
 </html>

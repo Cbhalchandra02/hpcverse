@@ -192,6 +192,35 @@
     background-color: #45a049; /* Darker green on hover */
 }
 
+.footer-section {
+    background-color: #e0e0e0; /* Slightly darker grey */
+   /* padding: 40px 20px; */
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #f2f2f2; /* Match website background */
+    padding: 10px 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.logo {
+    height: 60px;
+    background-color: #f2f2f2; /* Match site background if needed */
+    border-radius: 8px; /* Optional: for smoother edge look */
+}
+
+.bottom-logo {
+    display: block;
+    width: 100%;         /* Make image fill its container's width */
+    height: auto;        /* Maintain aspect ratio */
+    max-width: 150px;    /* Optional: limit max width if needed */
+    margin-top: 10px;    /* Space from the text above */
+}
+
     </style>
 </head>
 <body>
@@ -359,11 +388,47 @@
     </script>    
 
     <!-- Go to Homepage Button - Wrapper div for centering -->
-<div class="go-to-homepage-container">
-    <a href="{{ url_for('index') }}">
-        <button class="go-to-homepage-btn">Go to Homepage</button>
-    </a>
-</div>
+    <div class="footer-section">
+        <div class="info-section">
+            <!-- Left Column: Problem Reporting -->
+            <div class="info-box">
+                <h2 class="left-title">Problem Reporting</h2>
+                <div class="underline"></div>
+                <p class="info-text">
+                    Faculty members can fill out the form to report any issues or concerns clearly, specifying the problem details.
+                    Please provide a brief description of the issue you are facing and any steps taken to resolve it.
+                </p>
+                <button class="request-btn" onclick="window.open('https://help.cc.iitb.ac.in/', '_blank');">
+                    ✅ Report Problem Here
+                </button>
+            </div>
+    
+            <!-- Center Column: Computer Centre -->
+            <div class="info-box">
+                <h2 class="center-title">
+                    <a href="https://www.cc.iitb.ac.in" target="_blank">
+                        Computer Centre <br>
+                        <span class="small-text">Indian Institute of Technology Bombay</span>
+                        <img src="{{ url_for('static', filename='iitb_diamond.png') }}" alt="IITB Logo" class="bottom-logo">
+                    </a>
+                </h2>
+            </div>
+    
+            <!-- Right Column: Get an Account -->
+            <div class="info-box">
+                <h2 class="right-title">GET AN ACCOUNT</h2>
+                <div class="underline"></div>
+                <p class="info-text">
+                    Faculty members can simply fill the form with requirements and the tools clearly (Hardware and Software). 
+                    Please, mention in brief, the job you are going to run on the server.<br>
+                    You can look into the <strong>'PLATFORM'</strong> under <strong>'FACILITY'</strong> to check whether or not your requirement matches availability.
+                </p>
+                <button class="request-btn" onclick="window.open('https://hpcaccreq.iitb.ac.in/', '_blank');">
+                    ✅ SEND REQUEST
+                </button>
+            </div>
+        </div>
+    </div>
 
 </body>
 </html>

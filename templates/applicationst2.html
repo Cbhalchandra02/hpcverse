@@ -5,13 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spacetime-2 Applications</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    
     <style>
     /* Sticky Header and Navigation */
-        .header-nav-container {
-            position: sticky;
+    .header-nav-container {
+        /*  position: sticky;  */
             top: 0;
             background-color: #f0f8ff; /* Match body background */
             z-index: 100; /* Ensure it's above other content */
+            
         }
 
         h1 {
@@ -37,9 +39,16 @@
 
         /* Rest of your styles */
         h3 {
-            text-align: left;
+            text-align: center;
             color: #8B4513; /* Brown */
             margin-bottom: 10px;
+        }
+
+        .app-list {
+            width: fit-content;
+            margin: 0 auto;
+            padding-left: 1.2em; /* space for bullets */
+            text-align: left;
         }
 
     /* Link style */
@@ -226,17 +235,269 @@
         color: white;
     }
 
+     /* Responsive */
+     @media (max-width: 768px) {
+        nav ul {
+            flex-direction: column;
+            display: none;
+            width: 100%;
+        }
+
+        nav ul.active {
+            display: flex;
+        }
+
+        .hamburger {
+            display: flex;
+        }
+
+        nav li {
+            width: 100%;
+        }
+
+        nav li a {
+            padding: 10px 15px;
+        }
+
+        .dropdown, .nested-dropdown {
+            position: static;
+        }
+
+        nav li:hover > .dropdown,
+        .dropdown li:hover > .nested-dropdown {
+            display: none;
+        }
+
+        nav li:focus-within > .dropdown,
+        .dropdown li:focus-within > .nested-dropdown {
+            display: block;
+        }
+    }
+
+    @media (max-width: 1024px) {
+        .header-nav-container {
+            padding: 0.5rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .header-nav-container {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .header-nav-container {
+            padding: 0.25rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        nav ul {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        nav ul li {
+            width: 100%;
+            text-align: center;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .qstat-container {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .chart-container, 
+        .qstat-container img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .info-section {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .info-box {
+            width: 100%;
+            padding: 10px 0;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .team-member {
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .team-container {
+            justify-content: center;
+        }
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 20px;
+    }
+
+    nav li {
+        position: relative;
+    }
+
+    nav li a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        padding: 10px;
+        display: block;
+    }
+
+    /* Dropdowns */
+    .dropdown, .nested-dropdown {
+        display: none;
+        position: absolute;
+        left: 0;
+        background-color: #f9f9f9;
+        padding: 0;
+        z-index: 999;
+    }
+
+    nav li:hover > .dropdown {
+        display: block;
+    }
+
+    .dropdown li:hover > .nested-dropdown {
+        display: block;
+        left: 100%;
+        top: 0;
+    }
+
+    /* Hamburger */
+    .hamburger {
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 25px;
+        height: 18px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        margin: 10px;
+    }
+
+    .hamburger span {
+        display: block;
+        height: 3px;
+        background-color: black;
+        border-radius: 2px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        nav ul {
+            flex-direction: column;
+            display: none;
+            width: 100%;
+        }
+
+        nav ul.active {
+            display: flex;
+        }
+
+        .hamburger {
+            display: flex;
+        }
+
+        nav li {
+            width: 100%;
+        }
+
+        nav li a {
+            padding: 10px 15px;
+        }
+
+        .dropdown, .nested-dropdown {
+            position: static;
+        }
+
+        nav li:hover > .dropdown,
+        .dropdown li:hover > .nested-dropdown {
+            display: none;
+        }
+
+        nav li:focus-within > .dropdown,
+        .dropdown li:focus-within > .nested-dropdown {
+            display: block;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .qstat-container img {
+            display: none;
+        }
+    }
+
+    .footer-section {
+    background-color: #e0e0e0; /* Slightly darker grey */
+     /* padding: 40px 20px; */
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #f2f2f2; /* Match website background */
+    padding: 10px 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.logo {
+    height: 60px;
+    background-color: #f2f2f2; /* Match site background if needed */
+    border-radius: 8px; /* Optional: for smoother edge look */
+}
+
+.bottom-logo {
+    display: block;
+    width: 100%;         /* Make image fill its container's width */
+    height: auto;        /* Maintain aspect ratio */
+    max-width: 150px;    /* Optional: limit max width if needed */
+    margin-top: 10px;    /* Space from the text above */
+}
+
     </style>
+
 </head>
 <body>
 
     <div class="header-nav-container">
-        <h1>
+        <h1 class="header-title">
             <a href="{{ url_for('index') }}">
-                <img src="{{ url_for('static', filename='image.png') }}" alt="IITB Logo" class="logo">
+                <img src="{{ url_for('static', filename='download.jpeg') }}" alt="IITB Logo" class="logo">
             </a>
             High Performance And AI / ML Computing Facility IITB
-        </h1>        
+        </h1>      
+        
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>       
         
         <nav>
             <ul>
@@ -250,16 +511,16 @@
                                 <li>
                                     <a href="{{ url_for('applicationst2') }}">Spacetime-2 (CrayXc50)</a>
                                 </li>                                
-                                <li><a href="#">HPC-2 (HpeCray)</a></li>
-                                <li><a href="#">Pragya (AiML)</a></li>
+                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
+                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
                             </ul>
                         </li>
                         <li>
                             <a href="#">Platform</a>
                             <ul class="nested-dropdown">
                                 <li><a href="{{ url_for('platformst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <li><a href="#">HPC-2 (HpeCray)</a></li>
-                                <li><a href="#">Pragya (AiML)</a></li>
+                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
+                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
                             </ul>
                         </li>
                     </ul>
@@ -271,16 +532,16 @@
                             <a href="#">General Terms and Conditions</a>
                             <ul class="nested-dropdown">
                                 <li><a href="{{ url_for('tncst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <li><a href="#">HPC-2 (HpeCray)</a></li>
-                                <li><a href="#">Pragya (AiML)</a></li>
+                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
+                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
                             </ul>
                         </li>
                         <li>
                             <a href="#">Job Queue Policy</a>
                             <ul class="nested-dropdown">
                                 <li><a href="{{ url_for('quespolicyst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <li><a href="#">HPC-2 (HpeCray)</a></li>
-                                <li><a href="#">Pragya (AiML)</a></li>
+                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
+                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
                             </ul>
                         </li>
                     </ul>
@@ -289,8 +550,8 @@
                     <a href="#">MANUALS</a>
                     <ul class="dropdown">
                         <li><a href="{{ url_for('st2manuals') }}">Spacetime-2 (CrayXc50)</a></li>
-                        <li><a href="#">HPC-2 (HpeCray)</a></li>
-                        <li><a href="#">Pragya (AiML)</a></li>
+                        <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
+                        <!-- <li><a href="#">Pragya (AiML)</a></li> -->
                     </ul>
                 </li>
                 <li><a href="{{ url_for('our_team') }}">OUR TEAM</a></li>
@@ -301,7 +562,7 @@
 
     <div class="content">
         <h3>Applications and Libraries Installed on Spacetime-2</h3>
-        <ul>
+        <ul class="app-list">
             <li>ABINIT</li>
             <li>Autodock Suit</li>
             <li>Basilisk</li>
@@ -328,11 +589,18 @@
         </ul>
     </div>
 
-    <div class="info-section">
-        <!-- Left Column: Problem Reporting -->
-        <div class="info-box">
-            <h2 class="left-title">Problem Reporting</h2>
-            <div class="underline"></div>
+    <script>
+        function toggleMenu() {
+        document.querySelector('nav ul').classList.toggle('active');
+    }
+    </script>
+    
+    <div class="footer-section">
+        <div class="info-section">
+            <!-- Left Column: Problem Reporting -->
+            <div class="info-box">
+                <h2 class="left-title">Problem Reporting</h2>
+                <div class="underline"></div>
                 <p class="info-text">
                     Faculty members can fill out the form to report any issues or concerns clearly, specifying the problem details.
                     Please provide a brief description of the issue you are facing and any steps taken to resolve it.
@@ -340,33 +608,32 @@
                 <button class="request-btn" onclick="window.open('https://help.cc.iitb.ac.in/', '_blank');">
                     ✅ Report Problem Here
                 </button>
-                
-                
-            </h2>
-        </div>
+            </div>
     
-        <!-- Center Column: Computer Centre -->
-        <div class="info-box">
-            <h2 class="center-title">
-                <a href="https://www.cc.iitb.ac.in" target="_blank">
-                    Computer Centre <br>
-                    <span class="small-text">Indian Institute of Technology Bombay</span>
-                </a>
-            </h2>
-        </div>
+            <!-- Center Column: Computer Centre -->
+            <div class="info-box">
+                <h2 class="center-title">
+                    <a href="https://www.cc.iitb.ac.in" target="_blank">
+                        Computer Centre <br>
+                        <span class="small-text">Indian Institute of Technology Bombay</span>
+                        <img src="{{ url_for('static', filename='iitb_diamond.png') }}" alt="IITB Logo" class="bottom-logo">
+                    </a>
+                </h2>
+            </div>
     
-        <!-- Right Column: Get an Account -->
-        <div class="info-box">
-            <h2 class="right-title">GET AN ACCOUNT</h2>
-            <div class="underline"></div>
-            <p class="info-text">
-                Faculty members can simply fill the form with requirements and the tools clearly (Hardware and Software). 
-                Please, mention in brief, the job you are going to run on the server.<br>
-                You can look into the <strong>'PLATFORM'</strong> under <strong>'FACILITY'</strong> to check whether or not your requirement matches availability.
-            </p>
-            <button class="request-btn" onclick="window.open('https://hpcaccreq.iitb.ac.in/', '_blank');">
-                ✅ SEND REQUEST
-            </button>
+            <!-- Right Column: Get an Account -->
+            <div class="info-box">
+                <h2 class="right-title">GET AN ACCOUNT</h2>
+                <div class="underline"></div>
+                <p class="info-text">
+                    Faculty members can simply fill the form with requirements and the tools clearly (Hardware and Software). 
+                    Please, mention in brief, the job you are going to run on the server.<br>
+                    You can look into the <strong>'PLATFORM'</strong> under <strong>'FACILITY'</strong> to check whether or not your requirement matches availability.
+                </p>
+                <button class="request-btn" onclick="window.open('https://hpcaccreq.iitb.ac.in/', '_blank');">
+                    ✅ SEND REQUEST
+                </button>
+            </div>
         </div>
     </div>
 
