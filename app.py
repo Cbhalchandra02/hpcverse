@@ -10,7 +10,7 @@ def get_group_data(database_name, table_name, is_cpu=True):
     conn = mysql.connector.connect(
         host='localhost',
         user='root',
-        password='hpcutilitydb',
+        password='021003',
         database=database_name
     )
     cursor = conn.cursor(dictionary=True)
@@ -55,7 +55,7 @@ def get_data_from_db(database_name, table_name):
     conn = mysql.connector.connect(
         host='localhost',
         user='root',
-        password='hpcutilitydb',
+        password='021003',
         database=database_name
     )
     cursor = conn.cursor(dictionary=True)
@@ -222,7 +222,7 @@ def get_total_running_jobs(database_name, table_name):
     conn = mysql.connector.connect(
         host='localhost',
         user='root',
-        password='hpcutilitydb',
+        password='021003',
         database=database_name
     )
     cursor = conn.cursor(dictionary=True)
@@ -249,7 +249,7 @@ def get_avg_wait_times(db_name):
     conn = mysql.connector.connect(
         host="localhost",
         user="root",
-        password="hpcutilitydb",
+        password="021003",
         database=db_name
     )
     cursor = conn.cursor(dictionary=True)
@@ -264,7 +264,7 @@ def get_cpu_hours_data_from_db():
     # Database connection details
     host = 'localhost'
     user = 'root'
-    password = 'hpcutilitydb'
+    password = '021003'
     database = 'hn1_db'
     
     # Connect to the MySQL database
@@ -433,7 +433,7 @@ def dashboard2():
 # Database connection
 db_config = {
     'user': 'root',
-    'password': 'hpcutilitydb',
+    'password': '021003',
     'host': 'localhost',
     'database': 'st2_db'
 }
@@ -576,7 +576,6 @@ def our_team():
     team_members = [
         {"name": "Prof. Shivasubramanian Gopalakrishnan", "role": "Head, Computer Centre", "phone": "+91-22-2576-7524", "email": "head.cc@iitb.ac.in", "image": "sgopal.jpg"},
         {"name": "Prof. R B Sunoj", "role": "Convener, HPC Committee", "phone": "+91-22-2576-7173", "email": "sunoj@chem.iitb.ac.in", "image": "sunoj.jpg"},
-        {"name": "Prof. Prabhu Ramachandran", "role": "Committee Member", "phone": "+91-22-2576-7750", "email": "prabhu@iitb.ac.in", "image": "prabhu.jpg"},
         {"name": "Prof. Ashutosh Mahajan", "role": "Committee Member", "phone": "+91-22-2576-9418", "email": "amahajan@iitb.ac.in", "image": "mahajan.jpg"},
         {"name": "Prof. Ateeque Malani", "role": "Committee Member", "phone": "+91-22-2576-7205", "email": "malani@che.iitb.ac.in", "image": "malani.jpg"},
         {"name": "Dr. Jyotiprasad Maharana", "role": "Sr Technical Officer", "phone": "+91-22-2576-7753", "email": "jyoti@iitb.ac.in", "image": "maharana.jpg"},
@@ -585,6 +584,9 @@ def our_team():
         {"name": "Sarthak Gaikwad", "role": "Sr. Project Tech. Assistant", "phone": "+91-9867534724", "email": "30006141@iitb.ac.in", "image": "sarthak.jpg"},
         {"name": "Bhalchandra Chaudhari", "role": "Project Tech. Assistant", "phone": "+91-8450942291", "email": "30006150@iitb.ac.in", "image": "bhalchandra.jpg"}
     ]
+
+         #   {"name": "Prof. Prabhu Ramachandran", "role": "Committee Member", "phone": "+91-22-2576-7750", "email": "prabhu@iitb.ac.in", "image": "prabhu.jpg"},
+
     return render_template('team.html', team_members=team_members)
 
 @app.route('/hpc2')
@@ -612,6 +614,26 @@ def pragya():
     chart_pragya_gpu = create_empty_single_bar_chart()
     
     return render_template('pragya.html',chart_pragya_cpu=chart_pragya_cpu,chart_pragya_gpu=chart_pragya_gpu,pragya_total_jobs=pragya_total_jobs)
+
+@app.route('/queue-policy')
+def queue_policy():
+    return render_template('quespolicynsm.html')
+
+@app.route('/platform-nsm')
+def platform_nsm():
+    return render_template('platformnsm.html')
+
+@app.route('/platform-hpc2')
+def platform_hpc2():
+    return render_template('platformhpc2.html')
+
+@app.route('/platform-aiml')
+def platform_aiml():
+    return render_template('platformaiml.html')
+
+@app.route('/queue-policy/prajna')
+def quespolicyprajna():
+    return render_template('quespolicyprajna.html')
 
 print ("hello world")
 

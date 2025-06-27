@@ -4,7 +4,7 @@ import mysql.connector
 # Function to fetch the qstat file from the remote server
 def fetch_qstat_file():
     # Replace with your remote server details
-    remote_server = "crayadm@10.195.1.102:/cray_home/crayadm/qstat_output.txt"
+    remote_server = "crayadm@10.195.1.103:/cray_home/crayadm/qstat_output.txt"
     local_path = "/home/admin/hpc_utility_site/st2_qstat/qstat_output.txt"
     
     try:
@@ -31,7 +31,7 @@ def parse_and_store_data():
         conn = mysql.connector.connect(
             host="localhost", 
             user="root", 
-            password="hpcutilitydb", 
+            password="021003", 
             database="st2_qstat"
         )
         cursor = conn.cursor()

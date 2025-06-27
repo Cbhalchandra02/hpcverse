@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pragya Dashboard</title>
-    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -598,7 +599,7 @@
     width: 100%;         /* Make image fill its container's width */
     height: auto;        /* Maintain aspect ratio */
     max-width: 150px;    /* Optional: limit max width if needed */
-    margin-top: 10px;    /* Space from the text above */
+    margin: 10px auto 0; /* centers image horizontally */
 }
 
     </style>
@@ -606,12 +607,24 @@
 <body>
 
     <div class="header-nav-container">
-        <h1 class="header-title">
+       <h1 class="header-title">
             <a href="{{ url_for('index') }}">
                 <img src="{{ url_for('static', filename='download.jpeg') }}" alt="IITB Logo" class="logo">
             </a>
-            High Performance And AI / ML Computing Facility IITB
-        </h1>       
+            <!-- <div class="title-text">
+            <span class="title-hindi">उच्च प्रदर्शन और एआई / एमएल कंप्यूटिंग सुविधा आईआईटीबी</span><br>
+            <span class="title-english">High Performance and AI / ML Computing Facility IITB</span>
+            </div> -->
+            <div class="banner-image-wrapper">
+                <img src="{{ url_for('static', filename='banner_iitb_text.jpeg') }}" alt="IITB Logo" class="banner-image">
+            </div>
+        </div>
+
+            <!-- <div class="title-text">
+                <span id="fade-text" class="fade-text"></span>
+            </div> -->
+
+        </h1>     
         
         <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">
             <span></span>
@@ -626,22 +639,32 @@
                     <a href="#">FACILITY </a>
                     <ul class="dropdown">
                         <li>
-                            <a href="#">Applications</a>
+                            <a href="#">Spacetime-2 (CrayXc50)</a>
                             <ul class="nested-dropdown">
-                                <li>
-                                    <a href="{{ url_for('applicationst2') }}">Spacetime-2 (CrayXc50)</a>
-                                </li>                                
-                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
-                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
-                            </ul>
+                                <li><a href="{{ url_for('applicationst2') }}">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platformst2') }}">System Specifications</a></li>
+                        	</ul>
                         </li>
                         <li>
-                            <a href="#">Platform</a>
+                            <a href="#">HPC-2 (HpeCray)</a>
                             <ul class="nested-dropdown">
-                                <li><a href="{{ url_for('platformst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
-                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
-                            </ul>
+                                <li><a href="#">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platform_hpc2') }}">System Specifications</a></li>
+                        	</ul>
+                        </li>
+                        <li>
+                            <a href="#">Prajna (AiML)</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="#">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platform_aiml') }}">System Specifications</a></li>
+                        	</ul>
+                        </li>
+                        <li>
+                            <a href="#">PARAM-RUDRA (NSM)</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="#">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platform_nsm') }}">System Specifications</a></li>
+                        	</ul>
                         </li>
                     </ul>
                 </li>
@@ -649,19 +672,21 @@
                     <a href="#">POLICY </a>
                     <ul class="dropdown">
                         <li>
-                            <a href="#">General Terms and Conditions</a>
-                            <ul class="nested-dropdown">
+                            <a href="{{ url_for('tncst2') }}">General Terms and Conditions</a>
+                            <!-- <ul class="nested-dropdown">
                                 <li><a href="{{ url_for('tncst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
-                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
-                            </ul>
+                                <li><a href="#">HPC-2 (HpeCray)</a></li>
+                                <li><a href="#">Prajna (AiML)</a></li>
+                                <li><a href="#">PARAM-RUDRA (NSM)</a></li>
+                            </ul> -->
                         </li>
                         <li>
                             <a href="#">Job Queue Policy</a>
                             <ul class="nested-dropdown">
                                 <li><a href="{{ url_for('quespolicyst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
-                                <!-- <li><a href="#">Pragya (AiML)</a></li> -->
+                                <li><a href="#">HPC-2 (HpeCray)</a></li>
+                                <li><a href="{{ url_for('quespolicyprajna') }}">Prajna (AiML)</a></li>
+                                <li><a href="{{ url_for('queue_policy') }}">PARAM-RUDRA (NSM)</a></li>
                             </ul>
                         </li>
                     </ul>
@@ -670,14 +695,25 @@
                     <a href="#">MANUALS</a>
                     <ul class="dropdown">
                         <li><a href="{{ url_for('st2manuals') }}">Spacetime-2 (CrayXc50)</a></li>
-                        <!-- <li><a href="#">HPC-2 (HpeCray)</a></li> -->
-                        <!-- <li><a href="#">Pragya (AiML)</a></li> -->
+                        <li><a href="#">HPC-2 (HpeCray)</a></li>
+                        <li><a href="#">Prajna (AiML)</a></li>
+                        <li><a href="#">PARAM-RUDRA (NSM)</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">HOW TO's</a>
+                    <ul class="dropdown">
+                        <li><a href="#">Spacetime-2 (CrayXc50)</a></li>
+                        <li><a href="#">HPC-2 (HpeCray)</a></li>
+                        <li><a href="#">Prajna (AiML)</a></li>
+                        <li><a href="#">PARAM-RUDRA (NSM)</a></li>
                     </ul>
                 </li>
                 <li><a href="{{ url_for('our_team') }}">OUR TEAM</a></li>
-                <li><a href="{{ url_for('contacts') }}">Contacts</a></li>
+                <li><a href="{{ url_for('contacts') }}">CONTACTS</a></li>
             </ul>
         </nav>
+        
     </div>
 
     

@@ -20,7 +20,7 @@ def parse_and_store_data():
     conn = mysql.connector.connect(
         host="localhost", 
         user="root", 
-        password="hpcutilitydb", 
+        password="021003", 
         database="hn1_qstat"
     )
     cursor = conn.cursor()
