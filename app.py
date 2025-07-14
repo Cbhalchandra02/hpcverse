@@ -635,6 +635,14 @@ def platform_aiml():
 def quespolicyprajna():
     return render_template('quespolicyprajna.html')
 
+@app.route('/prajna-manuals')
+def prajna_manuals():
+    return render_template('prajnamanuals.html')
+
+@app.route('/param-rudra-manual')
+def param_rudra_manual():
+    return render_template('paramrudramanual.html')
+
 print ("hello world")
 
 if __name__ == '__main__':

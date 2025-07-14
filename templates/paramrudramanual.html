@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARAM Rudra User Manual</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+</head>
+<body>
+    
+    <div class="header-nav-container">
+        <h1 class="header-title">
+            <a href="{{ url_for('index') }}">
+                <img src="{{ url_for('static', filename='download.jpeg') }}" alt="IITB Logo" class="logo">
+            </a>
+            <!-- <div class="title-text">
+            <span class="title-hindi">उच्च प्रदर्शन और एआई / एमएल कंप्यूटिंग सुविधा आईआईटीबी</span><br>
+            <span class="title-english">High Performance and AI / ML Computing Facility IITB</span>
+            </div> -->
+            <div class="banner-image-wrapper">
+                <img src="{{ url_for('static', filename='banner_iitb_text.jpeg') }}" alt="IITB Logo" class="banner-image">
+            </div>
+        </div>
+
+            <!-- <div class="title-text">
+                <span id="fade-text" class="fade-text"></span>
+            </div> -->
+
+        </h1>       
+        
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>  
+
+        <nav>
+            <ul>
+                <li><a href="{{ url_for('index') }}">HOME</a></li>
+                <li>
+                    <a href="#">FACILITY </a>
+                    <ul class="dropdown">
+                        <li>
+                            <a href="#">Spacetime-2 (CrayXc50)</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="{{ url_for('applicationst2') }}">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platformst2') }}">System Specifications</a></li>
+                        	</ul>
+                        </li>
+                        <li>
+                            <a href="#">HPC-2 (HpeCray)</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="#">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platform_hpc2') }}">System Specifications</a></li>
+                        	</ul>
+                        </li>
+                        <li>
+                            <a href="#">Prajna (AiML)</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="#">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platform_aiml') }}">System Specifications</a></li>
+                        	</ul>
+                        </li>
+                        <li>
+                            <a href="#">PARAM-RUDRA (NSM)</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="#">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platform_nsm') }}">System Specifications</a></li>
+                        	</ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">POLICY </a>
+                    <ul class="dropdown">
+                        <li>
+                            <a href="{{ url_for('tncst2') }}">General Terms and Conditions</a>
+                            <!-- <ul class="nested-dropdown">
+                                <li><a href="{{ url_for('tncst2') }}">Spacetime-2 (CrayXc50)</a></li>
+                                <li><a href="#">HPC-2 (HpeCray)</a></li>
+                                <li><a href="#">Prajna (AiML)</a></li>
+                                <li><a href="#">PARAM-RUDRA (NSM)</a></li>
+                            </ul> -->
+                        </li>
+                        <li>
+                            <a href="#">Job Queue Policy</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="{{ url_for('quespolicyst2') }}">Spacetime-2 (CrayXc50)</a></li>
+                                <li><a href="#">HPC-2 (HpeCray)</a></li>
+                                <li><a href="{{ url_for('quespolicyprajna') }}">Prajna (AiML)</a></li>
+                                <li><a href="{{ url_for('queue_policy') }}">PARAM-RUDRA (NSM)</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>               
+                <li>
+                    <a href="#">MANUALS</a>
+                    <ul class="dropdown">
+                        <li><a href="{{ url_for('st2manuals') }}">Spacetime-2 (CrayXc50)</a></li>
+                        <li><a href="#">HPC-2 (HpeCray)</a></li>
+                        <li><a href="{{ url_for('prajna_manuals') }}">Prajna (AiML)</a></li>
+                        <li><a href="{{ url_for('param_rudra_manual') }}">PARAM-RUDRA (NSM)</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">HOW TO's</a>
+                    <ul class="dropdown">
+                        <li><a href="#">Spacetime-2 (CrayXc50)</a></li>
+                        <li><a href="#">HPC-2 (HpeCray)</a></li>
+                        <li><a href="#">Prajna (AiML)</a></li>
+                        <li><a href="#">PARAM-RUDRA (NSM)</a></li>
+                    </ul>
+                </li>
+                <li><a href="{{ url_for('our_team') }}">OUR TEAM</a></li>
+                <li><a href="{{ url_for('contacts') }}">CONTACTS</a></li>
+            </ul>
+        </nav>
+        
+    </div>
+
+<div class="main-content">    
+    <h1>PARAM Rudra User Manuals</h1>
+    <p class="app-list"> Click on the links below to download the manuals: </p>
+    <p>                                                                    </p>
+    <ul class="app-list">
+        <li><a href="{{ url_for('static', filename='manuals/PARAM_Rudra_User's_Manual-IITB-V1.pdf') }}" target="_blank" class="manual-link">Compile Applications on the Cray XC</a></li>
+        <!-- <li><a href="{{ url_for('static', filename='manuals/Introduction to PBS.pdf') }}" target="_blank" class="manual-link">Introduction to PBS</a></li>
+        <li><a href="{{ url_for('static', filename='manuals/Run Application using aprun command.pdf') }}" target="_blank" class="manual-link">Run Application using aprun command</a></li>
+        <li><a href="{{ url_for('static', filename='manuals/Instruction to run a job.pdf') }}" target="_blank" class="manual-link">Instruction to Run a Job</a></li>
+        <li><a href="{{ url_for('static', filename='manuals/Sample Script - NAMD.pdf') }}" target="_blank" class="manual-link">Sample Script - NAMD</a></li>
+        <li><a href="{{ url_for('static', filename='manuals/Running an OpenMP Application.pdf') }}" target="_blank" class="manual-link">Running an OpenMP Application</a></li>
+        <li><a href="{{ url_for('static', filename='manuals/User Orientation on IIT B XC 50 system - Day 1.pdf') }}" target="_blank" class="manual-link">User Orientation on IIT B XC 50 System - Day 1</a></li>
+        <li><a href="{{ url_for('static', filename='manuals/User Orientation on IIT B XC 50 system - Day 2.pdf') }}" target="_blank" class="manual-link">User Orientation on IIT B XC 50 System - Day 2</a></li>
+        <li><a href="{{ url_for('static', filename='manuals/Instruction Document-HPC.pdf') }}" target="_blank" class="manual-link">Instruction Document - HPC</a></li> -->
+    </ul>
+</div>
+
+    <script>
+        function toggleMenu() {
+        document.querySelector('nav ul').classList.toggle('active');
+    }
+    </script>
+
+<div class="footer-section">
+    <div class="info-section">
+        <!-- Left Column: Problem Reporting -->
+        <div class="info-box">
+            <h2 class="left-title">Problem Reporting</h2>
+            <div class="underline"></div>
+            <p class="info-text">
+                Faculty members can fill out the form to report any issues or concerns clearly, specifying the problem details.
+                Please provide a brief description of the issue you are facing and any steps taken to resolve it.
+            </p>
+            <button class="request-btn" onclick="window.open('https://help.cc.iitb.ac.in/', '_blank');">
+                ✅ Report Problem Here
+            </button>
+        </div>
+
+        <!-- Center Column: Computer Centre -->
+        <div class="info-box">
+            <h2 class="center-title">
+                <a href="https://www.cc.iitb.ac.in" target="_blank">
+                    Computer Centre <br>
+                    <span class="small-text">Indian Institute of Technology Bombay</span>
+                    <img src="{{ url_for('static', filename='iitb_diamond.png') }}" alt="IITB Logo" class="bottom-logo">
+                </a>
+            </h2>
+        </div>
+
+        <!-- Right Column: Get an Account -->
+        <div class="info-box">
+            <h2 class="right-title">GET AN ACCOUNT</h2>
+            <div class="underline"></div>
+            <p class="info-text">
+                Faculty members can simply fill the form with requirements and the tools clearly (Hardware and Software). 
+                Please, mention in brief, the job you are going to run on the server.<br>
+                You can look into the <strong>'PLATFORM'</strong> under <strong>'FACILITY'</strong> to check whether or not your requirement matches availability.
+            </p>
+            <button class="request-btn" onclick="window.open('https://hpcaccreq.iitb.ac.in/', '_blank');">
+                ✅ SEND REQUEST
+            </button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
