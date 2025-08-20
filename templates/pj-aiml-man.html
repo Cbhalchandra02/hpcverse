@@ -49,7 +49,7 @@
                         	</ul>
                         </li>
                         <li>
-                            <a href="#">HPC-2 (HpeCray)</a>
+                            <a href="#">Praganak (HpeCray)</a>
                             <ul class="nested-dropdown">
                                 <li><a href="#">Applications Installed</a></li>
                                 <li><a href="{{ url_for('platform_hpc2') }}">System Specifications</a></li>
@@ -78,7 +78,7 @@
                             <a href="{{ url_for('tncst2') }}">General Terms and Conditions</a>
                             <!-- <ul class="nested-dropdown">
                                 <li><a href="{{ url_for('tncst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <li><a href="#">HPC-2 (HpeCray)</a></li>
+                                <li><a href="#">Praganak (HpeCray)</a></li>
                                 <li><a href="#">Prajna (AiML)</a></li>
                                 <li><a href="#">PARAM-RUDRA (NSM)</a></li>
                             </ul> -->
@@ -87,7 +87,7 @@
                             <a href="#">Job Queue Policy</a>
                             <ul class="nested-dropdown">
                                 <li><a href="{{ url_for('quespolicyst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <li><a href="#">HPC-2 (HpeCray)</a></li>
+                                <li><a href="{{ url_for('praganak_queue_policies') }}">Praganak Queue Policies</a></li>
                                 <li><a href="{{ url_for('quespolicyprajna') }}">Prajna (AiML)</a></li>
                                 <li><a href="{{ url_for('queue_policy') }}">PARAM-RUDRA (NSM)</a></li>
                             </ul>
@@ -98,7 +98,7 @@
                     <a href="#">MANUALS</a>
                     <ul class="dropdown">
                         <li><a href="{{ url_for('st2manuals') }}">Spacetime-2 (CrayXc50)</a></li>
-                        <li><a href="#">HPC-2 (HpeCray)</a></li>
+                        <li><a href="{{ url_for('praganak_manuals') }}">Praganak (HpeCray)</a></li>
                         <li><a href="{{ url_for('prajna_manuals') }}">Prajna (AiML)</a></li>
                         <li><a href="{{ url_for('param_rudra_manual') }}">PARAM-RUDRA (NSM)</a></li>
                     </ul>
@@ -107,7 +107,7 @@
                     <a href="#">HOW TO's</a>
                     <ul class="dropdown">
                         <li><a href="#">Spacetime-2 (CrayXc50)</a></li>
-                        <li><a href="#">HPC-2 (HpeCray)</a></li>
+                        <li><a href="#">Praganak (HpeCray)</a></li>
                         <li><a href="#">Prajna (AiML)</a></li>
                         <li><a href="#">PARAM-RUDRA (NSM)</a></li>
                     </ul>
@@ -124,7 +124,7 @@
     <p class="app-list"> Click on the links below to download the manuals: </p>
     <p>                                                                    </p>
     <ul class="app-list">
-        <li><a href="{{ url_for('static', filename='manuals/Updated User Manual for Prajna (AiML) HPC.pdf') }}" target="_blank" class="manual-link">Compile Applications on the Cray XC</a></li>
+        <li><a href="{{ url_for('static', filename='manuals/Updated User Manual for Prajna (AiML) HPC.pdf') }}" target="_blank" class="manual-link">User Manual for Prajna (Ai-ML)</a></li>
         <!-- <li><a href="{{ url_for('static', filename='manuals/Introduction to PBS.pdf') }}" target="_blank" class="manual-link">Introduction to PBS</a></li>
         <li><a href="{{ url_for('static', filename='manuals/Run Application using aprun command.pdf') }}" target="_blank" class="manual-link">Run Application using aprun command</a></li>
         <li><a href="{{ url_for('static', filename='manuals/Instruction to run a job.pdf') }}" target="_blank" class="manual-link">Instruction to Run a Job</a></li>

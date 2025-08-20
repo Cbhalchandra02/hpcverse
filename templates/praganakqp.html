@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queue Limits Table</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+</head>
+
+    <div class="header-nav-container">
+        <h1 class="header-title">
+            <a href="{{ url_for('index') }}">
+                <img src="{{ url_for('static', filename='download.jpeg') }}" alt="IITB Logo" class="logo">
+            </a>
+            <!-- <div class="title-text">
+            <span class="title-hindi">उच्च प्रदर्शन और एआई / एमएल कंप्यूटिंग सुविधा आईआईटीबी</span><br>
+            <span class="title-english">High Performance and AI / ML Computing Facility IITB</span>
+            </div> -->
+            <div class="banner-image-wrapper">
+                <img src="{{ url_for('static', filename='banner_iitb_text.jpeg') }}" alt="IITB Logo" class="banner-image">
+            </div>
+        </div>
+
+            <!-- <div class="title-text">
+                <span id="fade-text" class="fade-text"></span>
+            </div> -->
+
+        </h1>     
+        
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button> 
+
+        <nav>
+            <ul>
+                <li><a href="{{ url_for('index') }}">HOME</a></li>
+                <li>
+                    <a href="#">FACILITY </a>
+                    <ul class="dropdown">
+                        <li>
+                            <a href="#">Spacetime-2 (CrayXc50)</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="{{ url_for('applicationst2') }}">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platformst2') }}">System Specifications</a></li>
+                        	</ul>
+                        </li>
+                        <li>
+                            <a href="#">Praganak (HpeCray)</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="#">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platform_hpc2') }}">System Specifications</a></li>
+                        	</ul>
+                        </li>
+                        <li>
+                            <a href="#">Prajna (AiML)</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="#">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platform_aiml') }}">System Specifications</a></li>
+                        	</ul>
+                        </li>
+                        <li>
+                            <a href="#">PARAM-RUDRA (NSM)</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="#">Applications Installed</a></li>
+                                <li><a href="{{ url_for('platform_nsm') }}">System Specifications</a></li>
+                        	</ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">POLICY </a>
+                    <ul class="dropdown">
+                        <li>
+                            <a href="{{ url_for('tncst2') }}">General Terms and Conditions</a>
+                            <!-- <ul class="nested-dropdown">
+                                <li><a href="{{ url_for('tncst2') }}">Spacetime-2 (CrayXc50)</a></li>
+                                <li><a href="#">Praganak (HpeCray)</a></li>
+                                <li><a href="#">Prajna (AiML)</a></li>
+                                <li><a href="#">PARAM-RUDRA (NSM)</a></li>
+                            </ul> -->
+                        </li>
+                        <li>
+                            <a href="#">Job Queue Policy</a>
+                            <ul class="nested-dropdown">
+                                <li><a href="{{ url_for('quespolicyst2') }}">Spacetime-2 (CrayXc50)</a></li>
+                                <li><a href="{{ url_for('praganak_queue_policies') }}">Praganak Queue Policies</a></li>
+                                <li><a href="{{ url_for('quespolicyprajna') }}">Prajna (AiML)</a></li>
+                                <li><a href="{{ url_for('queue_policy') }}">PARAM-RUDRA (NSM)</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>               
+                <li>
+                    <a href="#">MANUALS</a>
+                    <ul class="dropdown">
+                        <li><a href="{{ url_for('st2manuals') }}">Spacetime-2 (CrayXc50)</a></li>
+                        <li><a href="{{ url_for('praganak_manuals') }}">Praganak (HpeCray)</a></li>
+                        <li><a href="{{ url_for('prajna_manuals') }}">Prajna (AiML)</a></li>
+                        <li><a href="{{ url_for('param_rudra_manual') }}">PARAM-RUDRA (NSM)</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">HOW TO's</a>
+                    <ul class="dropdown">
+                        <li><a href="#">Spacetime-2 (CrayXc50)</a></li>
+                        <li><a href="#">Praganak (HpeCray)</a></li>
+                        <li><a href="#">Prajna (AiML)</a></li>
+                        <li><a href="#">PARAM-RUDRA (NSM)</a></li>
+                    </ul>
+                </li>
+                <li><a href="{{ url_for('our_team') }}">OUR TEAM</a></li>
+                <li><a href="{{ url_for('contacts') }}">CONTACTS</a></li>
+            </ul>
+        </nav>
+        
+    </div>
+
+    <div class="main-content">
+    <h2 style="text-align: center;">Queue Limits</h2>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Queue Name</th>
+                    <th>Min Resource/Job</th>
+                    <th>Max Resource/Job</th>
+                    <th>Max WallTime/Job</th>
+                    <th>Max Jobs/User (Run / Queue)</th>
+                    <th>Max Jobs/Group (Run / Queue)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Debug</td>
+                    <td>56</td>
+                    <td>224</td>
+                    <td>30 Min</td>
+                    <td>1 / 2</td>
+                    <td>1 / 2</td>
+                </tr>
+                <tr>
+                    <td>Small</td>
+                    <td>56</td>
+                    <td>112</td>
+                    <td>4 Days</td>
+                    <td>4 / 8</td>
+                    <td>20 / 30</td>
+                </tr>
+                <tr>
+                    <td>Medium</td>
+                    <td>224</td>
+                    <td>672</td>
+                    <td>3 Days</td>
+                    <td>3 / 6</td>
+                    <td>12 / 20</td>
+                </tr>
+                <tr>
+                    <td>Large</td>
+                    <td>784</td>
+                    <td>3584</td>
+                    <td>2 Days</td>
+                    <td>2 / 6</td>
+                    <td>12 / 20</td>
+                </tr>
+                <tr>
+                    <td>GPU</td>
+                    <td>1 Card</td>
+                    <td>8 Cards</td>
+                    <td>4 Days</td>
+                    <td>3 / 6</td>
+                    <td>10 / 15</td>
+                </tr>
+                <tr>
+                    <td>GPU-Debug</td>
+                    <td>1 Card</td>
+                    <td>1 Card</td>
+                    <td>30 Min</td>
+                    <td>1 / 2</td>
+                    <td>1 / 2</td>
+                </tr>
+                <tr>
+                    <td>Himemory</td>
+                    <td>56</td>
+                    <td>224</td>
+                    <td>4 Days</td>
+                    <td>2 / 4</td>
+                    <td>3 / 6</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+    <!-- <div class="config-section">
+        <h3 style="text-align:center;">SLURM Configuration Snippet</h3>
+        <pre style="background:#f4f4f4; padding:1em; overflow:auto; border-radius:10px; font-family:monospace;">
+# Node Definitions (example ranges)
+NodeName=dgx[01-09] Gres=gpu:a100:8 CPUs=128 RealMemory=2000000 State=UNKNOWN
+NodeName=exatron_amd[01-20] Gres=gpu:a40:4 CPUs=64 RealMemory=125000 State=UNKNOWN
+NodeName=tyron[01-10] Gres=gpu:l4:2 CPUs=48 RealMemory=125000 State=UNKNOWN
+NodeName=exatron_intel[01-07] Gres=gpu:l40s:8 CPUs=64 RealMemory=512000 State=UNKNOWN
+NodeName=shared[01-03] Gres=gpu:1 CPUs=32 RealMemory=128000 State=UNKNOWN
+
+# Partition Definitions
+PartitionName=gpu_a100 Nodes=dgx[01-09] Default=NO MaxTime=144:00:00 State=UP MaxNodes=4 Priority=100
+PartitionName=gpu_a40 Nodes=exatron_amd[01-20] Default=NO MaxTime=96:00:00 State=UP MaxNodes=5 Priority=80
+PartitionName=gpu_l4 Nodes=tyron[01-10] Default=NO MaxTime=48:00:00 State=UP MaxNodes=2 Priority=60
+PartitionName=gpu_l40s Nodes=exatron_intel[01-07] Default=NO MaxTime=144:00:00 State=UP MaxNodes=4 Priority=100
+PartitionName=interactive Nodes=shared[01-03] Default=YES MaxTime=04:00:00 State=UP Priority=120
+
+# GRES (GPU Resource Management)
+GresTypes=gpu
+        </pre>
+</div> -->
+
+    </div>
+
+
+    <script>
+        function toggleMenu() {
+        document.querySelector('nav ul').classList.toggle('active');
+    }
+    </script>
+
+<div class="footer-section">
+    <div class="info-section">
+        <!-- Left Column: Problem Reporting -->
+        <div class="info-box">
+            <h2 class="left-title">Problem Reporting</h2>
+            <div class="underline"></div>
+            <p class="info-text">
+                Faculty members can fill out the form to report any issues or concerns clearly, specifying the problem details.
+                Please provide a brief description of the issue you are facing and any steps taken to resolve it.
+            </p>
+            <button class="request-btn" onclick="window.open('https://help.cc.iitb.ac.in/', '_blank');">
+                ✅ Report Problem Here
+            </button>
+        </div>
+
+        <!-- Center Column: Computer Centre -->
+        <div class="info-box">
+            <h2 class="center-title">
+                <a href="https://www.cc.iitb.ac.in" target="_blank">
+                    Computer Centre <br>
+                    <span class="small-text">Indian Institute of Technology Bombay</span>
+                    <img src="{{ url_for('static', filename='iitb_diamond.png') }}" alt="IITB Logo" class="bottom-logo">
+                </a>
+            </h2>
+        </div>
+
+        <!-- Right Column: Get an Account -->
+        <div class="info-box">
+            <h2 class="right-title">GET AN ACCOUNT</h2>
+            <div class="underline"></div>
+            <p class="info-text">
+                Faculty members can simply fill the form with requirements and the tools clearly (Hardware and Software). 
+                Please, mention in brief, the job you are going to run on the server.<br>
+                You can look into the <strong>'PLATFORM'</strong> under <strong>'FACILITY'</strong> to check whether or not your requirement matches availability.
+            </p>
+            <button class="request-btn" onclick="window.open('https://hpcaccreq.iitb.ac.in/', '_blank');">
+                ✅ SEND REQUEST
+            </button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

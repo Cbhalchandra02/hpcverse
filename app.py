@@ -637,13 +637,20 @@ def quespolicyprajna():
 
 @app.route('/prajna-manuals')
 def prajna_manuals():
-    return render_template('prajnamanuals.html')
+    return render_template('pj-aiml-man.html')
+
+@app.route('/praganak-manuals')
+def praganak_manuals():
+    return render_template('praganak-manual.html')
 
 @app.route('/param-rudra-manual')
 def param_rudra_manual():
-    return render_template('paramrudramanual.html')
+    return render_template("param_rudra_manual.html")
 
-print ("hello world")
+@app.route('/praganak-queue-policies')
+def praganak_queue_policies():
+    return render_template("praganakqp.html")
+
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=True)
