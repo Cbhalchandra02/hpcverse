@@ -125,6 +125,22 @@
     <div class="qstat-container">
         <div class="chart-container">
             <div class="link">
+                <a href="{{ url_for('praganak') }}"><h3>Go To Praganak → Navigate to Utilization</h3></a>
+            </div>
+            <a>Praganak : Queue Statistics </a>
+            <canvas id="chart_prg_qstat" class="qstat-chart"></canvas>
+        </div>
+
+         <!-- Image directly placed inside qstat-container  -->
+        <!-- <img src="{{ url_for('static', filename='images/slide1.jpg') }}" alt="Wait Time Slide"> -->
+    </div>
+
+
+    <div class="container">
+     <!-- qstat Grouped Bar Charts and Image Side by Side  -->
+    <div class="qstat-container">
+        <div class="chart-container">
+            <div class="link">
                 <a href="{{ url_for('spacetime2') }}"><h3>Go To SpaceTime-2 → Navigate to Utilization</h3></a>
             </div>
             <a>SpaceTime-2 : Queue Statistics </a>
@@ -134,30 +150,6 @@
          <!-- Image directly placed inside qstat-container  -->
         <img src="{{ url_for('static', filename='images/slide1.jpg') }}" alt="Wait Time Slide">
     </div>
-
-    <!-- # add function here -->
-    
-    <!-- <div class="qstat-container">
-        <div class="chart-container">
-            <div class="link">
-                <a href="{{ url_for('hpc2') }}"><h3>Go To Praganak → Navigate to Utilization</h3></a>
-            </div>
-            <a>Praganak : Queue Statistics </a>
-            <canvas id="chart_hpc2_qstat" class="qstat-chart"></canvas>
-        </div>
-
-    </div> -->
-
-    <!-- <div class="qstat-container">
-        <div class="chart-container">
-            <div class="link">
-                <a href="{{ url_for('pragya') }}"><h3>Go To Pragya → Navigate to Utilization</h3></a>
-            </div>
-            <a>Pragya : Queue Statistics </a>
-            <canvas id="chart_pragya_qstat" class="qstat-chart"></canvas>
-        </div>
-        
-    </div> -->
 
 </div>
 
@@ -169,6 +161,11 @@
         const chart_hn1_data = {{ chart_hn1.data | tojson | safe }};
         const chart_st2_cpu_data = {{ chart_st2_cpu.data | tojson | safe }};
         const chart_st2_gpu_data = {{ chart_st2_gpu.data | tojson | safe }};
+
+        const chart_prg_qstat_data = {{ chart_prg_qstat.data | tojson | safe }};
+
+        const chart_prg_cpu_data = {{ chart_prg_cpu.data | tojson | safe }};
+        const chart_prg_gpu_data = {{ chart_prg_gpu.data | tojson | safe }};
 
         // Initialize the hn1_qstat grouped bar chart with data passed from Flask
         // const chart_hn1_qstat = new Chart(document.getElementById('chart_hn1_qstat'), {
@@ -200,6 +197,31 @@
         const chart_st2_qstat = new Chart(document.getElementById('chart_st2_qstat'), {
             type: 'bar',
             data: chart_st2_qstat_data,
+            options: {
+                responsive: true,
+                scales: {
+                    x: {
+                        stacked: false
+                    },
+                    y: {
+                        beginAtZero: true,
+                        stacked: false
+                    }
+                },
+                plugins: {
+                    legend: {
+                        labels: {
+                            color: '#6a0dad' // Dark purple for legend
+                        }
+                    }
+                },
+                colors: ['#33c3ff'] // Blue color scheme for st2_qstat chart
+            }
+        });
+
+        const chart_prg_qstat = new Chart(document.getElementById('chart_prg_qstat'), {
+            type: 'bar',
+            data: chart_prg_qstat_data,
             options: {
                 responsive: true,
                 scales: {
@@ -268,6 +290,33 @@
         const chart_st2_gpu = new Chart(document.getElementById('chart_st2_gpu'), {
             type: 'bar',
             data: chart_st2_gpu_data,
+            options: { 
+                scales: { y: { beginAtZero: true } },
+                plugins: {
+                    legend: { 
+                        labels: { color: '#000000' } // Black for legend
+                    }
+                }
+            }
+        });
+
+        const chart_prg_cpu = new Chart(document.getElementById('chart_prg_cpu'), {
+            type: 'bar',
+            data: chart_prg_cpu_data,
+            options: { 
+                scales: { y: { beginAtZero: true } },
+                plugins: {
+                    legend: { 
+                        labels: { color: '#000000' } // Black for legend
+                    }
+                }
+            }
+        });
+
+        // Top Users in SpaceTime-2 Chart (GPU Usage)
+        const chart_prg_gpu = new Chart(document.getElementById('chart_prg_gpu'), {
+            type: 'bar',
+            data: chart_prg_gpu_data,
             options: { 
                 scales: { y: { beginAtZero: true } },
                 plugins: {

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Praganak Dashboard</title>
+    <title>Praganak Results</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     
@@ -11,118 +11,39 @@
         body {
             font-family: Arial, sans-serif;
             margin: 0;
-            padding: 0;
-            background-color: #f4f4f9;
+            padding: 20px;
         }
+
         h1, h2, h3 {
             text-align: center;
-            color: #333;
         }
-        .chart-row {
+
+        /* Wrapper for both charts */
+        .charts-wrapper {
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 30px;
-            flex-wrap: wrap;
-            padding: 20px;
-        }
-        .chart-container {
-            width: 600px;
-            height: 400px;
-            background: #fff;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        }
-        .chart-container {
-            width: 50%;
-        }
-        canvas {
-            max-width: 200%;
-            height: 200px; /* Larger chart height */
-        }
-        .chart-container {
-            height: 500px;
-            width: 600px;
-        }
-        
-        .search-container {
-            padding: 30px;
-            background-color: #fff;
-            border: 1px solid #ccc;
-            border-radius: 10px;
-            width: 90%; /* Full width with padding */
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            margin-bottom: 20px;
-        }
-        #time-frame {
-            width: 100%;
-            padding: 15px;
-            margin: 15px 0;
-            font-size: 18px;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-        }
-
-        #search {
-            width: 97%;
-            padding: 15px;
-            margin: 15px 0;
-            font-size: 18px;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-        }
-
-        ul#suggestions {
-            width: 100%;
-            list-style: none;
-            margin: 10px 0;
-            padding: 0;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-            background-color: #fff;
-        }
-        ul#suggestions li {
-            padding: 10px;
-            cursor: pointer;
-            border-bottom: 1px solid #ddd;
-        }
-        ul#suggestions li:last-child {
-            border-bottom: none;
-        }
-        ul#suggestions li:hover {
-            background-color: #f0f0f0;
-        }
-        .button-container {
-            text-align: center;
+            gap: 40px;
             margin-top: 20px;
         }
-        .btn {
-            display: inline-block;
-            padding: 15px 30px;
-            font-size: 18px;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            border: none;
-            cursor: pointer;
-            background-color: #007BFF;
-        }
-        .btn:hover {
-            background-color: #0056b3;
+
+        /* Fixed chart container size */
+        .chart-container {
+            width: 45%;
+            height: 400px;
         }
 
+        /* Buttons container */
         .buttons-container {
             display: flex;
             justify-content: center;
             gap: 20px;
             margin-top: 30px;
-            margin-bottom: 30px;
         }
 
-        .homepage-btn {
+        /* Button styling */
+        .homepage-btn, .back-btn {
             padding: 10px 20px;
-            background-color: #4CAF50;
             color: white;
             text-decoration: none;
             border-radius: 5px;
@@ -130,36 +51,20 @@
             text-align: center;
         }
 
+        .homepage-btn {
+            background-color: #4CAF50;
+        }
+
         .homepage-btn:hover {
             background-color: #45a049;
         }
 
-        /* Styling the table */
-        table {
-            width: 60%;
-            margin: 20px auto;
-            border-collapse: collapse;
-            background-color: #fff;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        .back-btn {
+            background-color: #007BFF;
         }
 
-        th, td {
-            padding: 12px;
-            text-align: center;
-            border: 1px solid #ddd;
-        }
-
-        th {
-            background-color: #ff5733;
-            color: white;
-        }
-
-        td {
-            background-color: #f9f9f9;
-        }
-
-        tr:nth-child(even) td {
-            background-color: #f2f2f2;
+        .back-btn:hover {
+            background-color: #0056b3;
         }
 
         /* Sticky Header and Navigation */
@@ -170,105 +75,131 @@
             z-index: 100; /* Ensure it's above other content */
             
         }
-
-        h1 {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: brown; /* Updated color */
-            text-align: center;
-            margin-bottom: 20px; /* Reduced margin */
-            padding: 10px 0; /* Add padding for visual spacing */
-        }
-
-        h1 img {
-            height: 75px; /* Adjust as needed */
-            margin-right: 15px; /* Spacing between the image and text */
-        }
-
-        nav {
-            background-color: #e0f2fe; /* Slightly darker background for nav */
-            padding: 10px 20px;
-            text-align: center;
-        }
-
-        /* Navigation Menu */
-        nav ul {
-            list-style-type: none;
-            display: flex;
-            gap: 20px;
-            margin: 0;
-            padding: 0;
-            justify-content: center; /* Center the navigation items */
-        }
-
-        nav ul li {
-            display: inline-block;
-            position: relative;
-        }
-
-        nav ul li a {
-            text-decoration: none;
-            font-size: 14px;
-            color: black;
-            font-weight: bold;
-            padding: 5px 10px;
-            display: block;
-        }
-
-        nav ul li a:hover {
-            color: #6a0dad;
-        }
-
-        /* Dropdown styling */
-        .dropdown {
-            display: none;
-            position: absolute;
-            background-color: white;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            min-width: 160px;
-            z-index: 10;
-            text-align: left;
-            padding: 5px 0;
-        }
-
-        .dropdown li {
-            display: block;
-        }
-
-        .dropdown li a {
-            padding: 8px 15px;
-            font-size: 13px;
-            display: block;
-            color: black;
-        }
-
-        .dropdown li a:hover {
-            background-color: #ddd;
-        }
-
-        /* Nested Dropdown */
-        .nested-dropdown {
-            position: absolute;
-            left: 100%;
-            top: 0;
-            display: none;
-            min-width: 160px;
-            background-color: white;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        }
-
-        /* Show dropdown on hover */
-        nav ul li:hover > .dropdown {
-            display: block;
-        }
-
-        .dropdown li:hover > .nested-dropdown {
-            display: block;
-        }
-
+    
+            h1 {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: brown; /* Updated color */
+                text-align: center;
+                margin-bottom: 20px; /* Reduced margin */
+                padding: 10px 0; /* Add padding for visual spacing */
+            }
+    
+            h1 img {
+                height: 75px; /* Adjust as needed */
+                margin-right: 15px; /* Spacing between the image and text */
+            }
+    
+            nav {
+                background-color: #e0f2fe; /* Slightly darker background for nav */
+                padding: 10px 20px;
+                text-align: center;
+            }
+    
+            /* Rest of your styles */
+            h3 {
+                text-align: center;
+                color: #8B4513; /* Brown */
+                margin-bottom: 10px;
+            }
+    
+        /* Link style */
+            .link {
+                display: block;
+                text-align: center;
+                margin-top: 30px;
+                font-size: 18px;
+                color: #6a0dad;
+            }
+    
+            .link a {
+                text-decoration: none;
+                color: #ff5733;
+                font-weight: bold;
+            }
+    
+            .link a:hover {
+                color: #6a0dad;
+            }
+    
+            /* Navigation Menu */
+            nav ul {
+                list-style-type: none;
+                display: flex;
+                gap: 20px;
+                margin: 0;
+                padding: 0;
+                justify-content: center; /* Center the navigation items */
+            }
+    
+            nav ul li {
+                display: inline-block;
+                position: relative;
+            }
+    
+            nav ul li a {
+                text-decoration: none;
+                font-size: 14px;
+                color: black;
+                font-weight: bold;
+                padding: 5px 10px;
+                display: block;
+            }
+    
+            nav ul li a:hover {
+                color: #6a0dad;
+            }
+    
+            /* Dropdown styling */
+            .dropdown {
+                display: none;
+                position: absolute;
+                background-color: white;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                min-width: 160px;
+                z-index: 10;
+                text-align: left;
+                padding: 5px 0;
+            }
+    
+            .dropdown li {
+                display: block;
+            }
+    
+            .dropdown li a {
+                padding: 8px 15px;
+                font-size: 13px;
+                display: block;
+                color: black;
+            }
+    
+            .dropdown li a:hover {
+                background-color: #ddd;
+            }
+    
+            /* Nested Dropdown */
+            .nested-dropdown {
+                position: absolute;
+                left: 100%;
+                top: 0;
+                display: none;
+                min-width: 160px;
+                background-color: white;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            }
+    
+            /* Show dropdown on hover */
+            nav ul li:hover > .dropdown {
+                display: block;
+            }
+    
+            .dropdown li:hover > .nested-dropdown {
+                display: block;
+            }
+    
         /* Three-column layout */
-        .info-section {
+            .info-section {
                 display: flex;
                 justify-content: space-between;
                 align-items: center;
@@ -572,7 +503,7 @@
             display: none;
         }
     }
-    
+
     .footer-section {
     background-color: #e0e0e0; /* Slightly darker grey */
     /* padding: 40px 20px; */
@@ -624,7 +555,7 @@
                 <span id="fade-text" class="fade-text"></span>
             </div> -->
 
-        </h1>
+        </h1> 
         
         <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">
             <span></span>
@@ -716,75 +647,24 @@
         
     </div>
 
-    
-    <h1>Praganak Utilization</h1>
+    <h1>Results for {{ faculty_name }} (Group: {{ group_name }})</h1>
+    <h2>Time Frame: {{ time_frame }}</h2>
 
-    <div class="container">
-        <!-- Charts -->
-        <div class="chart-row">
-            <div class="chart-container">
-                <h3>Top Groups (based on CPU Usage) for Last Month</h3>
-                <canvas id="chart_hpc2_cpu"></canvas>
-            </div>
-            <div class="chart-container">
-                <h3>Top Groups (based on GPU Usage) for Last Month</h3>
-                <canvas id="chart_hpc2_gpu"></canvas>
-            </div>
+    <!-- CPU & GPU Charts Side by Side -->
+    <h3>CPU & GPU Usage</h3>
+    <div class="charts-wrapper">
+        <div class="chart-container">
+            <canvas id="cpuUsageChart"></canvas>
         </div>
-
-        
-        <!-- <div class="search-container">
-            <h2>Filter Data</h2>
-            <input type="text" id="search" placeholder="Search Faculty Name">
-            <ul id="suggestions"></ul>
-
-            <select id="time-frame">
-                <option value="last_week">Last Week</option>
-                <option value="last_month">Last Month</option>
-                <option value="last_3_months">Last 3 Months</option>
-                <option value="last_6_months">Last 6 Months</option>
-                <option value="last_year">Last Year</option>
-                <option value="last_3_years">Last 3 Years</option>
-                <option value="last_5_years">Last 5 Years</option>
-                <option value="all_time">All Time</option>
-            </select>
-
-            <div class="button-container">
-                <button class="btn" onclick="applyFilters()">Search</button>
-            </div>
-        </div> -->
-
+        <div class="chart-container">
+            <canvas id="gpuUsageChart"></canvas>
+        </div>
     </div>
 
-    <div class="table-container">    
-        <!-- Table for SpaceTime-2 -->
-        <table>
-            <thead>
-                <tr>
-                    <th colspan="2">Praganak</th>
-                </tr>
-                <tr class="total-jobs">
-                    <td>Total No. of Jobs Running:</td>
-                    <td>{{ hpc2_total_jobs }}</td>
-                    <!-- <td>will be updated once the system is running</td> -->
-                </tr>
-                <tr>
-                    <th>Queue</th>
-                    <th>Avg Wait Time</th>
-                </tr>
-            </thead>
-            <tbody>
-                {% for row in hpc2 %}
-                <tr>
-                    <!-- <td>{{ row.queue_name }}</td> -->
-                     <td>will be updated once the system is running</td>
-                    <!-- <td>{{ row.avg_wait_time }}</td> -->
-                    <td>will be updated once the system is running</td>
-                </tr>
-                {% endfor %}
-            </tbody>
-            
-        </table>
+    <div class="buttons-container">
+        <a href="{{ url_for('praganak') }}" class="back-btn">Back to Praganak Dashboard</a>
+        <!-- <a href="{{ url_for('index') }}" class="homepage-btn">Go to Homepage</a> -->
+        <button onclick="downloadCSV()" class="homepage-btn">Download CSV</button>
     </div>
 
     <div class="footer-section">
@@ -830,81 +710,78 @@
     </div>
 
     <script>
-        // Render CPU and GPU charts using Chart.js
-        const chart_hpc2_cpu_data = {{ chart_hpc2_cpu.data | tojson | safe }};
-        const chart_hpc2_gpu_data = {{ chart_hpc2_gpu.data | tojson | safe }};
+        // Extract and sort CPU Data in descending order
+        let cpuDataArray = [{% for row in results['CPU'] %}{ user: "{{ row['user'] }}", total_hours: {{ row['total_hours'] }} },{% endfor %}];
+        cpuDataArray.sort((a, b) => b.total_hours - a.total_hours);
 
-        const options = {
-            responsive: true,
-            maintainAspectRatio: false,
-            scales: {
-                y: { beginAtZero: true }
-            },
-            plugins: {
-                legend: { labels: { color: '#000000' } }
-            },
-            barThickness: 30, // Fixed size for bars
-        };
+        let cpuLabels = cpuDataArray.map(row => row.user);
+        let cpuData = cpuDataArray.map(row => row.total_hours);
 
-        new Chart(document.getElementById('chart_hpc2_cpu'), {
-            type: 'bar',
-            data: chart_hpc2_cpu_data,
-            options: options
-        });
+        // Extract and sort GPU Data in descending order
+        let gpuDataArray = [{% for row in results['GPU'] %}{ user: "{{ row['user'] }}", total_hours: {{ row['total_hours'] }} },{% endfor %}];
+        gpuDataArray.sort((a, b) => b.total_hours - a.total_hours);
 
-        new Chart(document.getElementById('chart_hpc2_gpu'), {
-            type: 'bar',
-            data: chart_hpc2_gpu_data,
-            options: options
-        });
+        let gpuLabels = gpuDataArray.map(row => row.user);
+        let gpuData = gpuDataArray.map(row => row.total_hours);
 
-//         // Fetch faculty names dynamically
-//         async function fetchFacultyNames(query) {
-//             const response = await fetch(`/get_faculty_names?query=${query}`);
-//             const data = await response.json();
-//             return data;
-//         }
+        // Function to Create a Bar Chart with Fixed Bar Size
+        function createBarChart(ctx, labels, data, title, color) {
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: labels,  // Users on the X-axis
+                    datasets: [{
+                        label: title,
+                        data: data,
+                        backgroundColor: color,
+                        borderColor: color,
+                        borderWidth: 1,
+                        barThickness: 40, // Fixed bar size
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { title: { display: true, text: 'Users' } },
+                        y: { beginAtZero: true }
+                    }
+                }
+            });
+        }
 
-//         const searchInput = document.getElementById('search');
-//         const suggestionsList = document.getElementById('suggestions');
+        function downloadCSV() {
+            let csvContent = "User,CPU Hours,GPU Hours\n"; // CSV Headers
 
-//         searchInput.addEventListener('input', async function () {
-//             const query = searchInput.value;
-//             if (query.length > 1) {
-//                 const facultyNames = await fetchFacultyNames(query);
-//                 suggestionsList.innerHTML = facultyNames.map(name =>
-//                     `<li onclick="selectFaculty('${name}')">${name}</li>`).join('');
-//             } else {
-//                 suggestionsList.innerHTML = '';
-//             }
-//         });
+            let maxLength = Math.max(cpuDataArray.length, gpuDataArray.length);
 
-//         function selectFaculty(name) {
-//             searchInput.value = name;
-//             suggestionsList.innerHTML = '';
-//         }
+            for (let i = 0; i < maxLength; i++) {
+                let cpuUser = cpuDataArray[i] ? cpuDataArray[i].user : "";
+                let cpuHours = cpuDataArray[i] ? cpuDataArray[i].total_hours : "";
+                let gpuUser = gpuDataArray[i] ? gpuDataArray[i].user : "";
+                let gpuHours = gpuDataArray[i] ? gpuDataArray[i].total_hours : "";
 
-//         function applyFilters() {
-//             const name = document.getElementById('search').value;
-//             const timeFrame = document.getElementById('time-frame').value;
-
-//             if (name && timeFrame) {
-//                 window.location.href = `/results/${name}?time_frame=${timeFrame}`;
-//             } else {
-//                 alert('Please select both a faculty name and a time frame.');
-//             }
-//         }
-
-            function toggleMenu() {
-                    document.querySelector('nav ul').classList.toggle('active');
+                csvContent += `${cpuUser},${cpuHours},${gpuUser},${gpuHours}\n`;
             }
 
+            let blob = new Blob([csvContent], { type: "text/csv" });
+            let url = URL.createObjectURL(blob);
+            let a = document.createElement("a");
+            a.href = url;
+            a.download = "usage_data.csv";
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        // Create Charts
+        createBarChart(document.getElementById('cpuUsageChart'), cpuLabels, cpuData, 'CPU Hours', 'rgba(75, 192, 192, 0.6)');
+        createBarChart(document.getElementById('gpuUsageChart'), gpuLabels, gpuData, 'GPU Hours', 'rgba(255, 99, 132, 0.6)');
+
+        function toggleMenu() {
+        document.querySelector('nav ul').classList.toggle('active');
+    }
+    
     </script>
-
-
-// <!-- <div class="buttons-container">
-//     <a href="{{ url_for('index') }}" class="homepage-btn">Go to Homepage</a>
-// </div> -->
-
+    
 </body>
 </html>

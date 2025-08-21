@@ -18,25 +18,23 @@ def get_group_data(database_name, table_name, is_cpu=True):
     # Select CPU or GPU usage based on the is_cpu flag
     if is_cpu:
         query = f"""
-    SELECT group_name AS groupname, SUM(cpu_hours) AS total_cpu_hours
-    FROM {table_name}
-    WHERE MONTH(day_date) = MONTH(CURRENT_DATE - INTERVAL 1 MONTH)
-    AND YEAR(day_date) = YEAR(CURRENT_DATE - INTERVAL 1 MONTH)
-    GROUP BY group_name
-    ORDER BY total_cpu_hours DESC
-    LIMIT 5
-"""
-
+        SELECT group_name AS groupname, SUM(cpu_hours) AS total_cpu_hours
+        FROM {table_name}
+        WHERE day_date BETWEEN DATE_SUB(CURDATE(), INTERVAL 7 DAY) AND CURDATE()
+        GROUP BY group_name
+        ORDER BY total_cpu_hours DESC
+        LIMIT 5
+        """
     else:
         query = f"""
-    SELECT group_name AS groupname, SUM(gpu_hours) AS total_gpu_hours
-    FROM {table_name}
-    WHERE MONTH(day_date) = MONTH(CURRENT_DATE - INTERVAL 1 MONTH)
-    AND YEAR(day_date) = YEAR(CURRENT_DATE - INTERVAL 1 MONTH)
-    GROUP BY group_name
-    ORDER BY total_gpu_hours DESC
-    LIMIT 5
-"""
+        SELECT group_name AS groupname, SUM(gpu_hours) AS total_gpu_hours
+        FROM {table_name}
+        WHERE day_date BETWEEN DATE_SUB(CURDATE(), INTERVAL 7 DAY) AND CURDATE()
+        GROUP BY group_name
+        ORDER BY total_gpu_hours DESC
+        LIMIT 5
+        """
+
 
 
     cursor.execute(query)
@@ -354,15 +352,19 @@ def index():
     # Fetching data for qstat charts (Que, Run, Hld) for hn1_qstat
     hn1_queues, hn1_que_values, hn1_run_values, hn1_hld_values = get_data_from_db('hn1_qstat', 'qstat_data')
 
-    # Fetching data for qstat charts (Que, Run, Hld) for st2_qstat
+    # Fetching data for qstat charts (Que, Run, Hld) for st2_qstat and praganak
     st2_queues, st2_que_values, st2_run_values, st2_hld_values = get_data_from_db('st2_qstat', 'qstat_data')
 
-    # Create grouped bar charts for hn1_qstat and st2_qstat data
+    prg_queues, prg_que_values, prg_run_values, prg_hld_values = get_data_from_db('prg_qstat', 'qstat_data')
+
+
+    # Create grouped bar charts for hn1_qstat and st2_qstat data and praganak
     chart_hn1_qstat = create_grouped_bar_chart(hn1_queues, hn1_que_values, hn1_run_values, hn1_hld_values)
     
     chart_st2_qstat = create_grouped_bar_chart(st2_queues, st2_que_values, st2_run_values, st2_hld_values)
 
-    chart_hpc2_qstat = create_empty_grouped_bar_chart()
+    chart_prg_qstat = create_grouped_bar_chart(prg_queues, prg_que_values, prg_run_values, prg_hld_values)
+
     chart_pragya_qstat = create_empty_grouped_bar_chart()
 
     # Fetch other data as before (CPU, GPU, etc.)
@@ -371,14 +373,18 @@ def index():
     st2_cpu_data = get_group_data('st2_db', 'cpu_logs', is_cpu=True)
     st2_gpu_data = get_group_data('st2_db', 'gpu_logs', is_cpu=False)
 
+    prg_cpu_data = get_group_data('prg_db', 'cpu_logs', is_cpu=True)
+    prg_gpu_data = get_group_data('prg_db', 'gpu_logs', is_cpu=False)
+    
+
     # Create single bar charts for the other datasets
     chart_hn1 = create_single_bar_chart(list(hn1_data.keys()), list(hn1_data.values()), "HN1 CPU Usage")
 
     chart_st2_cpu = create_single_bar_chart(list(st2_cpu_data.keys()), list(st2_cpu_data.values()), "CPU Usage (in hrs)")
     chart_st2_gpu = create_single_bar_chart(list(st2_gpu_data.keys()), list(st2_gpu_data.values()), "GPU Usage (in hrs)")
 
-    chart_hpc2_cpu = create_empty_single_bar_chart()
-    chart_hpc2_gpu = create_empty_single_bar_chart()
+    chart_prg_cpu = create_single_bar_chart(list(prg_cpu_data.keys()), list(prg_cpu_data.values()), "CPU Usage (in hrs)")
+    chart_prg_gpu = create_single_bar_chart(list(prg_gpu_data.keys()), list(prg_gpu_data.values()), "GPU Usage (in hrs)")
 
     chart_pragya_cpu = create_empty_single_bar_chart()
     chart_pragya_gpu = create_empty_single_bar_chart()
@@ -396,14 +402,15 @@ def index():
     # max_length = len_x if len_x >= len_2 else len_2
     # print("Max length:", max_length)
 
-    # Rendering the template with the data
+        # Rendering the template with the data
     return render_template(
         'index.html',
         chart_hn1_qstat=chart_hn1_qstat,
 
         chart_st2_qstat=chart_st2_qstat,
 
-        chart_hpc2_qstat=chart_hpc2_qstat,
+        chart_prg_qstat=chart_prg_qstat,
+
         chart_pragya_qstat=chart_pragya_qstat,
 
         chart_hn1=chart_hn1,
@@ -411,11 +418,11 @@ def index():
         chart_st2_cpu=chart_st2_cpu,
         chart_st2_gpu=chart_st2_gpu,
 
-        chart_hpc2_cpu=chart_hpc2_cpu,
-        chart_hpc2_gpu=chart_hpc2_gpu,
-
         chart_pragya_cpu=chart_pragya_cpu,
-        chart_pragya_gpu=chart_pragya_gpu
+        chart_pragya_gpu=chart_pragya_gpu,
+
+        chart_prg_cpu=chart_prg_cpu,
+        chart_prg_gpu=chart_prg_gpu
 
         # hn1_total_jobs=hn1_total_jobs,  # Pass total running jobs for SpaceTime-X
         # st2_total_jobs=st2_total_jobs,  # Pass total running jobs for SpaceTime-2
@@ -423,6 +430,7 @@ def index():
         # space_time_2=space_time_2,
         # max_length=max_length
     )
+
 
 @app.route('/dashboard2')
 def dashboard2():
@@ -476,6 +484,36 @@ def get_faculty_names():
     
     # Return faculty names as a JSON list
     return jsonify([name[0] for name in faculty_names])
+
+# Search suggestion for faculty name in Praganak DB
+@app.route('/get_prg_faculty_names', methods=['GET'])
+def get_prg_faculty_names():
+    query = request.args.get('query', '')
+    try:
+        connection = mysql.connector.connect(
+            host="localhost",
+            user="root",
+            password="021003",
+            database="prg_db"   # explicitly use prg_db
+        )
+        cursor = connection.cursor()
+
+        cursor.execute(
+            "SELECT faculty_name FROM fac_name WHERE faculty_name LIKE %s LIMIT 10",
+            (f"%{query}%",)
+        )
+        faculty_names = cursor.fetchall()
+    except mysql.connector.Error as err:
+        print(f"Database error (Praganak): {err}")
+        return jsonify([])
+    finally:
+        if cursor:
+            cursor.close()
+        if connection:
+            connection.close()
+
+    return jsonify([name[0] for name in faculty_names])
+
 
 # Results page: Show faculty CPU usage over different time periods
 from flask import request
@@ -589,18 +627,103 @@ def our_team():
 
     return render_template('team.html', team_members=team_members)
 
-@app.route('/hpc2')
-def hpc2():
+@app.route('/praganak')
+def praganak():
+    conn = mysql.connector.connect(**db_config)
+    cursor = conn.cursor(dictionary=True)
+    
+    prg_cpu_data = get_group_data('prg_db', 'cpu_logs', is_cpu=True)
+    prg_gpu_data = get_group_data('prg_db', 'gpu_logs', is_cpu=False)
 
-    hpc2_cpu_data = get_empty_group_data()
-    hpc2_gpu_data = get_empty_group_data()
+    prg_total_jobs = get_total_running_jobs('prg_qstat', 'qstat_data')
+
+    chart_prg_cpu = create_single_bar_chart(list(prg_cpu_data.keys()), list(prg_cpu_data.values()), "CPU Usage (in hrs)")
+    chart_prg_gpu = create_single_bar_chart(list(prg_gpu_data.keys()), list(prg_gpu_data.values()), "GPU Usage (in hrs)")
+
+    # Fetch average wait time for prg_wt
+    praganak = get_avg_wait_times("prg_wt")  # Fetch queue data for Praganak
+    len_2 = len(praganak)
+    max_length = len_2
+    print("Max length:", max_length)
     
-    hpc2_total_jobs = get_empty_total_running_jobs()
-    
-    chart_hpc2_cpu = create_empty_single_bar_chart()
-    chart_hpc2_gpu = create_empty_single_bar_chart()
-    
-    return render_template('hpc2.html',chart_hpc2_cpu=chart_hpc2_cpu,chart_hpc2_gpu=chart_hpc2_gpu,hpc2_total_jobs=hpc2_total_jobs)
+    cursor.close()
+    conn.close()
+    return render_template('praganak.html', chart_prg_cpu=chart_prg_cpu, chart_prg_gpu=chart_prg_gpu, prg_total_jobs=prg_total_jobs,praganak=praganak, max_length=max_length,)
+
+@app.route('/prg_results/<faculty_name>')
+def prg_results(faculty_name):
+    time_frame = request.args.get('time_frame', 'all_time')
+
+    now = datetime.now()
+    time_periods = {
+        "last_week": (now - timedelta(days=7), now),
+        "last_month": (now - timedelta(days=30), now),
+        "last_3_months": (now - timedelta(days=90), now),
+        "last_6_months": (now - timedelta(days=180), now),
+        "last_year": (now - timedelta(days=365), now),
+        "last_3_years": (now - timedelta(days=365 * 3), now),
+        "last_5_years": (now - timedelta(days=365 * 5), now),
+        "all_time": (datetime.min, now),
+    }
+
+    start_date, end_date = time_periods.get(time_frame, (datetime.min, now))
+
+    # 🔥 Explicitly connect to prg_db
+    conn = mysql.connector.connect(
+        host="localhost",
+        user="root",
+        password="021003",
+        database="prg_db"
+    )
+    cursor = conn.cursor(dictionary=True)
+
+    # 🔥 Case-insensitive + trimmed faculty name match
+    cursor.execute("""
+        SELECT group_name FROM fac_name 
+        WHERE TRIM(LOWER(faculty_name)) = TRIM(LOWER(%s))
+    """, (faculty_name,))
+    group = cursor.fetchone()
+
+    if not group:
+        cursor.close()
+        conn.close()
+        return f"No group found for faculty name '{faculty_name}'.", 404
+
+    group_name = group['group_name']
+
+    # CPU usage
+    cursor.execute("""
+        SELECT user, SUM(cpu_hours) AS total_hours 
+        FROM cpu_logs 
+        WHERE group_name = %s 
+        AND day_date BETWEEN %s AND %s 
+        GROUP BY user;
+    """, (group_name, start_date, end_date))
+    cpu_data = cursor.fetchall()
+
+    # GPU usage
+    cursor.execute("""
+        SELECT user, SUM(gpu_hours) AS total_hours 
+        FROM gpu_logs 
+        WHERE group_name = %s 
+        AND day_date BETWEEN %s AND %s 
+        GROUP BY user;
+    """, (group_name, start_date, end_date))
+    gpu_data = cursor.fetchall()
+
+    cursor.close()
+    conn.close()
+
+    return render_template(
+    'prg_results.html',
+    faculty_name=faculty_name,
+    group_name=group_name,
+    time_frame=time_frame.replace("_", " ").title(),
+    results={'CPU': cpu_data, 'GPU': gpu_data}   # 🔥 changed key name
+)
+
+
+
 
 @app.route('/pragya')
 def pragya():

@@ -19,7 +19,7 @@ def save_queue_wait_time_to_db(log_directory, db_name):
     connection = mysql.connector.connect(
         host="localhost",
         user="root",
-        password="hpcutilitydb",
+        password="021003",
         database=db_name
     )
     cursor = connection.cursor()
@@ -93,5 +93,6 @@ def save_queue_wait_time_to_db(log_directory, db_name):
     print(f"Queue wait times saved to {db_name}")
 
 # Example usage:
-save_queue_wait_time_to_db("/home/admin/hpc_utility_site/accounting - spacetimeX", "hn1_wt")
-save_queue_wait_time_to_db("/home/admin/hpc_utility_site/accounting-spacetime2", "st2_wt")
+# save_queue_wait_time_to_db("/home/admin/hpc_utility_site/accounting - spacetimeX", "hn1_wt")
+# save_queue_wait_time_to_db("/home/admin/hpc_utility_site/accounting-spacetime2", "st2_wt")
+save_queue_wait_time_to_db("/home/admin/hpc_utility_site/accounting-praganak", "prg_wt")

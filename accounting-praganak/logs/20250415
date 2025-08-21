@@ -1,0 +1,49 @@
+04/15/2025 11:15:54;Q;2220.wlm01;user=benchuser2 group=hpc project=_pbs_project_default jobname=GMX queue=workq ctime=1744695954 qtime=1744695954 etime=1744695954 Resource_List.mpiprocs=512 Resource_List.ncpus=512 Resource_List.nodect=2 Resource_List.place=scatter:excl Resource_List.select=2:ncpus=256:mpiprocs=256:ompthreads=1 Resource_List.walltime=04:00:00 
+04/15/2025 11:16:14;D;2220.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 11:16:39;Q;2221.wlm01;user=benchuser2 group=hpc project=_pbs_project_default jobname=GMX queue=gpuq ctime=1744695999 qtime=1744695999 etime=1744695999 Resource_List.mpiprocs=512 Resource_List.ncpus=512 Resource_List.nodect=2 Resource_List.place=scatter:excl Resource_List.select=2:ncpus=256:mpiprocs=256:ompthreads=1 Resource_List.walltime=04:00:00 
+04/15/2025 11:16:39;S;2221.wlm01;user=benchuser2 group=hpc project=_pbs_project_default jobname=GMX queue=gpuq ctime=1744695999 qtime=1744695999 etime=1744695999 start=1744695999 exec_host=gn001/0*256+gn002/0*256 exec_vnode=(gn001:ncpus=256)+(gn002:ncpus=256) Resource_List.mpiprocs=512 Resource_List.ncpus=512 Resource_List.nodect=2 Resource_List.place=scatter:excl Resource_List.select=2:ncpus=256:mpiprocs=256:ompthreads=1 Resource_List.walltime=04:00:00 resource_assigned.mem=1055067636kb resource_assigned.ncpus=512 resource_assigned.ngpus=16 
+04/15/2025 12:45:56;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:46:21;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:46:22;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:10;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:11;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:12;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:12;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:13;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:13;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:14;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:14;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:14;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:15;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:15;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:15;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:16;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:16;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:16;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:17;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:17;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:18;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:18;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:18;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:19;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:19;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:19;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:20;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:20;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:21;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:21;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:21;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:22;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:22;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:47:23;D;2221.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 12:49:17;Q;2222.wlm01;user=benchuser2 group=hpc project=_pbs_project_default jobname=GMX queue=gpuq ctime=1744701557 qtime=1744701557 etime=1744701557 Resource_List.mpiprocs=512 Resource_List.ncpus=512 Resource_List.nodect=2 Resource_List.place=scatter:excl Resource_List.select=2:ncpus=256:mpiprocs=256:ompthreads=1 Resource_List.walltime=04:00:00 
+04/15/2025 12:49:17;S;2222.wlm01;user=benchuser2 group=hpc project=_pbs_project_default jobname=GMX queue=gpuq ctime=1744701557 qtime=1744701557 etime=1744701557 start=1744701557 exec_host=gn003/0*256+gn004/0*256 exec_vnode=(gn003:ncpus=256)+(gn004:ncpus=256) Resource_List.mpiprocs=512 Resource_List.ncpus=512 Resource_List.nodect=2 Resource_List.place=scatter:excl Resource_List.select=2:ncpus=256:mpiprocs=256:ompthreads=1 Resource_List.walltime=04:00:00 resource_assigned.mem=1055197632kb resource_assigned.ncpus=512 resource_assigned.ngpus=16 
+04/15/2025 13:07:03;D;2222.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 13:07:04;D;2222.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 13:08:00;Q;2223.wlm01;user=benchuser2 group=hpc project=_pbs_project_default jobname=GMX queue=gpuq ctime=1744702680 qtime=1744702680 etime=1744702680 Resource_List.mpiprocs=512 Resource_List.ncpus=512 Resource_List.nodect=2 Resource_List.place=scatter:excl Resource_List.select=2:ncpus=256:mpiprocs=256:ompthreads=1 Resource_List.walltime=04:00:00 
+04/15/2025 13:08:00;S;2223.wlm01;user=benchuser2 group=hpc project=_pbs_project_default jobname=GMX queue=gpuq ctime=1744702680 qtime=1744702680 etime=1744702680 start=1744702680 exec_host=gn005/0*256+gn006/0*256 exec_vnode=(gn005:ncpus=256)+(gn006:ncpus=256) Resource_List.mpiprocs=512 Resource_List.ncpus=512 Resource_List.nodect=2 Resource_List.place=scatter:excl Resource_List.select=2:ncpus=256:mpiprocs=256:ompthreads=1 Resource_List.walltime=04:00:00 resource_assigned.mem=1055197608kb resource_assigned.ncpus=512 resource_assigned.ngpus=16 
+04/15/2025 13:22:43;D;2223.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 13:22:44;D;2223.wlm01;requestor=benchuser2@ln01.head.cm.hpc2.iitb.ac.in
+04/15/2025 13:22:44;E;2223.wlm01;user=benchuser2 group=hpc project=_pbs_project_default jobname=GMX queue=gpuq ctime=1744702680 qtime=1744702680 etime=1744702680 start=1744702680 exec_host=gn005/0*256+gn006/0*256 exec_vnode=(gn005:ncpus=256)+(gn006:ncpus=256) Resource_List.mpiprocs=512 Resource_List.ncpus=512 Resource_List.nodect=2 Resource_List.place=scatter:excl Resource_List.select=2:ncpus=256:mpiprocs=256:ompthreads=1 Resource_List.walltime=04:00:00 session=39711 end=1744703564 Exit_status=271 resources_used.cpupercent=0 resources_used.cput=00:00:00 resources_used.mem=8192kb resources_used.ncpus=512 resources_used.vmem=39904kb resources_used.walltime=00:14:43 run_count=1
+04/15/2025 13:58:19;E;2222.wlm01;user=benchuser2 group=hpc project=_pbs_project_default jobname=GMX queue=gpuq ctime=1744701557 qtime=1744701557 etime=1744701557 start=1744701557 exec_host=gn003/0*256+gn004/0*256 exec_vnode=(gn003:ncpus=256)+(gn004:ncpus=256) Resource_List.mpiprocs=512 Resource_List.ncpus=512 Resource_List.nodect=2 Resource_List.place=scatter:excl Resource_List.select=2:ncpus=256:mpiprocs=256:ompthreads=1 Resource_List.walltime=04:00:00 session=45309 end=1744705699 Exit_status=271 resources_used.cpupercent=0 resources_used.cput=00:00:00 resources_used.mem=8192kb resources_used.ncpus=512 resources_used.vmem=39904kb resources_used.walltime=00:17:43 run_count=1
+04/15/2025 13:59:20;D;2221.wlm01;Job deleted, execution node gn001.head.cm.hpc2.iitb.ac.in down
