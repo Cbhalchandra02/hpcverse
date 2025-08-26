@@ -542,18 +542,10 @@
             <a href="{{ url_for('index') }}">
                 <img src="{{ url_for('static', filename='download.jpeg') }}" alt="IITB Logo" class="logo">
             </a>
-            <!-- <div class="title-text">
-            <span class="title-hindi">उच्च प्रदर्शन और एआई / एमएल कंप्यूटिंग सुविधा आईआईटीबी</span><br>
-            <span class="title-english">High Performance and AI / ML Computing Facility IITB</span>
-            </div> -->
             <div class="banner-image-wrapper">
                 <img src="{{ url_for('static', filename='banner_iitb_text.jpeg') }}" alt="IITB Logo" class="banner-image">
             </div>
         </div>
-
-            <!-- <div class="title-text">
-                <span id="fade-text" class="fade-text"></span>
-            </div> -->
 
         </h1> 
         
@@ -604,12 +596,6 @@
                     <ul class="dropdown">
                         <li>
                             <a href="{{ url_for('tncst2') }}">General Terms and Conditions</a>
-                            <!-- <ul class="nested-dropdown">
-                                <li><a href="{{ url_for('tncst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <li><a href="#">Praganak (HpeCray)</a></li>
-                                <li><a href="#">Prajna (AiML)</a></li>
-                                <li><a href="#">PARAM-RUDRA (NSM)</a></li>
-                            </ul> -->
                         </li>
                         <li>
                             <a href="#">Job Queue Policy</a>
@@ -632,12 +618,13 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="#">HOW TO's</a>
+                    <a href="#">QUICK LINKS</a>
                     <ul class="dropdown">
-                        <li><a href="#">Spacetime-2 (CrayXc50)</a></li>
-                        <li><a href="#">Praganak (HpeCray)</a></li>
-                        <li><a href="#">Prajna (AiML)</a></li>
-                        <li><a href="#">PARAM-RUDRA (NSM)</a></li>
+                        <!-- <li><a href="#">FAQs</a></li> -->
+                        <li><a href="https://help.cc.iitb.ac.in" target="_blank">Problem Reporting</a></li>
+                        <li><a href="https://hpcaccreq.iitb.ac.in" target="_blank">Account Request Form</a></li>
+                        <!-- <li><a href="#">Storage Request Form</a></li> -->
+                        <li><a href="https://cc.iitb.ac.in" target="_blank">Computer Centre</a></li>
                     </ul>
                 </li>
                 <li><a href="{{ url_for('our_team') }}">OUR TEAM</a></li>
@@ -665,48 +652,6 @@
         <a href="{{ url_for('praganak') }}" class="back-btn">Back to Praganak Dashboard</a>
         <!-- <a href="{{ url_for('index') }}" class="homepage-btn">Go to Homepage</a> -->
         <button onclick="downloadCSV()" class="homepage-btn">Download CSV</button>
-    </div>
-
-    <div class="footer-section">
-        <div class="info-section">
-            <!-- Left Column: Problem Reporting -->
-            <div class="info-box">
-                <h2 class="left-title">Problem Reporting</h2>
-                <div class="underline"></div>
-                <p class="info-text">
-                    Faculty members can fill out the form to report any issues or concerns clearly, specifying the problem details.
-                    Please provide a brief description of the issue you are facing and any steps taken to resolve it.
-                </p>
-                <button class="request-btn" onclick="window.open('https://help.cc.iitb.ac.in/', '_blank');">
-                    ✅ Report Problem Here
-                </button>
-            </div>
-    
-            <!-- Center Column: Computer Centre -->
-            <div class="info-box">
-                <h2 class="center-title">
-                    <a href="https://www.cc.iitb.ac.in" target="_blank">
-                        Computer Centre <br>
-                        <span class="small-text">Indian Institute of Technology Bombay</span>
-                        <img src="{{ url_for('static', filename='iitb_diamond.png') }}" alt="IITB Logo" class="bottom-logo">
-                    </a>
-                </h2>
-            </div>
-    
-            <!-- Right Column: Get an Account -->
-            <div class="info-box">
-                <h2 class="right-title">GET AN ACCOUNT</h2>
-                <div class="underline"></div>
-                <p class="info-text">
-                    Faculty members can simply fill the form with requirements and the tools clearly (Hardware and Software). 
-                    Please, mention in brief, the job you are going to run on the server.<br>
-                    You can look into the <strong>'PLATFORM'</strong> under <strong>'FACILITY'</strong> to check whether or not your requirement matches availability.
-                </p>
-                <button class="request-btn" onclick="window.open('https://hpcaccreq.iitb.ac.in/', '_blank');">
-                    ✅ SEND REQUEST
-                </button>
-            </div>
-        </div>
     </div>
 
     <script>

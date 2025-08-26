@@ -389,19 +389,6 @@ def index():
     chart_pragya_cpu = create_empty_single_bar_chart()
     chart_pragya_gpu = create_empty_single_bar_chart()
 
-    # Fetch the total running jobs for SpaceTime-X and SpaceTime-2
-    # hn1_total_jobs = get_total_running_jobs('hn1_qstat', 'qstat_data')
-    # st2_total_jobs = get_total_running_jobs('st2_qstat', 'qstat_data')
-
-    # Fetch average wait time for both hn1_wt and st2_wt
-    # space_time_x = get_avg_wait_times("hn1_wt")  # Fetch queue data for SpaceTime-X
-    # space_time_2 = get_avg_wait_times("st2_wt")  # Fetch queue data for SpaceTime-2
-
-    # len_x = len(space_time_x)
-    # len_2 = len(space_time_2)
-    # max_length = len_x if len_x >= len_2 else len_2
-    # print("Max length:", max_length)
-
         # Rendering the template with the data
     return render_template(
         'index.html',
@@ -424,11 +411,6 @@ def index():
         chart_prg_cpu=chart_prg_cpu,
         chart_prg_gpu=chart_prg_gpu
 
-        # hn1_total_jobs=hn1_total_jobs,  # Pass total running jobs for SpaceTime-X
-        # st2_total_jobs=st2_total_jobs,  # Pass total running jobs for SpaceTime-2
-        # space_time_x=space_time_x,
-        # space_time_2=space_time_2,
-        # max_length=max_length
     )
 
 

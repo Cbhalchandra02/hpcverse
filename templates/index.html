@@ -15,22 +15,13 @@
             <a href="{{ url_for('index') }}">
                 <img src="{{ url_for('static', filename='download.jpeg') }}" alt="IITB Logo" class="logo">
             </a>
-            <!-- <div class="title-text">
-            <span class="title-hindi">उच्च प्रदर्शन और एआई / एमएल कंप्यूटिंग सुविधा आईआईटीबी</span><br>
-            <span class="title-english">High Performance and AI / ML Computing Facility IITB</span>
-            </div> -->
             <div class="banner-image-wrapper">
                 <img src="{{ url_for('static', filename='banner_iitb_text.jpeg') }}" alt="IITB Logo" class="banner-image">
             </div>
         </div>
 
-            <!-- <div class="title-text">
-                <span id="fade-text" class="fade-text"></span>
-            </div> -->
-
         </h1>
 
-                    
         <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">
             <span></span>
             <span></span>
@@ -78,12 +69,6 @@
                     <ul class="dropdown">
                         <li>
                             <a href="{{ url_for('tncst2') }}">General Terms and Conditions</a>
-                            <!-- <ul class="nested-dropdown">
-                                <li><a href="{{ url_for('tncst2') }}">Spacetime-2 (CrayXc50)</a></li>
-                                <li><a href="#">Praganak (HpeCray)</a></li>
-                                <li><a href="#">Prajna (AiML)</a></li>
-                                <li><a href="#">PARAM-RUDRA (NSM)</a></li>
-                            </ul> -->
                         </li>
                         <li>
                             <a href="#">Job Queue Policy</a>
@@ -105,15 +90,18 @@
                         <li><a href="{{ url_for('param_rudra_manual') }}">PARAM-RUDRA (NSM)</a></li>
                     </ul>
                 </li>
+
                 <li>
-                    <a href="#">HOW TO's</a>
+                    <a href="#">QUICK LINKS</a>
                     <ul class="dropdown">
-                        <li><a href="#">Spacetime-2 (CrayXc50)</a></li>
-                        <li><a href="{{ url_for('praganak_manuals') }}">Praganak (HpeCray)</a></li>
-                        <li><a href="#">Prajna (AiML)</a></li>
-                        <li><a href="#">PARAM-RUDRA (NSM)</a></li>
+                        <!-- <li><a href="#">FAQs</a></li> -->
+                        <li><a href="https://help.cc.iitb.ac.in" target="_blank">Problem Reporting</a></li>
+                        <li><a href="https://hpcaccreq.iitb.ac.in" target="_blank">Account Request Form</a></li>
+                        <!-- <li><a href="#">Storage Request Form</a></li> -->
+                        <li><a href="https://cc.iitb.ac.in" target="_blank">Computer Centre</a></li>
                     </ul>
                 </li>
+
                 <li><a href="{{ url_for('our_team') }}">OUR TEAM</a></li>
                 <li><a href="{{ url_for('contacts') }}">CONTACTS</a></li>
             </ul>
@@ -125,14 +113,18 @@
     <div class="qstat-container">
         <div class="chart-container">
             <div class="link">
-                <a href="{{ url_for('praganak') }}"><h3>Go To Praganak → Navigate to Utilization</h3></a>
+                <a href="{{ url_for('praganak') }}"><h3>Praganak → Resource Utilization</h3></a>
             </div>
             <a>Praganak : Queue Statistics </a>
-            <canvas id="chart_prg_qstat" class="qstat-chart"></canvas>
+            <a href="{{ url_for('praganak') }}">
+                <canvas id="chart_prg_qstat" class="qstat-chart"></canvas>
+            </a>
         </div>
 
          <!-- Image directly placed inside qstat-container  -->
         <!-- <img src="{{ url_for('static', filename='images/slide1.jpg') }}" alt="Wait Time Slide"> -->
+    </div>
+
     </div>
 
 
@@ -141,14 +133,16 @@
     <div class="qstat-container">
         <div class="chart-container">
             <div class="link">
-                <a href="{{ url_for('spacetime2') }}"><h3>Go To SpaceTime-2 → Navigate to Utilization</h3></a>
+                <a href="{{ url_for('spacetime2') }}"><h3>SpaceTime-2 → Resource Utilization</h3></a>
             </div>
             <a>SpaceTime-2 : Queue Statistics </a>
-            <canvas id="chart_st2_qstat" class="qstat-chart"></canvas>
+            <a href="{{ url_for('spacetime2') }}">
+                <canvas id="chart_st2_qstat" class="qstat-chart"></canvas>
+            </a>
         </div>
 
          <!-- Image directly placed inside qstat-container  -->
-        <img src="{{ url_for('static', filename='images/slide1.jpg') }}" alt="Wait Time Slide">
+        <!-- <img src="{{ url_for('static', filename='images/slide1.jpg') }}" alt="Wait Time Slide"> -->
     </div>
 
 </div>
@@ -167,33 +161,6 @@
         const chart_prg_cpu_data = {{ chart_prg_cpu.data | tojson | safe }};
         const chart_prg_gpu_data = {{ chart_prg_gpu.data | tojson | safe }};
 
-        // Initialize the hn1_qstat grouped bar chart with data passed from Flask
-        // const chart_hn1_qstat = new Chart(document.getElementById('chart_hn1_qstat'), {
-        //     type: 'bar',
-        //     data: chart_hn1_qstat_data,
-        //     options: {
-        //         responsive: true,
-        //         scales: {
-        //             x: {
-        //                 stacked: false
-        //             },
-        //             y: {
-        //                 beginAtZero: true,
-        //                 stacked: false
-        //             }
-        //         },
-        //         plugins: {
-        //             legend: {
-        //                 labels: {
-        //                     color: '#6a0dad' // Dark purple for legend
-        //                 }
-        //             }
-        //         },
-        //         colors: ['#ff5733'] // Color scheme for qstat chart
-        //     }
-        // });
-
-        // Initialize the st2_qstat grouped bar chart with data passed from Flask
         const chart_st2_qstat = new Chart(document.getElementById('chart_st2_qstat'), {
             type: 'bar',
             data: chart_st2_qstat_data,
@@ -331,90 +298,8 @@
         document.querySelector('nav ul').classList.toggle('active');
     }
 
-//   const texts = [
-//       "उच्च प्रदर्शन और एआई / एमएल कंप्यूटिंग सुविधा आईआईटीबी",
-//       "High Performance and AI / ML Computing Facility IITB"
-//     ];
-
-//     let index = 0;
-//     const fadeText = document.getElementById("fade-text");
-
-//     function showNextText() {
-//       // Start fade out
-//       fadeText.style.opacity = 0;
-
-//       // After fade out completes, change text and fade in
-//       setTimeout(() => {
-//         index = (index + 1) % texts.length;
-//         fadeText.textContent = texts[index];
-//         fadeText.style.opacity = 1;
-//       }, 1000); // 1000ms should match the transition time
-//     }
-
-//     // On page load
-//     window.onload = () => {
-//       fadeText.textContent = texts[0];
-//       fadeText.style.opacity = 1;
-
-//       setInterval(showNextText, 3000); // Change text every 3 seconds
-//     };
-
     </script>
 
-    <!-- Footer Section with Light Grey Background -->
-<div class="footer-section">
-    <div class="info-section">
-        <!-- Left Column: Problem Reporting -->
-        <div class="info-box">
-            <h2 class="left-title">Problem Reporting</h2>
-            <div class="underline"></div>
-            <p class="info-text">
-                Faculty members can fill out the form to report any issues or concerns clearly, specifying the problem details.
-                Please provide a brief description of the issue you are facing and any steps taken to resolve it.
-            </p>
-            <button class="request-btn" onclick="window.open('https://help.cc.iitb.ac.in/', '_blank');">
-                ✅ Report Problem Here
-            </button>
-        </div>
-
-        <!-- Center Column: Computer Centre -->
-        <div class="info-box">
-            <h2 class="center-title">
-                <a href="https://www.cc.iitb.ac.in" target="_blank">
-                    Computer Centre <br>
-                    <span class="small-text">Indian Institute of Technology Bombay</span>
-                    <img src="{{ url_for('static', filename='iitb_diamond.png') }}" alt="IITB Logo" class="bottom-logo">
-                </a>
-            </h2>
-        </div>
-
-        <!-- Right Column: Get an Account -->
-        <div class="info-box">
-            <h2 class="right-title">GET AN ACCOUNT</h2>
-            <div class="underline"></div>
-            <p class="info-text">
-                Faculty members can simply fill the form with requirements and the tools clearly (Hardware and Software). 
-                Please, mention in brief, the job you are going to run on the server.<br>
-                You can look into the <strong>'PLATFORM'</strong> under <strong>'FACILITY'</strong> to check whether or not your requirement matches availability.
-            </p>
-            <button class="request-btn" onclick="window.open('https://hpcaccreq.iitb.ac.in/', '_blank');">
-                ✅ SEND REQUEST
-            </button>
-        </div>
-    </div>
-</div>
-    
-    
-
-    <!-- <div class="bottom-container">
-         <img src="{{ url_for('static', filename='iitb_diamond.png') }}" alt="IITB Logo" class="bottom-logo">
-        <a href="https://www.cc.iitb.ac.in" target="_blank" class="footer-link">
-            <div class="footer-text">
-                <span class="large-text">Computer Centre</span><br>
-                <span class="small-text">Indian Institute of Technology Bombay</span>
-            </div>
-        </a>
-    </div> -->
 
 </body>
 </html>

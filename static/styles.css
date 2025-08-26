@@ -66,6 +66,7 @@ h3 {
 .container {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
     padding-top: 20px;
     /* Add padding to separate from sticky header */
@@ -73,7 +74,7 @@ h3 {
 
 .qstat-container {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     /* Ensures even spacing */
     align-items: center;
     /* Aligns items properly */
@@ -248,124 +249,10 @@ nav ul li:hover>.dropdown {
     text-align: center;
 }
 
-.bottom-logo {
-    height: 50px;
-    /* Adjust as needed */
-    display: block;
-    margin: 0 auto 10px;
-    /* Centers the image */
-}
-
-.footer-link {
-    text-decoration: none;
-    color: black;
-}
-
-.footer-text {
-    text-align: center;
-}
-
 .large-text {
     font-size: 24px;
     /* Big font */
     font-weight: bold;
-}
-
-.small-text {
-    font-size: 16px;
-    /* Smaller font */
-}
-
-/* Three-column layout */
-.info-section {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    text-align: center;
-    width: 90%;
-    margin: 50px auto;
-}
-
-/* Box styling */
-.info-box {
-    flex: 1;
-    padding: 10px;
-}
-
-/* Left & Center & Right Titles */
-.left-title a,
-.center-title a {
-    text-decoration: none;
-    color: black;
-    font-weight: bold;
-    transition: color 0.3s ease-in-out;
-    display: block;
-}
-
-/* Hover effect */
-.left-title a:hover,
-.center-title a:hover {
-    color: #6a0dad;
-}
-
-/* Center column styling */
-.center-title {
-    font-size: 22px;
-    font-weight: bold;
-    text-transform: uppercase;
-}
-
-/* Small text under "Computer Centre" */
-.small-text {
-    font-size: 14px;
-    font-weight: normal;
-    display: block;
-    margin-top: 5px;
-}
-
-/* Right Column */
-.right-title {
-    font-size: 20px;
-    font-weight: bold;
-    text-transform: uppercase;
-}
-
-/* Underline effect */
-.underline {
-    width: 50px;
-    height: 4px;
-    background-color: #ddd;
-    margin: 5px auto 15px;
-}
-
-/* Description text */
-.info-text {
-    font-size: 14px;
-    color: #666;
-    max-width: 400px;
-    margin: 0 auto 20px;
-}
-
-/* Request button */
-.request-btn {
-    background-color: white;
-    color: black;
-    border: 1px solid black;
-    padding: 10px 15px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0 auto;
-    transition: all 0.3s ease-in-out;
-}
-
-/* Hover effect */
-.request-btn:hover {
-    background-color: black;
-    color: white;
 }
 
 .team-container {
@@ -432,18 +319,6 @@ nav ul li:hover>.dropdown {
         width: 100%;
         height: auto;
         margin-bottom: 20px;
-    }
-}
-
-@media (max-width: 768px) {
-    .info-section {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .info-box {
-        width: 100%;
-        padding: 10px 0;
     }
 }
 
@@ -574,12 +449,6 @@ nav li:hover>.dropdown {
     }
 }
 
-.footer-section {
-    background-color: #e0e0e0;
-    /* Slightly darker grey */
-    /* padding: 40px 20px; */
-}
-
 .header-title {
     display: flex;
     align-items: center;
@@ -604,18 +473,6 @@ nav li:hover>.dropdown {
 #toggle-title {
     transition: opacity 0.5s ease;
     display: inline-block;
-}
-
-.bottom-logo {
-    display: block;
-    width: 100%;
-    /* Make image fill its container's width */
-    height: auto;
-    /* Maintain aspect ratio */
-    max-width: 150px;
-    /* Optional: limit max width if needed */
-    margin-top: 10px;
-    /* Space from the text above */
 }
 
 .main-content {
