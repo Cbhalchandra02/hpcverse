@@ -127,6 +127,24 @@
 
     </div>
 
+    <div class="container">
+     <!-- qstat Grouped Bar Charts and Image Side by Side  -->
+    <div class="qstat-container">
+        <div class="chart-container">
+            <div class="link">
+                <a href="{{ url_for('prajna') }}"><h3>Prajna → Resource Utilization</h3></a>
+            </div>
+            <a>Prajna : Queue Statistics </a>
+            <a href="{{ url_for('prajna') }}">
+                <canvas id="chart_prajna_qstat" class="qstat-chart"></canvas>
+            </a>
+        </div>
+
+         <!-- Image directly placed inside qstat-container  -->
+        <!-- <img src="{{ url_for('static', filename='images/slide1.jpg') }}" alt="Wait Time Slide"> -->
+    </div>
+
+    </div>
 
     <div class="container">
      <!-- qstat Grouped Bar Charts and Image Side by Side  -->
@@ -148,157 +166,73 @@
 </div>
 
 
-    <script>
-        // Ensure that the data passed from Flask is properly formatted as JSON
-        const chart_hn1_qstat_data = {{ chart_hn1_qstat.data | tojson | safe }};
-        const chart_st2_qstat_data = {{ chart_st2_qstat.data | tojson | safe }};
-        const chart_hn1_data = {{ chart_hn1.data | tojson | safe }};
-        const chart_st2_cpu_data = {{ chart_st2_cpu.data | tojson | safe }};
-        const chart_st2_gpu_data = {{ chart_st2_gpu.data | tojson | safe }};
+    
+<script>
+    const chart_prg_qstat_data = {{ chart_prg_qstat.data | tojson | safe }};
+    const chart_prajna_qstat_data = {{ chart_prajna_qstat.data | tojson | safe }};
+    const chart_st2_qstat_data = {{ chart_st2_qstat.data | tojson | safe }};
 
-        const chart_prg_qstat_data = {{ chart_prg_qstat.data | tojson | safe }};
+    // Map dataset labels to colors
+    const colorMap = {
+        "Running": "#28a745",  // green
+        "Hold": "#ffc107",     // orange
+        "Queued": "#007bff"   // blue
+    };
 
-        const chart_prg_cpu_data = {{ chart_prg_cpu.data | tojson | safe }};
-        const chart_prg_gpu_data = {{ chart_prg_gpu.data | tojson | safe }};
-
-        const chart_st2_qstat = new Chart(document.getElementById('chart_st2_qstat'), {
-            type: 'bar',
-            data: chart_st2_qstat_data,
-            options: {
-                responsive: true,
-                scales: {
-                    x: {
-                        stacked: false
-                    },
-                    y: {
-                        beginAtZero: true,
-                        stacked: false
-                    }
-                },
-                plugins: {
-                    legend: {
-                        labels: {
-                            color: '#6a0dad' // Dark purple for legend
-                        }
-                    }
-                },
-                colors: ['#33c3ff'] // Blue color scheme for st2_qstat chart
-            }
-        });
-
-        const chart_prg_qstat = new Chart(document.getElementById('chart_prg_qstat'), {
-            type: 'bar',
-            data: chart_prg_qstat_data,
-            options: {
-                responsive: true,
-                scales: {
-                    x: {
-                        stacked: false
-                    },
-                    y: {
-                        beginAtZero: true,
-                        stacked: false
-                    }
-                },
-                plugins: {
-                    legend: {
-                        labels: {
-                            color: '#6a0dad' // Dark purple for legend
-                        }
-                    }
-                },
-                colors: ['#33c3ff'] // Blue color scheme for st2_qstat chart
-            }
-        });
-
-        // Top Users in STX (CPU Usage)
-        const chart_hn1 = new Chart(document.getElementById('chart_hn1'), {
-            type: 'bar',
-            data: chart_hn1_data,
-            options: { 
-                scales: { 
-                    y: { 
-                        beginAtZero: true 
-                    } 
-                },
-                plugins: {
-                    legend: { 
-                        labels: { 
-                            color: '#000000', // Black for legend text
-                            generateLabels: function(chart) {
-                                return [{
-                                    text: 'STX CPU Usage', // Change legend label to 'STX CPU Usage'
-                                    fillStyle: chart.data.datasets[0].backgroundColor,
-                                    strokeStyle: chart.data.datasets[0].borderColor,
-                                    lineWidth: chart.data.datasets[0].borderWidth
-                                }];
-                            }
-                        }
-                    }
-                }
-            }
-        });
-
-        // Top Users in SpaceTime-2 Chart (CPU Usage)
-        const chart_st2_cpu = new Chart(document.getElementById('chart_st2_cpu'), {
-            type: 'bar',
-            data: chart_st2_cpu_data,
-            options: { 
-                scales: { y: { beginAtZero: true } },
-                plugins: {
-                    legend: { 
-                        labels: { color: '#000000' } // Black for legend
-                    }
-                }
-            }
-        });
-
-        // Top Users in SpaceTime-2 Chart (GPU Usage)
-        const chart_st2_gpu = new Chart(document.getElementById('chart_st2_gpu'), {
-            type: 'bar',
-            data: chart_st2_gpu_data,
-            options: { 
-                scales: { y: { beginAtZero: true } },
-                plugins: {
-                    legend: { 
-                        labels: { color: '#000000' } // Black for legend
-                    }
-                }
-            }
-        });
-
-        const chart_prg_cpu = new Chart(document.getElementById('chart_prg_cpu'), {
-            type: 'bar',
-            data: chart_prg_cpu_data,
-            options: { 
-                scales: { y: { beginAtZero: true } },
-                plugins: {
-                    legend: { 
-                        labels: { color: '#000000' } // Black for legend
-                    }
-                }
-            }
-        });
-
-        // Top Users in SpaceTime-2 Chart (GPU Usage)
-        const chart_prg_gpu = new Chart(document.getElementById('chart_prg_gpu'), {
-            type: 'bar',
-            data: chart_prg_gpu_data,
-            options: { 
-                scales: { y: { beginAtZero: true } },
-                plugins: {
-                    legend: { 
-                        labels: { color: '#000000' } // Black for legend
-                    }
-                }
-            }
-        });
-        
-        function toggleMenu() {
-        document.querySelector('nav ul').classList.toggle('active');
+    function formatChartDataWithColors(flaskData) {
+        return {
+            labels: flaskData.labels,
+            datasets: flaskData.datasets.map(ds => ({
+                label: ds.label,
+                data: ds.data,
+                backgroundColor: colorMap[ds.label] || '#6c757d' // default grey
+            }))
+        };
     }
 
-    </script>
+    // Praganak Chart
+    const chart_prg_qstat = new Chart(
+        document.getElementById('chart_prg_qstat'),
+        {
+            type: 'bar',
+            data: formatChartDataWithColors(chart_prg_qstat_data),
+            options: {
+                responsive: true,
+                scales: { x: { stacked: false }, y: { beginAtZero: true, stacked: false } },
+                plugins: { legend: { labels: { color: '#6a0dad' } } }
+            }
+        }
+    );
+
+    // Prajna Chart
+    const chart_prajna_qstat = new Chart(
+        document.getElementById('chart_prajna_qstat'),
+        {
+            type: 'bar',
+            data: formatChartDataWithColors(chart_prajna_qstat_data),
+            options: {
+                responsive: true,
+                scales: { x: { stacked: false }, y: { beginAtZero: true, stacked: false } },
+                plugins: { legend: { labels: { color: '#6a0dad' } } }
+            }
+        }
+    );
+
+    // SpaceTime-2 Chart
+    const chart_st2_qstat = new Chart(
+        document.getElementById('chart_st2_qstat'),
+        {
+            type: 'bar',
+            data: formatChartDataWithColors(chart_st2_qstat_data),
+            options: {
+                responsive: true,
+                scales: { x: { stacked: false }, y: { beginAtZero: true, stacked: false } },
+                plugins: { legend: { labels: { color: '#6a0dad' } } }
+            }
+        }
+    );
+</script>
+
 
 
 </body>

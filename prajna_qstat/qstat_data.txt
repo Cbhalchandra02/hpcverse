@@ -1,0 +1,7 @@
+Queue	Que	Run	Hld	Tot
+----------------------------
+a40	1	10	0	11
+dgx	0	11	0	11
+dgx-mpi	0	2	0	2
+interactive	0	0	0	0
+l40	4	10	0	14

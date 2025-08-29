@@ -357,6 +357,8 @@ def index():
 
     prg_queues, prg_que_values, prg_run_values, prg_hld_values = get_data_from_db('prg_qstat', 'qstat_data')
 
+    pj_queues, pj_que_values, pj_run_values, pj_hld_values = get_data_from_db('pj_qstat', 'qstat_data')
+
 
     # Create grouped bar charts for hn1_qstat and st2_qstat data and praganak
     chart_hn1_qstat = create_grouped_bar_chart(hn1_queues, hn1_que_values, hn1_run_values, hn1_hld_values)
@@ -365,7 +367,7 @@ def index():
 
     chart_prg_qstat = create_grouped_bar_chart(prg_queues, prg_que_values, prg_run_values, prg_hld_values)
 
-    chart_pragya_qstat = create_empty_grouped_bar_chart()
+    chart_prajna_qstat = create_grouped_bar_chart(pj_queues, pj_que_values, pj_run_values, pj_hld_values)
 
     # Fetch other data as before (CPU, GPU, etc.)
     hn1_data = get_group_data('hn1_db', 'cpu_logs', is_cpu=True)
@@ -375,6 +377,9 @@ def index():
 
     prg_cpu_data = get_group_data('prg_db', 'cpu_logs', is_cpu=True)
     prg_gpu_data = get_group_data('prg_db', 'gpu_logs', is_cpu=False)
+
+    pj_cpu_data = get_group_data('prajna_db', 'cpu_logs', is_cpu=True)
+    pj_gpu_data = get_group_data('prajna_db', 'gpu_logs', is_cpu=False)
     
 
     # Create single bar charts for the other datasets
@@ -386,8 +391,8 @@ def index():
     chart_prg_cpu = create_single_bar_chart(list(prg_cpu_data.keys()), list(prg_cpu_data.values()), "CPU Usage (in hrs)")
     chart_prg_gpu = create_single_bar_chart(list(prg_gpu_data.keys()), list(prg_gpu_data.values()), "GPU Usage (in hrs)")
 
-    chart_pragya_cpu = create_empty_single_bar_chart()
-    chart_pragya_gpu = create_empty_single_bar_chart()
+    chart_prajna_cpu = create_single_bar_chart(list(pj_cpu_data.keys()), list(pj_cpu_data.values()), "CPU Usage (in hrs)")
+    chart_prajna_gpu = create_single_bar_chart(list(pj_gpu_data.keys()), list(pj_gpu_data.values()), "GPU Usage (in hrs)")
 
         # Rendering the template with the data
     return render_template(
@@ -398,15 +403,15 @@ def index():
 
         chart_prg_qstat=chart_prg_qstat,
 
-        chart_pragya_qstat=chart_pragya_qstat,
+        chart_prajna_qstat=chart_prajna_qstat,
 
         chart_hn1=chart_hn1,
 
         chart_st2_cpu=chart_st2_cpu,
         chart_st2_gpu=chart_st2_gpu,
 
-        chart_pragya_cpu=chart_pragya_cpu,
-        chart_pragya_gpu=chart_pragya_gpu,
+        chart_prajna_cpu=chart_prajna_cpu,
+        chart_prajna_gpu=chart_prajna_gpu,
 
         chart_prg_cpu=chart_prg_cpu,
         chart_prg_gpu=chart_prg_gpu
@@ -487,6 +492,34 @@ def get_prg_faculty_names():
         faculty_names = cursor.fetchall()
     except mysql.connector.Error as err:
         print(f"Database error (Praganak): {err}")
+        return jsonify([])
+    finally:
+        if cursor:
+            cursor.close()
+        if connection:
+            connection.close()
+
+    return jsonify([name[0] for name in faculty_names])
+
+@app.route('/prajna_fac', methods=['GET'])
+def prajna_fac():
+    query = request.args.get('query', '')
+    try:
+        connection = mysql.connector.connect(
+            host="localhost",
+            user="root",
+            password="021003",
+            database="prajna_db"   # explicitly use prajna_db
+        )
+        cursor = connection.cursor()
+
+        cursor.execute(
+            "SELECT faculty_name FROM fac_name WHERE faculty_name LIKE %s LIMIT 10",
+            (f"%{query}%",)
+        )
+        faculty_names = cursor.fetchall()
+    except mysql.connector.Error as err:
+        print(f"Database error (Prajna): {err}")
         return jsonify([])
     finally:
         if cursor:
@@ -705,20 +738,123 @@ def prg_results(faculty_name):
 )
 
 
+@app.route('/prajna_results/<faculty_name>')
+def prajna_results(faculty_name):
+    time_frame = request.args.get('time_frame', 'all_time')
+
+    now = datetime.now()
+    time_periods = {
+        "last_week": (now - timedelta(days=7), now),
+        "last_month": (now - timedelta(days=30), now),
+        "last_3_months": (now - timedelta(days=90), now),
+        "last_6_months": (now - timedelta(days=180), now),
+        "last_year": (now - timedelta(days=365), now),
+        "last_3_years": (now - timedelta(days=365 * 3), now),
+        "last_5_years": (now - timedelta(days=365 * 5), now),
+        "all_time": (datetime.min, now),
+    }
+
+    start_date, end_date = time_periods.get(time_frame, (datetime.min, now))
+
+    # 🔥 Explicitly connect to prajna_db
+    conn = mysql.connector.connect(
+        host="localhost",
+        user="root",
+        password="021003",
+        database="prajna_db"
+    )
+    cursor = conn.cursor(dictionary=True)
+
+    # 🔥 Case-insensitive + trimmed faculty name match
+    cursor.execute("""
+        SELECT group_name FROM fac_name 
+        WHERE TRIM(LOWER(faculty_name)) = TRIM(LOWER(%s))
+    """, (faculty_name,))
+    group = cursor.fetchone()
+
+    if not group:
+        cursor.close()
+        conn.close()
+        return f"No group found for faculty name '{faculty_name}'.", 404
+
+    group_name = group['group_name']
+
+    # CPU usage
+    cursor.execute("""
+        SELECT user, SUM(cpu_hours) AS total_hours 
+        FROM cpu_logs 
+        WHERE group_name = %s 
+        AND day_date BETWEEN %s AND %s 
+        GROUP BY user;
+    """, (group_name, start_date, end_date))
+    cpu_data = cursor.fetchall()
+
+    # GPU usage
+    cursor.execute("""
+        SELECT user, SUM(gpu_hours) AS total_hours 
+        FROM gpu_logs 
+        WHERE group_name = %s 
+        AND day_date BETWEEN %s AND %s 
+        GROUP BY user;
+    """, (group_name, start_date, end_date))
+    gpu_data = cursor.fetchall()
+
+    cursor.close()
+    conn.close()
+
+    return render_template(
+        'prajna_results.html',
+        faculty_name=faculty_name,
+        group_name=group_name,
+        time_frame=time_frame.replace("_", " ").title(),
+        results={'CPU': cpu_data, 'GPU': gpu_data}
+    )
 
 
-@app.route('/pragya')
-def pragya():
+@app.route('/prajna')
+def prajna():
+    # Connect to database
+    conn = mysql.connector.connect(**db_config)
+    cursor = conn.cursor(dictionary=True)
+    
+    # Fetch CPU and GPU data for Prajna
+    prj_cpu_data = get_group_data('prajna_db', 'cpu_logs', is_cpu=True)
+    prj_gpu_data = get_group_data('prajna_db', 'gpu_logs', is_cpu=False)
 
-    pragya_cpu_data = get_empty_group_data()
-    pragya_gpu_data = get_empty_group_data()
-    
-    pragya_total_jobs = get_empty_total_running_jobs()
-    
-    chart_pragya_cpu = create_empty_single_bar_chart()
-    chart_pragya_gpu = create_empty_single_bar_chart()
-    
-    return render_template('pragya.html',chart_pragya_cpu=chart_pragya_cpu,chart_pragya_gpu=chart_pragya_gpu,pragya_total_jobs=pragya_total_jobs)
+    # Fetch total running jobs for Prajna (from pj_qstat)
+    prj_total_jobs = get_total_running_jobs('pj_qstat', 'qstat_data')
+
+    # Create charts from the fetched data
+    chart_prajna_cpu = create_single_bar_chart(
+        list(prj_cpu_data.keys()), 
+        list(prj_cpu_data.values()), 
+        "CPU Usage (in hrs)"
+    )
+
+    chart_prajna_gpu = create_single_bar_chart(
+        list(prj_gpu_data.keys()), 
+        list(prj_gpu_data.values()), 
+        "GPU Usage (in hrs)"
+    )
+
+    # Fetch average wait time for Prajna queue
+    prajna_data = get_avg_wait_times("prajna_wt")  
+    max_length = len(prajna_data)
+
+    # Close DB connection
+    cursor.close()
+    conn.close()
+
+    # Pass the **correct chart variables** to the template
+    return render_template(
+        'prajna.html',
+        chart_prajna_cpu=chart_prajna_cpu,  # was chart_prj_cpu before
+        chart_prajna_gpu=chart_prajna_gpu,  # was chart_prj_gpu before
+        prj_total_jobs=prj_total_jobs,
+        prajna=prajna_data,
+        max_length=max_length
+    )
+
 
 @app.route('/queue-policy')
 def queue_policy():
