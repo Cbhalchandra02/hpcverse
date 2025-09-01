@@ -113,11 +113,11 @@
     <div class="qstat-container">
         <div class="chart-container">
             <div class="link">
-                <a href="{{ url_for('praganak') }}"><h3>Praganak → Resource Utilization</h3></a>
+                <a href="{{ url_for('param_rudra') }}"><h3>PARAM Rudra→ Resource Utilization</h3></a>
             </div>
-            <a>Praganak : Queue Statistics </a>
-            <a href="{{ url_for('praganak') }}">
-                <canvas id="chart_prg_qstat" class="qstat-chart"></canvas>
+            <a>PARAM Rudra : Queue Statistics </a>
+            <a href="{{ url_for('param_rudra') }}">
+                <canvas id="chart_param_qstat" class="qstat-chart"></canvas>
             </a>
         </div>
 
@@ -151,6 +151,25 @@
     <div class="qstat-container">
         <div class="chart-container">
             <div class="link">
+                <a href="{{ url_for('praganak') }}"><h3>Praganak → Resource Utilization</h3></a>
+            </div>
+            <a>Praganak : Queue Statistics </a>
+            <a href="{{ url_for('praganak') }}">
+                <canvas id="chart_prg_qstat" class="qstat-chart"></canvas>
+            </a>
+        </div>
+
+         <!-- Image directly placed inside qstat-container  -->
+        <!-- <img src="{{ url_for('static', filename='images/slide1.jpg') }}" alt="Wait Time Slide"> -->
+    </div>
+
+    </div>
+
+    <div class="container">
+     <!-- qstat Grouped Bar Charts and Image Side by Side  -->
+    <div class="qstat-container">
+        <div class="chart-container">
+            <div class="link">
                 <a href="{{ url_for('spacetime2') }}"><h3>SpaceTime-2 → Resource Utilization</h3></a>
             </div>
             <a>SpaceTime-2 : Queue Statistics </a>
@@ -170,6 +189,7 @@
 <script>
     const chart_prg_qstat_data = {{ chart_prg_qstat.data | tojson | safe }};
     const chart_prajna_qstat_data = {{ chart_prajna_qstat.data | tojson | safe }};
+    const chart_param_qstat_data = {{ chart_param_qstat.data | tojson | safe }};
     const chart_st2_qstat_data = {{ chart_st2_qstat.data | tojson | safe }};
 
     // Map dataset labels to colors
@@ -210,6 +230,19 @@
         {
             type: 'bar',
             data: formatChartDataWithColors(chart_prajna_qstat_data),
+            options: {
+                responsive: true,
+                scales: { x: { stacked: false }, y: { beginAtZero: true, stacked: false } },
+                plugins: { legend: { labels: { color: '#6a0dad' } } }
+            }
+        }
+    );
+
+    const chart_param_qstat = new Chart(
+        document.getElementById('chart_param_qstat'),
+        {
+            type: 'bar',
+            data: formatChartDataWithColors(chart_param_qstat_data),
             options: {
                 responsive: true,
                 scales: { x: { stacked: false }, y: { beginAtZero: true, stacked: false } },

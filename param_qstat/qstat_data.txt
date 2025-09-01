@@ -1,0 +1,10 @@
+Queue	Que	Run	Hld	Tot
+----------------------------
+cdac	0	0	0	0
+debug	1	0	0	1
+gpu	13	16	0	29
+hm	8	23	0	31
+large	8	9	0	17
+medium	9	34	0	43
+serial	2	0	0	2
+small	9	62	0	71
