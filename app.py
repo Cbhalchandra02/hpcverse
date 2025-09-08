@@ -677,8 +677,8 @@ def our_team():
         {"name": "Dr. Jyotiprasad Maharana", "role": "Sr Technical Officer", "phone": "+91-22-2576-7753", "email": "jyoti@iitb.ac.in", "image": "maharana.jpg"},
         {"name": "Trirag Chowdhury", "role": "System Administrator", "phone": "+91-22-2159-6474", "email": "trirag.chowdhury@iitb.ac.in", "image": "trirag.jpg"},
         {"name": "Akhilesh Dubey", "role": "Technical Superintendent", "phone": "+91-22-2159-3883", "email": "akhileshd@iitb.ac.in", "image": "akhilesh.jpg"},
-        {"name": "Sarthak Gaikwad", "role": "Sr. Project Tech. Assistant", "phone": "+91-9867534724", "email": "30006141@iitb.ac.in", "image": "sarthak.jpg"},
-        {"name": "Bhalchandra Chaudhari", "role": "Project Tech. Assistant", "phone": "+91-8450942291", "email": "30006150@iitb.ac.in", "image": "bhalchandra.jpg"}
+        {"name": "Sarthak Gaikwad", "role": "Sr. Project Tech. Assistant", "phone": "+91-22-2576-2678", "email": "30006141@iitb.ac.in", "image": "sarthak.jpg"},
+        {"name": "Bhalchandra Chaudhari", "role": "Project Tech. Assistant", "phone": "+91-22-2576-2678", "email": "30006150@iitb.ac.in", "image": "bhalchandra.jpg"}
     ]
 
          #   {"name": "Prof. Prabhu Ramachandran", "role": "Committee Member", "phone": "+91-22-2576-7750", "email": "prabhu@iitb.ac.in", "image": "prabhu.jpg"},

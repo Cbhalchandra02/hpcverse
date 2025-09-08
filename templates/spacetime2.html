@@ -607,15 +607,21 @@
 </head>
 <body>
 
-    <div class="header-nav-container">
-        <h1 class="header-title">
-            <a href="{{ url_for('index') }}">
-                <img src="{{ url_for('static', filename='download.jpeg') }}" alt="IITB Logo" class="logo">
-            </a>
-            <div class="banner-image-wrapper">
-                <img src="{{ url_for('static', filename='banner_iitb_text.jpeg') }}" alt="IITB Logo" class="banner-image">
+    <div class="iitb-card">
+    <div class="iitb-card-content">
+        <img src="{{ url_for('static', filename='download.jpeg') }}" alt="IITB Logo" class="iitb-logo">
+        <div class="iitb-text-container">
+            <div class="iitb-text-list">
+                <div class="iitb-text-item">
+                    <h2>High Performance And AI / ML Computing Facility IITB</h2>
+                </div>
+                <div class="iitb-text-item">
+                    <h2>उच्च प्रदर्शन और एआई / एमएल कंप्यूटिंग सुविधा आईआईटीबी</h2>
+                </div>
             </div>
         </div>
+    </div>
+</div>
 
         </h1>   
         
@@ -687,20 +693,54 @@
                         <li><a href="{{ url_for('param_rudra_manual') }}">PARAM-RUDRA (NSM)</a></li>
                     </ul>
                 </li>
-                <li>
+                <!-- <li>
                     <a href="#">QUICK LINKS</a>
                     <ul class="dropdown">
-                        <!-- <li><a href="#">FAQs</a></li> -->
+                        <li><a href="#">FAQs</a></li>
                         <li><a href="https://help.cc.iitb.ac.in" target="_blank">Problem Reporting</a></li>
                         <li><a href="https://hpcaccreq.iitb.ac.in" target="_blank">Account Request Form</a></li>
-                        <!-- <li><a href="#">Storage Request Form</a></li> -->
+                        <li><a href="#">Storage Request Form</a></li>
                         <li><a href="https://cc.iitb.ac.in" target="_blank">Computer Centre</a></li>
                     </ul>
-                </li>
+                </li> -->
+
                 <li><a href="{{ url_for('our_team') }}">OUR TEAM</a></li>
                 <li><a href="{{ url_for('contacts') }}">CONTACTS</a></li>
-            </ul>
-        </nav>
+            <li><a href="https://hpcaccreq.iitb.ac.in" target="_blank" class="acc-btn">Account Request Form</a></li>
+        </ul>
+    </nav>
+
+    <section class="cards-container">
+        <div class="card">
+            <h3>Quick Links</h3>
+            <!-- <p>Account Request Forms for HPC Utilities</p> -->
+            <p><a href="https://hpcaccreq.iitb.ac.in" target="_blank">Account Request Form</a></p>
+            <!-- <p>Computer Centre Website</p> -->
+            <p><a href="https://cc.iitb.ac.in" target="_blank">Computer Centre</a></p>
+        </div>
+        <div class="card floating-updates-card">
+            <h3>Updates</h3>
+            <div class="updates-container">
+                <div class="updates">
+                    <p><b>PRAJNA SERVER IS UNDER MAINTENANCE</b></p>
+                    <p><strong>Note:</strong> Any user found submitting jobs from the login node on the Prajna system will face disciplinary action.</p>
+                    <p>For the first offence, the user will be restricted from submitting jobs for one month.</p>
+                    <p>In case of a repeated offence, the user's Principal Investigator (PI) will be required to meet with the Computing Centre (CC) department for further action.</p>
+
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Problem Reporting</h3>
+            <p><a href="https://help.cc.iitb.ac.in" target="_blank">Report Your Queries Here.</a></p>
+        </div>
+        <div class="card">
+            <h3>Helpline Number</h3>
+            <p>2678 (Ext), 9:30 AM to 5:30 PM, Mon–Fri</p>
+            <p>Computer Centre Building</p>
+            <p>G-02, Ground Floor</p>
+        </div>
+    </section>
         
     </div>
 
