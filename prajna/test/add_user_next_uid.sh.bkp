@@ -1,0 +1,61 @@
+#!/bin/bash
+
+# LDAP config
+BASE_DN="dc=prajna,dc=iitb,dc=ac,dc=in"
+BIND_DN="cn=admin,$BASE_DN"
+BIND_PW="F00tB@11"
+GROUP_OU="ou=groups,$BASE_DN"
+USER_OU="ou=people,$BASE_DN"
+
+# Get inputs
+read -p "Enter username: " username
+read -p "Enter full name: " fullname
+read -p "Enter group name: " group
+
+# Get max uidNumber
+max_uid=$(ldapsearch -x -D "$BIND_DN" -w "$BIND_PW" -b "$USER_OU" "(uid=*)" uidNumber | awk '/uidNumber:/ {print $2}' | sort -n | tail -1)
+new_uid=$((max_uid + 1))
+
+# Check if group exists
+group_entry=$(ldapsearch -x -D "$BIND_DN" -w "$BIND_PW" -b "$GROUP_OU" "(cn=$group)" gidNumber)
+
+if [[ -z "$group_entry" ]]; then
+    # Group does not exist, get next gid
+    max_gid=$(ldapsearch -x -D "$BIND_DN" -w "$BIND_PW" -b "$GROUP_OU" "(cn=*)" gidNumber | awk '/gidNumber:/ {print $2}' | sort -n | tail -1)
+    new_gid=$((max_gid + 1))
+
+    echo "Creating group $group with gidNumber=$new_gid..."
+
+    ldapadd -x -D "$BIND_DN" -w "$BIND_PW" <<EOF
+dn: cn=$group,$GROUP_OU
+objectClass: top
+objectClass: posixGroup
+cn: $group
+gidNumber: $new_gid
+EOF
+else
+    new_gid=$(echo "$group_entry" | awk '/gidNumber:/ {print $2}')
+    echo "Group $group already exists with gidNumber=$new_gid"
+fi
+
+# Add user
+echo "Creating user $username with uidNumber=$new_uid..."
+
+ldapadd -x -D "$BIND_DN" -w "$BIND_PW" <<EOF
+dn: uid=$username,$USER_OU
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: $fullname
+sn: ${fullname##* }
+uid: $username
+uidNumber: $new_uid
+gidNumber: $new_gid
+homeDirectory: /home/$group/$username
+loginShell: /bin/bash
+userPassword: {SSHA}EzpJx2906vEx4+HLLrAV70HLcjQqrnR6
+EOF
+
+echo "✅ User created: $username"
+echo "🔢 Last UID used: $max_uid, New UID: $new_uid"
+echo "🔢 GID used: $new_gid"

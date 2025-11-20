@@ -1,0 +1,8 @@
+--------------------------------------------------
+2025-11-18 16:04:51 ALERT on 'login2'
+USER: rahulvaishnav
+PID : 60187
+CPU : 0.0%
+CMD : python /home/ai-at-ieor/rahulvaishnav/anaconda3/envs/rahulenv_v2/bin/python -m ipykernel_launcher -f /home/ai-at-ieor/rahulvaishnav/.local/share/jupyter/runtime/kernel-606c2df6-d3be-4d22-8671-e54b195d50b3.json 
+SLURM JobID: N/A
+--------------------------------------------------
