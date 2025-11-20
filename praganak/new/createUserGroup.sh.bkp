@@ -1,0 +1,70 @@
+#!/bin/bash
+
+# LDAP Configuration
+BASE_DN="dc=iitb,dc=ac,dc=in"
+PEOPLE_OU="ou=People,$BASE_DN"
+GROUPS_OU="ou=Groups,$BASE_DN"
+BINDDN="cn=Manager,$BASE_DN"
+BINDPW="root"
+
+# Prompt for input
+read -p "Enter username: " username
+read -p "Enter full name: " fullname
+read -p "Enter group name: " groupname
+
+if [[ -z "$username" || -z "$fullname" || -z "$groupname" ]]; then
+    echo "❌ All fields are required."
+    exit 1
+fi
+
+# Check if group exists
+existing_gid=$(ldapsearch -x -D "$BINDDN" -w "$BINDPW" -b "$GROUPS_OU" "cn=$groupname" gidNumber | awk '/gidNumber:/ {print $2}')
+
+if [[ -z "$existing_gid" ]]; then
+    echo "➕ Group '$groupname' does not exist. Creating..."
+    last_gid=$(ldapsearch -x -D "$BINDDN" -w "$BINDPW" -b "$GROUPS_OU" "(gidNumber=*)" gidNumber | awk '/gidNumber:/ {print $2}' | sort -n | tail -1)
+    next_gid=$((last_gid + 1))
+    cat <<EOF | ldapadd -x -D "$BINDDN" -w "$BINDPW"
+dn: cn=$groupname,$GROUPS_OU
+objectClass: top
+objectClass: posixGroup
+cn: $groupname
+gidNumber: $next_gid
+EOF
+    gid="$next_gid"
+else
+    echo "✅ Group '$groupname' already exists with gidNumber=$existing_gid"
+    gid="$existing_gid"
+fi
+
+# Get next UID
+last_uid=$(ldapsearch -x -D "$BINDDN" -w "$BINDPW" -b "$PEOPLE_OU" "(uidNumber=*)" uidNumber | awk '/uidNumber:/ {print $2}' | sort -n | tail -1)
+next_uid=$((last_uid + 1))
+
+# Add the user
+echo "➕ Adding user '$username' with uidNumber=$next_uid and gidNumber=$gid..."
+cat <<EOF | ldapadd -x -D "$BINDDN" -w "$BINDPW"
+dn: uid=$username,$PEOPLE_OU
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: $fullname
+sn: $fullname
+uid: $username
+uidNumber: $next_uid
+gidNumber: $gid
+homeDirectory: /home/$groupname/$username
+loginShell: /bin/bash
+userPassword: {SSHA}rhorMBM9AhaIMXImUDLg21k9X0xX78al
+EOF
+
+# Optionally add user to the group (via memberUid)
+echo "➕ Adding user '$username' to group '$groupname' (memberUid)..."
+cat <<EOF | ldapmodify -x -D "$BINDDN" -w "$BINDPW"
+dn: cn=$groupname,$GROUPS_OU
+changetype: modify
+add: memberUid
+memberUid: $username
+EOF
+
+echo "✅ User '$username' created and added to group '$groupname'."

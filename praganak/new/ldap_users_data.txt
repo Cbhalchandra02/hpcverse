@@ -1,0 +1,963 @@
+dn: uid=sgopalak,ou=People,dc=iitb,dc=ac,dc=in
+uid: sgopalak
+
+dn: uid=crayadm,ou=People,dc=iitb,dc=ac,dc=in
+uid: crayadm
+
+dn: uid=surajit.adhikari,ou=People,dc=iitb,dc=ac,dc=in
+uid: surajit.adhikari
+
+dn: uid=subhrakantota,ou=People,dc=iitb,dc=ac,dc=in
+uid: subhrakantota
+
+dn: uid=23d1062,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d1062
+
+dn: uid=aftab,ou=People,dc=iitb,dc=ac,dc=in
+uid: aftab
+
+dn: uid=sanika.padelkar,ou=People,dc=iitb,dc=ac,dc=in
+uid: sanika.padelkar
+
+dn: uid=bishal,ou=People,dc=iitb,dc=ac,dc=in
+uid: bishal
+
+dn: uid=himanshu.sharma,ou=People,dc=iitb,dc=ac,dc=in
+uid: himanshu.sharma
+
+dn: uid=22d1073,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d1073
+
+dn: uid=akunwar,ou=People,dc=iitb,dc=ac,dc=in
+uid: akunwar
+
+dn: uid=aishnair,ou=People,dc=iitb,dc=ac,dc=in
+uid: aishnair
+
+dn: uid=25d0069,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d0069
+
+dn: uid=25d1231,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d1231
+
+dn: uid=25d1238,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d1238
+
+dn: uid=suyashb,ou=People,dc=iitb,dc=ac,dc=in
+uid: suyashb
+
+dn: uid=ojus,ou=People,dc=iitb,dc=ac,dc=in
+uid: ojus
+
+dn: uid=22d0126,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d0126
+
+dn: uid=22d0144,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d0144
+
+dn: uid=23d0125,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0125
+
+dn: uid=suranjana_banerjee.13,ou=People,dc=iitb,dc=ac,dc=in
+uid: suranjana_banerjee.13
+
+dn: uid=saikat.saha,ou=People,dc=iitb,dc=ac,dc=in
+uid: saikat.saha
+
+dn: uid=23d2040,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d2040
+
+dn: uid=20004314,ou=People,dc=iitb,dc=ac,dc=in
+uid: 20004314
+
+dn: uid=24m0405,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m0405
+
+dn: uid=24m0408,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m0408
+
+dn: uid=20004328,ou=People,dc=iitb,dc=ac,dc=in
+uid: 20004328
+
+dn: uid=abhishekverma284,ou=People,dc=iitb,dc=ac,dc=in
+uid: abhishekverma284
+
+dn: uid=24d0889,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0889
+
+dn: uid=vadukutvinoy,ou=People,dc=iitb,dc=ac,dc=in
+uid: vadukutvinoy
+
+dn: uid=dipanshu,ou=People,dc=iitb,dc=ac,dc=in
+uid: dipanshu
+
+dn: uid=24m0747,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m0747
+
+dn: uid=24m0767,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m0767
+
+dn: uid=24m0796,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m0796
+
+dn: uid=24m0770,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m0770
+
+dn: uid=saivivek.mulukuri,ou=People,dc=iitb,dc=ac,dc=in
+uid: saivivek.mulukuri
+
+dn: uid=30006440,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006440
+
+dn: uid=zahir.khan,ou=People,dc=iitb,dc=ac,dc=in
+uid: zahir.khan
+
+dn: uid=ajitvr,ou=People,dc=iitb,dc=ac,dc=in
+uid: ajitvr
+
+dn: uid=24d0374,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0374
+
+dn: uid=siddhartha.rajeev,ou=People,dc=iitb,dc=ac,dc=in
+uid: siddhartha.rajeev
+
+dn: uid=shreyasgrampurohit,ou=People,dc=iitb,dc=ac,dc=in
+uid: shreyasgrampurohit
+
+dn: uid=22b3936,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b3936
+
+dn: uid=22b3909,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b3909
+
+dn: uid=22b2217,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b2217
+
+dn: uid=22b2255,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b2255
+
+dn: uid=medharakshit.phy,ou=People,dc=iitb,dc=ac,dc=in
+uid: medharakshit.phy
+
+dn: uid=shukla,ou=People,dc=iitb,dc=ac,dc=in
+uid: shukla
+
+dn: uid=arushi.phy,ou=People,dc=iitb,dc=ac,dc=in
+uid: arushi.phy
+
+dn: uid=arifanazir,ou=People,dc=iitb,dc=ac,dc=in
+uid: arifanazir
+
+dn: uid=214120010,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214120010
+
+dn: uid=204120011,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204120011
+
+dn: uid=23d1240,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d1240
+
+dn: uid=24d1237,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d1237
+
+dn: uid=nitinkumarb,ou=People,dc=iitb,dc=ac,dc=in
+uid: nitinkumarb
+
+dn: uid=25d2016,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d2016
+
+dn: uid=23d1232,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d1232
+
+dn: uid=sravichandran,ou=People,dc=iitb,dc=ac,dc=in
+uid: sravichandran
+
+dn: uid=mhanawal,ou=People,dc=iitb,dc=ac,dc=in
+uid: mhanawal
+
+dn: uid=prateeksaini,ou=People,dc=iitb,dc=ac,dc=in
+uid: prateeksaini
+
+dn: uid=ayan.s,ou=People,dc=iitb,dc=ac,dc=in
+uid: ayan.s
+
+dn: uid=22b2729,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b2729
+
+dn: uid=214033041,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214033041
+
+dn: uid=sriniramk,ou=People,dc=iitb,dc=ac,dc=in
+uid: sriniramk
+
+dn: uid=yagyank.srivastava,ou=People,dc=iitb,dc=ac,dc=in
+uid: yagyank.srivastava
+
+dn: uid=jyotishraj.thoudam,ou=People,dc=iitb,dc=ac,dc=in
+uid: jyotishraj.thoudam
+
+dn: uid=rajankumar,ou=People,dc=iitb,dc=ac,dc=in
+uid: rajankumar
+
+dn: uid=23d0902,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0902
+
+dn: uid=hardik.kagdada,ou=People,dc=iitb,dc=ac,dc=in
+uid: hardik.kagdada
+
+dn: uid=a_jain,ou=People,dc=iitb,dc=ac,dc=in
+uid: a_jain
+
+dn: uid=arnavpushkar,ou=People,dc=iitb,dc=ac,dc=in
+uid: arnavpushkar
+
+dn: uid=214120006,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214120006
+
+dn: uid=214123006,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214123006
+
+dn: uid=23n0322,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23n0322
+
+dn: uid=sumiran.pujari,ou=People,dc=iitb,dc=ac,dc=in
+uid: sumiran.pujari
+
+dn: uid=ravikantpiyush,ou=People,dc=iitb,dc=ac,dc=in
+uid: ravikantpiyush
+
+dn: uid=soumyadeep.mangal,ou=People,dc=iitb,dc=ac,dc=in
+uid: soumyadeep.mangal
+
+dn: uid=22n0099,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22n0099
+
+dn: uid=23d0063,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0063
+
+dn: uid=24d0067,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0067
+
+dn: uid=swapnilshinde,ou=People,dc=iitb,dc=ac,dc=in
+uid: swapnilshinde
+
+dn: uid=194030006,ou=People,dc=iitb,dc=ac,dc=in
+uid: 194030006
+
+dn: uid=194033026,ou=People,dc=iitb,dc=ac,dc=in
+uid: 194033026
+
+dn: uid=priyankak,ou=People,dc=iitb,dc=ac,dc=in
+uid: priyankak
+
+dn: uid=204030013,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204030013
+
+dn: uid=204033003,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204033003
+
+dn: uid=ankitghosh,ou=People,dc=iitb,dc=ac,dc=in
+uid: ankitghosh
+
+dn: uid=214033003,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214033003
+
+dn: uid=215030014,ou=People,dc=iitb,dc=ac,dc=in
+uid: 215030014
+
+dn: uid=23d0208,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0208
+
+dn: uid=hariharans,ou=People,dc=iitb,dc=ac,dc=in
+uid: hariharans
+
+dn: uid=24d0188,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0188
+
+dn: uid=rbsunoj,ou=People,dc=iitb,dc=ac,dc=in
+uid: rbsunoj
+
+dn: uid=194103005,ou=People,dc=iitb,dc=ac,dc=in
+uid: 194103005
+
+dn: uid=matrey,ou=People,dc=iitb,dc=ac,dc=in
+uid: matrey
+
+dn: uid=24m0775,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m0775
+
+dn: uid=23m0829,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23m0829
+
+dn: uid=sharat,ou=People,dc=iitb,dc=ac,dc=in
+uid: sharat
+
+dn: uid=mohityadav,ou=People,dc=iitb,dc=ac,dc=in
+uid: mohityadav
+
+dn: uid=214024001,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214024001
+
+dn: uid=214024002,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214024002
+
+dn: uid=p.sunthar,ou=People,dc=iitb,dc=ac,dc=in
+uid: p.sunthar
+
+dn: uid=tamoghna,ou=People,dc=iitb,dc=ac,dc=in
+uid: tamoghna
+
+dn: uid=sneha_59,ou=People,dc=iitb,dc=ac,dc=in
+uid: sneha_59
+
+dn: uid=204030006,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204030006
+
+dn: uid=204033037,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204033037
+
+dn: uid=204033029,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204033029
+
+dn: uid=214038002,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214038002
+
+dn: uid=23d0209,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0209
+
+dn: uid=24d0194,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0194
+
+dn: uid=23d0194,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0194
+
+dn: uid=22d0191,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d0191
+
+dn: uid=24d0202,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0202
+
+dn: uid=achintya007,ou=People,dc=iitb,dc=ac,dc=in
+uid: achintya007
+
+dn: uid=22d0127,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d0127
+
+dn: uid=bhavesh_moorjani,ou=People,dc=iitb,dc=ac,dc=in
+uid: bhavesh_moorjani
+
+dn: uid=azra.sh,ou=People,dc=iitb,dc=ac,dc=in
+uid: azra.sh
+
+dn: uid=24d0129,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0129
+
+dn: uid=20003703,ou=People,dc=iitb,dc=ac,dc=in
+uid: 20003703
+
+dn: uid=adhikari,ou=People,dc=iitb,dc=ac,dc=in
+uid: adhikari
+
+dn: uid=parthtrivedi,ou=People,dc=iitb,dc=ac,dc=in
+uid: parthtrivedi
+
+dn: uid=chandanpradhan,ou=People,dc=iitb,dc=ac,dc=in
+uid: chandanpradhan
+
+dn: uid=rajeshpatkar,ou=People,dc=iitb,dc=ac,dc=in
+uid: rajeshpatkar
+
+dn: uid=23d0192,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0192
+
+dn: uid=204033030,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204033030
+
+dn: uid=25d0189,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d0189
+
+dn: uid=10001920,ou=People,dc=iitb,dc=ac,dc=in
+uid: 10001920
+
+dn: uid=30005652,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30005652
+
+dn: uid=23d0198,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0198
+
+dn: uid=23d0203,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0203
+
+dn: uid=swainsuresh,ou=People,dc=iitb,dc=ac,dc=in
+uid: swainsuresh
+
+dn: uid=24d0206,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0206
+
+dn: uid=24d0232,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0232
+
+dn: uid=25d0222,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d0222
+
+dn: uid=25d0192,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d0192
+
+dn: uid=manjeet.nehra,ou=People,dc=iitb,dc=ac,dc=in
+uid: manjeet.nehra
+
+dn: uid=30006131,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006131
+
+dn: uid=rajaraman,ou=People,dc=iitb,dc=ac,dc=in
+uid: rajaraman
+
+dn: uid=214360001,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214360001
+
+dn: uid=krishnaraj_k,ou=People,dc=iitb,dc=ac,dc=in
+uid: krishnaraj_k
+
+dn: uid=b_dipanwita,ou=People,dc=iitb,dc=ac,dc=in
+uid: b_dipanwita
+
+dn: uid=shiva_lingam,ou=People,dc=iitb,dc=ac,dc=in
+uid: shiva_lingam
+
+dn: uid=23d0981,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0981
+
+dn: uid=24d0979,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0979
+
+dn: uid=23d2037,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d2037
+
+dn: uid=suman_mondal,ou=People,dc=iitb,dc=ac,dc=in
+uid: suman_mondal
+
+dn: uid=b_amrita,ou=People,dc=iitb,dc=ac,dc=in
+uid: b_amrita
+
+dn: uid=satyabratabehera,ou=People,dc=iitb,dc=ac,dc=in
+uid: satyabratabehera
+
+dn: uid=chidambark,ou=People,dc=iitb,dc=ac,dc=in
+uid: chidambark
+
+dn: uid=20004193,ou=People,dc=iitb,dc=ac,dc=in
+uid: 20004193
+
+dn: uid=akashdevgan,ou=People,dc=iitb,dc=ac,dc=in
+uid: akashdevgan
+
+dn: uid=24d1235,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d1235
+
+dn: uid=30006630,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006630
+
+dn: uid=30006201,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006201
+
+dn: uid=akshaya.nikumbh,ou=People,dc=iitb,dc=ac,dc=in
+uid: akshaya.nikumbh
+
+dn: uid=22b4517,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b4517
+
+dn: uid=dchatter,ou=People,dc=iitb,dc=ac,dc=in
+uid: dchatter
+
+dn: uid=chintanp,ou=People,dc=iitb,dc=ac,dc=in
+uid: chintanp
+
+dn: uid=avik_ghosh,ou=People,dc=iitb,dc=ac,dc=in
+uid: avik_ghosh
+
+dn: uid=picardo,ou=People,dc=iitb,dc=ac,dc=in
+uid: picardo
+
+dn: uid=204026005,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204026005
+
+dn: uid=22d2017,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d2017
+
+dn: uid=24d0122,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0122
+
+dn: uid=25d2002,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d2002
+
+dn: uid=24d0242,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0242
+
+dn: uid=20004055,ou=People,dc=iitb,dc=ac,dc=in
+uid: 20004055
+
+dn: uid=22d0186,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d0186
+
+dn: uid=20003694,ou=People,dc=iitb,dc=ac,dc=in
+uid: 20003694
+
+dn: uid=sidchem,ou=People,dc=iitb,dc=ac,dc=in
+uid: sidchem
+
+dn: uid=nawazdil,ou=People,dc=iitb,dc=ac,dc=in
+uid: nawazdil
+
+dn: uid=alinathapa,ou=People,dc=iitb,dc=ac,dc=in
+uid: alinathapa
+
+dn: uid=24d0183,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0183
+
+dn: uid=pradeepkumar,ou=People,dc=iitb,dc=ac,dc=in
+uid: pradeepkumar
+
+dn: uid=gaussian16,ou=People,dc=iitb,dc=ac,dc=in
+uid: gaussian16
+
+dn: uid=anirbanpatra,ou=People,dc=iitb,dc=ac,dc=in
+uid: anirbanpatra
+
+dn: uid=174010006,ou=People,dc=iitb,dc=ac,dc=in
+uid: 174010006
+
+dn: uid=amit.gm,ou=People,dc=iitb,dc=ac,dc=in
+uid: amit.gm
+
+dn: uid=vikramank,ou=People,dc=iitb,dc=ac,dc=in
+uid: vikramank
+
+dn: uid=ali.jr,ou=People,dc=iitb,dc=ac,dc=in
+uid: ali.jr
+
+dn: uid=24d0010,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0010
+
+dn: uid=163014003,ou=People,dc=iitb,dc=ac,dc=in
+uid: 163014003
+
+dn: uid=k_bodi,ou=People,dc=iitb,dc=ac,dc=in
+uid: k_bodi
+
+dn: uid=25d2008,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d2008
+
+dn: uid=dmaiti,ou=People,dc=iitb,dc=ac,dc=in
+uid: dmaiti
+
+dn: uid=navaneet,ou=People,dc=iitb,dc=ac,dc=in
+uid: navaneet
+
+dn: uid=prabhu,ou=People,dc=iitb,dc=ac,dc=in
+uid: prabhu
+
+dn: uid=24m0810,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m0810
+
+dn: uid=24m0815,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m0815
+
+dn: uid=damani,ou=People,dc=iitb,dc=ac,dc=in
+uid: damani
+
+dn: uid=vishnuk,ou=People,dc=iitb,dc=ac,dc=in
+uid: vishnuk
+
+dn: uid=manalisaha,ou=People,dc=iitb,dc=ac,dc=in
+uid: manalisaha
+
+dn: uid=sandipan.paul,ou=People,dc=iitb,dc=ac,dc=in
+uid: sandipan.paul
+
+dn: uid=saurabhverma,ou=People,dc=iitb,dc=ac,dc=in
+uid: saurabhverma
+
+dn: uid=debolinamondal,ou=People,dc=iitb,dc=ac,dc=in
+uid: debolinamondal
+
+dn: uid=23d2055,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d2055
+
+dn: uid=24d1233,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d1233
+
+dn: uid=24d1385,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d1385
+
+dn: uid=25d1245,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d1245
+
+dn: uid=25d1383,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d1383
+
+dn: uid=30006117,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006117
+
+dn: uid=amiteshgupta,ou=People,dc=iitb,dc=ac,dc=in
+uid: amiteshgupta
+
+dn: uid=karthikl,ou=People,dc=iitb,dc=ac,dc=in
+uid: karthikl
+
+dn: uid=24m2133,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m2133
+
+dn: uid=23d1632,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d1632
+
+dn: uid=kshitij.jadhav,ou=People,dc=iitb,dc=ac,dc=in
+uid: kshitij.jadhav
+
+dn: uid=raju.singh,ou=People,dc=iitb,dc=ac,dc=in
+uid: raju.singh
+
+dn: uid=jyotiseth,ou=People,dc=iitb,dc=ac,dc=in
+uid: jyotiseth
+
+dn: uid=30006014,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006014
+
+dn: uid=24n0145,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24n0145
+
+dn: uid=sukantasaha,ou=People,dc=iitb,dc=ac,dc=in
+uid: sukantasaha
+
+dn: uid=arnab.dutta,ou=People,dc=iitb,dc=ac,dc=in
+uid: arnab.dutta
+
+dn: uid=24d1081,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d1081
+
+dn: uid=23n0321,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23n0321
+
+dn: uid=soumya.bera,ou=People,dc=iitb,dc=ac,dc=in
+uid: soumya.bera
+
+dn: uid=24d0130,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0130
+
+dn: uid=184020007,ou=People,dc=iitb,dc=ac,dc=in
+uid: 184020007
+
+dn: uid=psg,ou=People,dc=iitb,dc=ac,dc=in
+uid: psg
+
+dn: uid=30006151,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006151
+
+dn: uid=srikanthrajch,ou=People,dc=iitb,dc=ac,dc=in
+uid: srikanthrajch
+
+dn: uid=20004329,ou=People,dc=iitb,dc=ac,dc=in
+uid: 20004329
+
+dn: uid=24m0411,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m0411
+
+dn: uid=23d0187,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0187
+
+dn: uid=23d0186,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0186
+
+dn: uid=214033016,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214033016
+
+dn: uid=ravikanth,ou=People,dc=iitb,dc=ac,dc=in
+uid: ravikanth
+
+dn: uid=22d2034,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d2034
+
+dn: uid=214033026,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214033026
+
+dn: uid=30006366,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006366
+
+dn: uid=23d0215,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0215
+
+dn: uid=adutta,ou=People,dc=iitb,dc=ac,dc=in
+uid: adutta
+
+dn: uid=dibya_25,ou=People,dc=iitb,dc=ac,dc=in
+uid: dibya_25
+
+dn: uid=brijesh19,ou=People,dc=iitb,dc=ac,dc=in
+uid: brijesh19
+
+dn: uid=30006024,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006024
+
+dn: uid=23m2166,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23m2166
+
+dn: uid=ajurooj_94,ou=People,dc=iitb,dc=ac,dc=in
+uid: ajurooj_94
+
+dn: uid=20003918,ou=People,dc=iitb,dc=ac,dc=in
+uid: 20003918
+
+dn: uid=mbhushan,ou=People,dc=iitb,dc=ac,dc=in
+uid: mbhushan
+
+dn: uid=achatter,ou=People,dc=iitb,dc=ac,dc=in
+uid: achatter
+
+dn: uid=22d0145,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d0145
+
+dn: uid=23d0141,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0141
+
+dn: uid=24d1623,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d1623
+
+dn: uid=20004033,ou=People,dc=iitb,dc=ac,dc=in
+uid: 20004033
+
+dn: uid=ashutoshk,ou=People,dc=iitb,dc=ac,dc=in
+uid: ashutoshk
+
+dn: uid=194030013,ou=People,dc=iitb,dc=ac,dc=in
+uid: 194030013
+
+dn: uid=30006150,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006150
+
+dn: uid=30006141,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006141
+
+dn: uid=trirag.chowdhury,ou=People,dc=iitb,dc=ac,dc=in
+uid: trirag.chowdhury
+
+dn: uid=22d0004,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d0004
+
+dn: uid=vineethn,ou=People,dc=iitb,dc=ac,dc=in
+uid: vineethn
+
+dn: uid=194033008,ou=People,dc=iitb,dc=ac,dc=in
+uid: 194033008
+
+dn: uid=194033052,ou=People,dc=iitb,dc=ac,dc=in
+uid: 194033052
+
+dn: uid=204033011,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204033011
+
+dn: uid=214033013,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214033013
+
+dn: uid=214030013,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214030013
+
+dn: uid=214033022,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214033022
+
+dn: uid=22d0223,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d0223
+
+dn: uid=30006613,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006613
+
+dn: uid=24n0156,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24n0156
+
+dn: uid=24n0172,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24n0172
+
+dn: uid=30006652,ou=People,dc=iitb,dc=ac,dc=in
+uid: 30006652
+
+dn: uid=22b4232,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b4232
+
+dn: uid=22b1231,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b1231
+
+dn: uid=avinash.pandey,ou=People,dc=iitb,dc=ac,dc=in
+uid: avinash.pandey
+
+dn: uid=arunsindhu,ou=People,dc=iitb,dc=ac,dc=in
+uid: arunsindhu
+
+dn: uid=rajneesh.bhardwaj,ou=People,dc=iitb,dc=ac,dc=in
+uid: rajneesh.bhardwaj
+
+dn: uid=s_ramkumar,ou=People,dc=iitb,dc=ac,dc=in
+uid: s_ramkumar
+
+dn: uid=203010044,ou=People,dc=iitb,dc=ac,dc=in
+uid: 203010044
+
+dn: uid=agogulapati,ou=People,dc=iitb,dc=ac,dc=in
+uid: agogulapati
+
+dn: uid=ak.sangwan,ou=People,dc=iitb,dc=ac,dc=in
+uid: ak.sangwan
+
+dn: uid=20004521,ou=People,dc=iitb,dc=ac,dc=in
+uid: 20004521
+
+dn: uid=kartheek_minnikanti,ou=People,dc=iitb,dc=ac,dc=in
+uid: kartheek_minnikanti
+
+dn: uid=214109002,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214109002
+
+dn: uid=23d0879,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0879
+
+dn: uid=utkarsh.godwal,ou=People,dc=iitb,dc=ac,dc=in
+uid: utkarsh.godwal
+
+dn: uid=s.karagadde,ou=People,dc=iitb,dc=ac,dc=in
+uid: s.karagadde
+
+dn: uid=22b3905,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b3905
+
+dn: uid=204033024,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204033024
+
+dn: uid=22d0214,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d0214
+
+dn: uid=22d0193,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22d0193
+
+dn: uid=23d0201,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d0201
+
+dn: uid=gnareshp,ou=People,dc=iitb,dc=ac,dc=in
+uid: gnareshp
+
+dn: uid=20004609,ou=People,dc=iitb,dc=ac,dc=in
+uid: 20004609
+
+dn: uid=rakesh.20004185,ou=People,dc=iitb,dc=ac,dc=in
+uid: rakesh.20004185
+
+dn: uid=204016002,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204016002
+
+dn: uid=aditya.tr,ou=People,dc=iitb,dc=ac,dc=in
+uid: aditya.tr
+
+dn: uid=25d0011,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d0011
+
+dn: uid=10001882,ou=People,dc=iitb,dc=ac,dc=in
+uid: 10001882
+
+dn: uid=22b0452,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b0452
+
+dn: uid=ashwani12,ou=People,dc=iitb,dc=ac,dc=in
+uid: ashwani12
+
+dn: uid=214109001,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214109001
+
+dn: uid=amit.k.singh,ou=People,dc=iitb,dc=ac,dc=in
+uid: amit.k.singh
+
+dn: uid=cg.shankar,ou=People,dc=iitb,dc=ac,dc=in
+uid: cg.shankar
+
+dn: uid=benchtest,ou=People,dc=iitb,dc=ac,dc=in
+uid: benchtest
+
+dn: uid=22b3965,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b3965
+
+dn: uid=22b3915,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b3915
+
+dn: uid=214123001,ou=People,dc=iitb,dc=ac,dc=in
+uid: 214123001
+
+dn: uid=23d1068,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23d1068
+
+dn: uid=parodutta,ou=People,dc=iitb,dc=ac,dc=in
+uid: parodutta
+
+dn: uid=mainakg,ou=People,dc=iitb,dc=ac,dc=in
+uid: mainakg
+
+dn: uid=24d1082,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d1082
+
+dn: uid=sbhowal,ou=People,dc=iitb,dc=ac,dc=in
+uid: sbhowal
+
+dn: uid=22b1823,ou=People,dc=iitb,dc=ac,dc=in
+uid: 22b1823
+
+dn: uid=23b1811,ou=People,dc=iitb,dc=ac,dc=in
+uid: 23b1811
+
+dn: uid=anshuman.kumar,ou=People,dc=iitb,dc=ac,dc=in
+uid: anshuman.kumar
+
+dn: uid=k.murali,ou=People,dc=iitb,dc=ac,dc=in
+uid: k.murali
+
+dn: uid=25d0303,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d0303
+
+dn: uid=a.wuppukondur,ou=People,dc=iitb,dc=ac,dc=in
+uid: a.wuppukondur
+
+dn: uid=namrita,ou=People,dc=iitb,dc=ac,dc=in
+uid: namrita
+
+dn: uid=akg,ou=People,dc=iitb,dc=ac,dc=in
+uid: akg
+
+dn: uid=24b1003,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24b1003
+
+dn: uid=24d0373,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d0373
+
+dn: uid=suyash.awate,ou=People,dc=iitb,dc=ac,dc=in
+uid: suyash.awate
+
+dn: uid=204114003,ou=People,dc=iitb,dc=ac,dc=in
+uid: 204114003
+
+dn: uid=25d2007,ou=People,dc=iitb,dc=ac,dc=in
+uid: 25d2007
+
+dn: uid=24d2013,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d2013
+
+dn: uid=panwar,ou=People,dc=iitb,dc=ac,dc=in
+uid: panwar
+
+dn: uid=pal.jimut,ou=People,dc=iitb,dc=ac,dc=in
+uid: pal.jimut
+
+dn: uid=24d2017,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24d2017
+
+dn: uid=24m0768,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m0768
+
+dn: uid=24m2107,ou=People,dc=iitb,dc=ac,dc=in
+uid: 24m2107
+
+dn: uid=tejomay,ou=People,dc=iitb,dc=ac,dc=in
+uid: tejomay
+
