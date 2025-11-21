@@ -1382,6 +1382,19 @@ def praganak_add_to_group():
     return render_template("praganak_add_to_group.html")
 
 
+@app.route("/admin/prajna")
+def admin_prajna():
+    if not session.get("admin_logged_in"):
+        return redirect(url_for("admin_login"))
+    return render_template("prajna_admin.html")
+
+@app.route("/admin/param_rudra")
+def admin_param_rudra():
+    if not session.get("admin_logged_in"):
+        return redirect(url_for("admin_login"))
+    return render_template("param_rudra_admin.html")
+
+
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=True)

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prajna Admin</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="center-container">
+
+    <h1>Prajna (AI-ML) Management</h1>
+    <p>Select an action to perform on the Prajna server:</p>
+
+    <div class="actions-container">
+
+        <div class="action-box">
+            <h3>Create New Users</h3>
+            <a href="#">Open</a>
+        </div>
+
+        <div class="action-box">
+            <h3>Change User Password</h3>
+            <a href="#">Open</a>
+        </div>
+
+        <div class="action-box">
+            <h3>Add User to Slurm</h3>
+            <a href="#">Open</a>
+        </div>
+
+        <div class="action-box">
+            <h3>Delete Group</h3>
+            <a href="#">Open</a>
+        </div>
+
+        <div class="action-box">
+            <h3>Delete User</h3>
+            <a href="#">Open</a>
+        </div>
+
+    </div>
+
+    <a class="back-btn" href="{{ url_for('admin_dashboard') }}">Back</a>
+
+</div>
+
+</body>
+</html>

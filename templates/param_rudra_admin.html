@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PARAM Rudra Admin</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+    <div class="center-container">
+
+        <h1>PARAM Rudra – Admin Panel</h1>
+        <p>Manage PARAM Rudra submissions, users, jobs and usage insights.</p>
+
+        <div class="actions-container">
+
+            <div class="action-box">
+                <h3>Create Internal User</h3>
+                <a href="#">Open</a>
+            </div>
+
+            <div class="action-box">
+                <h3>Create Internal Group</h3>
+                <a href="#">Open</a>
+            </div>
+
+            <div class="action-box">
+                <h3>Change User Password</h3>
+                <a href="#">Open</a>
+            </div>
+
+            <div class="action-box">
+                <h3>Create External User</h3>
+                <a href="#">Open</a>
+            </div>
+
+        </div>
+
+        <a class="back-btn" href="{{ url_for('admin_dashboard') }}">⬅ Back</a>
+
+    </div>
+
+</body>
+</html>
