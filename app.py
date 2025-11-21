@@ -1098,6 +1098,290 @@ def admin_logout():
     session.clear()
     return redirect(url_for("admin_login"))
 
+@app.route("/admin/praganak")
+def admin_praganak():
+    if not session.get("admin_logged_in"):
+        return redirect(url_for("admin_login"))
+    return render_template("admin_praganak.html")
+
+import shlex
+import subprocess
+
+@app.route("/admin/praganak/create-users", methods=["GET", "POST"])
+def praganak_create_users():
+    if not session.get("admin_logged_in"):
+        return redirect(url_for("admin_login"))
+
+    if request.method == "POST":
+        import subprocess, shlex, re
+
+        # -----------------------------
+        # 1. Read form inputs
+        # -----------------------------
+        group = request.form.get("group", "").strip()
+        users_raw = request.form.get("users", "").strip()
+
+        # -----------------------------
+        # 2. Validate
+        # -----------------------------
+        if not group:
+            return render_template("action_result.html",
+                                   output="❌ Error: Group name cannot be empty.")
+
+        if not users_raw:
+            return render_template("action_result.html",
+                                   output="❌ Error: User list cannot be empty.")
+
+        # -----------------------------
+        # 3. Clean users input
+        #    Remove [, ], commas → space
+        # -----------------------------
+        cleaned = re.sub(r'[\[\],]', ' ', users_raw)  # remove symbols
+        users_list = cleaned.split()                  # split by spaces
+        users_str = " ".join(users_list)              # final cleaned string
+
+        # Example:
+        # "[testuser, testfac]" -> "testuser testfac"
+
+        # -----------------------------
+        # 4. Escape safely
+        # -----------------------------
+        safe_group = shlex.quote(group)
+        safe_users_list = [shlex.quote(u) for u in users_list]
+        safe_users_str = " ".join(safe_users_list)
+
+        # -----------------------------
+        # 5. Build SSH command
+        # -----------------------------
+        ssh_cmd = (
+            f"ssh praganak '/root/new/createUserGroup.sh {safe_group} {safe_users_str}'"
+        )
+
+        # -----------------------------
+        # 6. Execute command
+        # -----------------------------
+        try:
+            completed = subprocess.run(
+                ssh_cmd,
+                shell=True,
+                capture_output=True,
+                text=True,
+                timeout=300
+            )
+
+            output = completed.stdout
+            if completed.stderr:
+                output += "\n" + completed.stderr
+
+            if completed.returncode != 0:
+                output = f"❗ Script exited with code {completed.returncode}\n\n{output}"
+
+            return render_template("action_result.html", output=output)
+
+        except subprocess.TimeoutExpired:
+            return render_template("action_result.html",
+                                   output="⏳ Error: Command timed out.")
+
+        except Exception as e:
+            return render_template("action_result.html",
+                                   output=f"Unexpected error: {e}")
+
+    # GET request → display form
+    return render_template("praganak_create_user.html")
+
+
+@app.route("/admin/praganak/delete-user", methods=["GET", "POST"])
+def praganak_delete_user():
+    if not session.get("admin_logged_in"):
+        return redirect(url_for("admin_login"))
+
+    if request.method == "POST":
+        import subprocess, shlex
+
+        username = request.form.get("username", "").strip()
+
+        if not username:
+            return render_template("action_result.html",
+                                   output="❌ Error: Username cannot be empty.")
+
+        # Clean any commas/brackets accidentally entered
+        username = username.replace(",", " ").replace("[", "").replace("]", "")
+        username = username.split()[0]  # ensure only 1 username
+        safe_user = shlex.quote(username)
+
+        # Build SSH command
+        ssh_cmd = f"ssh praganak '/root/new/delete_user.sh {safe_user}'"
+
+        try:
+            completed = subprocess.run(
+                ssh_cmd,
+                shell=True,
+                capture_output=True,
+                text=True,
+                timeout=300
+            )
+
+            output = completed.stdout
+            if completed.stderr:
+                output += "\n" + completed.stderr
+
+            if completed.returncode != 0:
+                output = f"❗ Script exited with code {completed.returncode}\n\n{output}"
+
+            return render_template("action_result.html", output=output)
+
+        except subprocess.TimeoutExpired:
+            return render_template("action_result.html",
+                                   output="⏳ Error: Command timed out.")
+        except Exception as e:
+            return render_template("action_result.html",
+                                   output=f"Unexpected error: {e}")
+
+    return render_template("praganak_delete_user.html")
+
+@app.route("/admin/praganak/delete-group", methods=["GET", "POST"])
+def praganak_delete_group():
+    if not session.get("admin_logged_in"):
+        return redirect(url_for("admin_login"))
+
+    if request.method == "POST":
+        group = request.form.get("group", "").strip()
+
+        if not group:
+            return render_template("action_result.html",
+                                   output="Error: Group name cannot be empty.")
+
+        ssh_cmd = f"ssh praganak '/root/new/delete_group.sh \"{group}\"'"
+
+        try:
+            completed = subprocess.run(
+                ssh_cmd, shell=True, capture_output=True, text=True, timeout=60
+            )
+            output = completed.stdout + ("\n" + completed.stderr if completed.stderr else "")
+
+            return render_template("action_result.html", output=output)
+
+        except Exception as e:
+            return render_template("action_result.html", output=f"Unexpected error: {e}")
+
+    return render_template("praganak_delete_group.html")
+
+
+@app.route("/admin/praganak/change-password", methods=["GET", "POST"])
+def praganak_change_password():
+    if not session.get("admin_logged_in"):
+        return redirect(url_for("admin_login"))
+
+    if request.method == "POST":
+        import subprocess, shlex
+
+        username = request.form.get("username", "").strip()
+        newpass = request.form.get("newpass", "").strip()
+        confirm = request.form.get("confirm", "").strip()
+
+        if not username or not newpass or not confirm:
+            return render_template("action_result.html",
+                                   output="❌ Error: All fields are required.")
+
+        if newpass != confirm:
+            return render_template("action_result.html",
+                                   output="❌ Error: Passwords do not match.")
+
+        safe_username = shlex.quote(username)
+        safe_newpass = shlex.quote(newpass)
+
+        # SSH command to run the change password script on the server
+        ssh_cmd = f"ssh praganak '/root/new/change_user_passwd.sh {safe_username} {safe_newpass}'"
+
+        try:
+            completed = subprocess.run(
+                ssh_cmd,
+                shell=True,
+                capture_output=True,
+                text=True,
+                timeout=120
+            )
+
+            output = completed.stdout
+            if completed.stderr:
+                output += "\n" + completed.stderr
+
+            if completed.returncode != 0:
+                output = f"❗ Script exited with code {completed.returncode}\n\n{output}"
+
+            return render_template("action_result.html", output=output)
+
+        except subprocess.TimeoutExpired:
+            return render_template("action_result.html",
+                                   output="⏳ Error: Command timed out.")
+
+        except Exception as e:
+            return render_template("action_result.html",
+                                   output=f"Unexpected error: {e}")
+
+    # GET → show form
+    return render_template("praganak_change_password.html")
+
+
+@app.route("/admin/praganak/add-to-group", methods=["GET", "POST"])
+def praganak_add_to_group():
+    if not session.get("admin_logged_in"):
+        return redirect(url_for("admin_login"))
+
+    if request.method == "POST":
+        import subprocess, shlex, re
+
+        group = request.form.get("group", "").strip()
+        users_raw = request.form.get("users", "").strip()
+
+        if not group or not users_raw:
+            return render_template("action_result.html",
+                                   output="❌ Error: Group and Users cannot be empty.")
+
+        # Clean users input: remove [, ], commas → space
+        cleaned = re.sub(r'[\[\],]', ' ', users_raw)
+        users_list = cleaned.split()
+
+        if not users_list:
+            return render_template("action_result.html",
+                                   output="❌ Error: No valid usernames provided.")
+
+        # Escape all usernames safely
+        safe_users_list = [shlex.quote(u) for u in users_list]
+        safe_group = shlex.quote(group)
+
+        # Build SSH command with multiple usernames + group at the end
+        ssh_cmd = f"ssh praganak '/root/new/add_existing_users_to_group.sh {' '.join(safe_users_list)} {safe_group}'"
+
+        try:
+            completed = subprocess.run(
+                ssh_cmd,
+                shell=True,
+                capture_output=True,
+                text=True,
+                timeout=300
+            )
+
+            output = completed.stdout
+            if completed.stderr:
+                output += "\n" + completed.stderr
+
+            if completed.returncode != 0:
+                output = f"❗ Script exited with code {completed.returncode}\n\n{output}"
+
+            return render_template("action_result.html", output=output)
+
+        except subprocess.TimeoutExpired:
+            return render_template("action_result.html",
+                                   output="⏳ Error: Command timed out.")
+
+        except Exception as e:
+            return render_template("action_result.html",
+                                   output=f"Unexpected error: {e}")
+
+    return render_template("praganak_add_to_group.html")
+
+
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=True)

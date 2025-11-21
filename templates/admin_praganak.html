@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Praganak Admin</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="center-container">
+
+    <h11>Praganak Management</h11>
+    <p>Select an action to perform on the Pragnak server:</p>
+
+    <div class="actions-container">
+
+        <div class="action-box">
+            <h3>Create New Users</h3>
+            <a href="{{ url_for('praganak_create_users') }}">Open</a>
+        </div>
+
+        <div class="action-box">
+            <h3>Change User Password</h3>
+            <a href="{{ url_for('praganak_change_password') }}">Open</a>
+        </div>
+
+        <div class="action-box">
+            <h3>Add User to Secondary Group</h3>
+            <a href="{{ url_for('praganak_add_to_group') }}">Open</a>
+        </div>
+
+        <div class="action-box">
+            <h3>Delete Group</h3>
+            <a href="{{ url_for('praganak_delete_group') }}">Open</a>
+        </div>
+
+        <div class="action-box">
+            <h3>Delete User</h3>
+            <a href="{{ url_for('praganak_delete_user') }}">Open</a>
+        </div>
+
+    </div>
+
+    <a class="logout-btn" href="{{ url_for('admin_logout') }}">Logout</a>
+
+</div>
+
+</body>
+</html>

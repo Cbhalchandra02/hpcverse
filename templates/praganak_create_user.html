@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Users - Praganak</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="center-container">
+
+    <h8>Create New Users in Praganak</h8>
+
+    <form method="POST" class="form-box">
+
+        <label>Group Name:</label>
+        <input type="text" name="group" required>
+
+        <label>User IDs (space separated):</label>
+        <input type="text" name="users" required>
+
+        <button type="submit">Run Script</button>
+
+    </form>
+
+    <a class="back-btn" href="{{ url_for('admin_praganak') }}">Back</a>
+
+</div>
+
+</body>
+</html>

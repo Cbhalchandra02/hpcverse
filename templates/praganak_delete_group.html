@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete LDAP Group</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="center-container">
+
+    <h8>Delete LDAP Group</h8>
+
+    <form method="POST">
+        <label>Group Name (cn):</label>
+        <input type="text" name="group" placeholder="Enter group name" required>
+
+        <button type="submit">Delete Group</button>
+    </form>
+
+    <a class="back-btn" href="{{ url_for('admin_praganak') }}">Back</a>
+
+</div>
+
+</body>
+</html>

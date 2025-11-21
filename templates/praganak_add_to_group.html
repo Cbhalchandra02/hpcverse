@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Users to Secondary Group</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+<div class="center-container">
+
+    <h8>Add Users to Secondary Group</h8>
+
+    <form method="POST">
+        <label>Group Name:</label>
+        <input type="text" name="group" required>
+
+        <label>Usernames (space-separated):</label>
+        <textarea name="users" rows="2" required></textarea>
+
+        <button type="submit">Add Users</button>
+    </form>
+
+    <a class="back-btn" href="{{ url_for('admin_praganak') }}">Back</a>
+
+</div>
+
+</body>
+</html>

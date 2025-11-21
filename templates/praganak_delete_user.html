@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete User - Praganak</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="center-container">
+
+    <h8>Delete User</h8>
+
+    <form method="POST">
+        <label>Enter Username to Delete:</label>
+        <input type="text" name="username" placeholder="Enter username" required>
+
+        <button type="submit">Delete User</button>
+    </form>
+
+    <a class="back-btn" href="{{ url_for('admin_praganak') }}">Back</a>
+
+</div>
+
+</body>
+</html>
