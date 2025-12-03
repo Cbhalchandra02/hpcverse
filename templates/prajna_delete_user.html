@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete User - Prajna HPC</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="center-container">
+
+    <h1>Delete User</h1>
+
+    <!-- Flash Messages -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="flash-container">
+          {% for category, message in messages %}
+            <div class="flash-message {{ category }}">{{ message }}</div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST" class="form-box">
+
+        <label>Username to Delete:</label>
+        <input type="text" name="username" placeholder="e.g. test4" required>
+
+        <button type="submit">Delete User</button>
+
+    </form>
+
+    <a class="back-btn" href="{{ url_for('admin_prajna') }}">Back</a>
+
+</div>
+
+</body>
+</html>

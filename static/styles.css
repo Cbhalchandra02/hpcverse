@@ -1041,6 +1041,42 @@ form button:hover {
     transform: translateY(-2px);
 }
 
+.output-box {
+    background: #111;
+    color: #0f0;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 900px;
+    text-align: left;
+    font-family: monospace;
+    font-size: 14px;
+
+    white-space: pre-wrap;   /* IMPORTANT — preserves line breaks */
+    overflow-wrap: break-word; /* Break long lines */
+    word-wrap: break-word;
+    word-break: break-word;
+
+    overflow-x: hidden; /* Prevent horizontal scroll */
+    overflow-y: auto;   /* Allow vertical scroll if long */
+    max-height: 500px;  /* Fit cleanly on page */
+}
+
+.user-btn {
+        display: inline-block;
+        padding: 10px 18px;
+        background: #ff7b00;   /* Orange */
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+
+.user-btn:hover {
+        background: #cc6300;   /* Darker Orange */
+    }
+
+
 /* Responsive */
 @media (max-width: 600px) {
     .actions-container {

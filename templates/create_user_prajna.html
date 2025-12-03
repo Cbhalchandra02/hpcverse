@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create User - Prajna HPC</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="center-container">
+
+    <h1>Create New User in Prajna</h1>
+
+    <!-- Flash Messages -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="flash-container">
+          {% for category, message in messages %}
+            <div class="flash-message {{ category }}">{{ message }}</div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST" class="form-box">
+
+        <label>Username:</label>
+        <input type="text" name="username" required>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname" required>
+
+        <label>Group Name:</label>
+        <input type="text" name="groupname" required>
+
+        <button type="submit">Create User</button>
+
+    </form>
+
+    <a class="back-btn" href="{{ url_for('admin_prajna') }}">Back</a>
+
+</div>
+
+</body>
+</html>

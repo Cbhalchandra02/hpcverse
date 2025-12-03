@@ -1394,6 +1394,150 @@ def admin_param_rudra():
         return redirect(url_for("admin_login"))
     return render_template("param_rudra_admin.html")
 
+from flask import render_template, request, redirect, url_for, flash
+import subprocess
+
+@app.route('/prajna/create_user', methods=['GET', 'POST'])
+def prajna_create_user():
+    if request.method == 'POST':
+        usernames = request.form['username']
+        fullnames = request.form['fullname']
+        groupname = request.form['groupname']
+
+        # Convert comma-separated values into lists
+        user_list = [u.strip() for u in usernames.split(",")]
+        name_list = [n.strip() for n in fullnames.split(",")]
+
+        if len(user_list) != len(name_list):
+            return render_template("action_result.html",
+                                   output="<h2>Error!</h2><br>Username count and Fullname count do not match!")
+
+        all_output = ""
+
+        for username, fullname in zip(user_list, name_list):
+            try:
+                cmd = f"ssh prajna 'cd /root/test && bash add_user_next_uid.sh {username} \"{fullname}\" {groupname}'"
+                result = subprocess.check_output(cmd, shell=True, stderr=subprocess.STDOUT, text=True)
+
+                all_output += f"<h3>✔ User: {username} created successfully</h3><br>"
+                all_output += result.replace("\n", "<br>") + "<br><hr>"
+
+            except subprocess.CalledProcessError as e:
+                all_output += f"<h3>❌ Error creating user: {username}</h3><br>"
+                all_output += e.output.replace("\n", "<br>") + "<br><hr>"
+
+            except Exception as e:
+                all_output += f"<h3>❌ Unexpected error for {username}</h3><br>{str(e)}<br><hr>"
+
+        return render_template("action_result.html", output=all_output)
+
+    return render_template('create_user_prajna.html')
+
+
+@app.route('/prajna/change_password', methods=['GET', 'POST'])
+def prajna_change_password():
+    if request.method == 'POST':
+        username = request.form['username']
+        new_pass = request.form['new_password']
+        confirm_pass = request.form['confirm_password']
+
+        if new_pass != confirm_pass:
+            output = "<h2>Error:</h2>Passwords do not match!"
+            return render_template("action_result.html", output=output)
+
+        # SSH to prajna and run script
+        cmd = (
+            f"ssh prajna 'cd /root/test && "
+            f"bash change_user_password.sh \"{username}\" \"{new_pass}\"'"
+        )
+
+        try:
+            result = subprocess.check_output(cmd, shell=True,
+                                             stderr=subprocess.STDOUT,
+                                             text=True)
+            output = f"<h2>Password Change Result:</h2><br>{result.replace(chr(10), '<br>')}"
+
+        except subprocess.CalledProcessError as e:
+            output = f"<h2>Error changing password!</h2><br>{e.output.replace(chr(10), '<br>')}"
+
+        except Exception as e:
+            output = f"<h2>Unexpected error occurred:</h2><br>{str(e)}"
+
+        # Render output in a separate page
+        return render_template("action_result.html", output=output)
+
+    return render_template('prajna_change_password.html')
+
+
+@app.route('/prajna/delete_group', methods=['GET', 'POST'])
+def prajna_delete_group():
+    if request.method == 'POST':
+        group_name = request.form['group_name']
+
+        if not group_name:
+            flash("Group name cannot be empty!", "danger")
+            return redirect(url_for('prajna_delete_group'))
+
+        # Command to run script on Prajna
+        cmd = (
+            f"ssh prajna 'cd /root/test && "
+            f"bash delete_group.sh \"{group_name}\"'"
+        )
+
+        try:
+            result = subprocess.check_output(
+                cmd, shell=True,
+                stderr=subprocess.STDOUT,
+                text=True
+            )
+            return render_template(
+                "action_result.html",
+                title="Delete Group Result",
+                output=result.replace("\n", "<br>")
+            )
+
+        except subprocess.CalledProcessError as e:
+            return render_template(
+                "action_result.html",
+                title="Delete Group Error",
+                output=e.output.replace("\n", "<br>")
+            )
+
+    return render_template('prajna_delete_group.html')
+
+
+@app.route('/prajna/delete_user', methods=['GET', 'POST'])
+def prajna_delete_user():
+    if request.method == 'POST':
+        username = request.form['username']
+
+        cmd = f"ssh prajna 'cd /root/test && bash delete_user.sh \"{username}\"'"
+
+        try:
+            result = subprocess.check_output(cmd, shell=True,
+                                             stderr=subprocess.STDOUT,
+                                             text=True)
+
+            return render_template(
+                "action_result.html",
+                title="Delete User Output",
+                output=result.replace("\n", "<br>"),
+                back_url=url_for('prajna_delete_user')
+            )
+
+        except subprocess.CalledProcessError as e:
+            return render_template(
+                "action_result.html",
+                title="Delete User Error",
+                output=e.output.replace("\n", "<br>"),
+                back_url=url_for('prajna_delete_user')
+            )
+
+    return render_template("prajna_delete_user.html")
+
+@app.route('/user_dashboard')
+def user_dashboard():
+    return render_template('user_dashboard.html')
 
 
 if __name__ == '__main__':

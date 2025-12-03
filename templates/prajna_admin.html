@@ -9,34 +9,34 @@
 
 <div class="center-container">
 
-    <h1>Prajna (AI-ML) Management</h1>
+    <h1>Prajna (AI-ML) Admin Portal</h1>
     <p>Select an action to perform on the Prajna server:</p>
 
     <div class="actions-container">
 
         <div class="action-box">
             <h3>Create New Users</h3>
-            <a href="#">Open</a>
+            <a href="{{ url_for('prajna_create_user') }}">Open</a>
         </div>
 
         <div class="action-box">
             <h3>Change User Password</h3>
-            <a href="#">Open</a>
+            <a href="{{ url_for('prajna_change_password') }}">Open</a>
         </div>
 
-        <div class="action-box">
+        <!-- <div class="action-box">
             <h3>Add User to Slurm</h3>
             <a href="#">Open</a>
-        </div>
+        </div> -->
 
         <div class="action-box">
             <h3>Delete Group</h3>
-            <a href="#">Open</a>
+            <a href="{{ url_for('prajna_delete_group') }}">Open</a>
         </div>
 
         <div class="action-box">
             <h3>Delete User</h3>
-            <a href="#">Open</a>
+            <a href="{{ url_for('prajna_delete_user') }}">Open</a>
         </div>
 
     </div>
