@@ -1,0 +1,5 @@
+passwd for iitbadmin
+IITbadmin123!@#
+
+root passwd for iitbadmin
+T4rget$7Vox9q

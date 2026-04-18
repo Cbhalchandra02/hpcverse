@@ -1,77 +1,89 @@
 import mysql.connector
 
-# Function to read qstat output from local file
-def fetch_qstat_output(file_path="/home/admin/hpc_utility_site/param_qstat/qstat_data.txt"):
+FILE_PATH = "/home/admin/hpc_utility_site/param_qstat/qstat_data.txt"
+
+
+def fetch_qstat_output(file_path=FILE_PATH):
     try:
         with open(file_path, "r") as f:
-            data = f.read()
-        print("Read qstat output from file successfully.")
-        return data
+            lines = f.readlines()
+
+        print("Read qstat file successfully.")
+        return lines
+
     except FileNotFoundError:
         print(f"Error: File {file_path} not found.")
-        return ""
+        return []
 
-# Function to parse and insert into MariaDB
-def parse_and_store_data(qstat_output):
-    lines = qstat_output.strip().splitlines()
 
-    # skip header/separator lines
-    data_lines = []
-    start = False
-    for line in lines:
-        if line.startswith("-"):  # start after separator
-            start = True
-            continue
-        if start and line.strip():
-            if line.strip().startswith("-----"):  # stop at footer if any
-                break
-            data_lines.append(line)
-
+def parse_and_store_data(lines):
     try:
-        # Connect to MariaDB
         conn = mysql.connector.connect(
             host="localhost",
             user="root",
-            password="021003",   # update if needed
+            password="021003",
             database="nsm_qstat"
         )
         cursor = conn.cursor()
 
-        # Clear old data
+        # clear old data
         cursor.execute("DELETE FROM qstat_data")
 
-        # Parse each queue line
-        for line in data_lines:
-            parts = line.split()
+        data_started = False
 
-            # Expect format: Queue  Que  Run  Hld  Tot
-            queue = parts[0]
-            que   = int(parts[1])
-            run   = int(parts[2])
-            hld   = int(parts[3])
-            tot   = int(parts[4])
+        for line in lines:
+            line = line.strip()
 
-            cursor.execute('''
-                INSERT INTO qstat_data (Queue, Que, Run, Hld, Tot)
-                VALUES (%s, %s, %s, %s, %s)
-            ''', (queue, que, run, hld, tot))
+            # skip header
+            if line.startswith("Queue"):
+                data_started = True
+                continue
 
-            print(f"Inserting data: Queue={queue}, Que={que}, Run={run}, Hld={hld}, Tot={tot}")
+            if line.startswith("----") or not line:
+                continue
+
+            if data_started:
+                parts = line.split()
+
+                if len(parts) != 5:
+                    continue
+
+                queue = parts[0]
+                que = int(parts[1])
+                run = int(parts[2])
+                hld = int(parts[3])
+                tot = int(parts[4])
+
+                cursor.execute("""
+                    INSERT INTO qstat_data (Queue, Que, Run, Hld, Tot)
+                    VALUES (%s, %s, %s, %s, %s)
+                """, (queue, que, run, hld, tot))
+
+                print(f"Inserted: {queue} | Que={que} Run={run} Tot={tot}")
 
         conn.commit()
-        print("Data inserted successfully.")
+        print("All data inserted successfully.")
 
     except mysql.connector.Error as e:
-        print(f"Database error: {e}")
+        print("Database error:", e)
+
     finally:
-        if conn.is_connected():
-            cursor.close()
-            conn.close()
+        try:
+            if conn.is_connected():
+                cursor.close()
+                conn.close()
+        except:
+            pass
+
 
 def main():
-    qstat_output = fetch_qstat_output("/home/admin/hpc_utility_site/param_qstat/qstat_data.txt")
-    if qstat_output:
-        parse_and_store_data(qstat_output)
+    lines = fetch_qstat_output()
+    if lines:
+        parse_and_store_data(lines)
+
 
 if __name__ == "__main__":
     main()
+
+
+    

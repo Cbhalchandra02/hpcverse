@@ -69,7 +69,7 @@ def get_data_from_db(database_name, table_name):
     hld_values = []
 
     for row in data:
-        queue.append(row['Queue'])
+        queue.append(row['Que'])
         que_values.append(row['Que'])
         run_values.append(row['Run'])
         hld_values.append(row['Hld'])
@@ -357,7 +357,7 @@ def index():
 
     prg_queues, prg_que_values, prg_run_values, prg_hld_values = get_data_from_db('prg_qstat', 'qstat_data')
 
-    pj_queues, pj_que_values, pj_run_values, pj_hld_values = get_data_from_db('pj_qstat', 'qstat_data')
+    pj_queues, pj_que_values, pj_run_values, pj_hld_values = get_data_from_db('pj_qstat', 'slurm_partition_stats')
 
     nsm_queues, nsm_que_values, nsm_run_values, nsm_hld_values = get_data_from_db('nsm_qstat', 'qstat_data')
 
@@ -936,7 +936,7 @@ def prajna():
     prj_gpu_data = get_group_data('prajna_db', 'gpu_logs', is_cpu=False)
 
     # Fetch total running jobs for Prajna (from pj_qstat)
-    prj_total_jobs = get_total_running_jobs('pj_qstat', 'qstat_data')
+    prj_total_jobs = get_total_running_jobs('pj_qstat', 'slurm_partition_stats')
 
     # Create charts from the fetched data
     chart_prajna_cpu = create_single_bar_chart(
@@ -979,7 +979,7 @@ def param_rudra():
     param_cpu_data = get_group_data('param_db', 'cpu_logs', is_cpu=True)
     param_gpu_data = get_group_data('param_db', 'gpu_logs', is_cpu=False)
 
-    # Fetch total running jobs for Prajna (from pj_qstat)
+    # Fetch total running jobs for Prajna (from nsm_qstat)
     param_total_jobs = get_total_running_jobs('nsm_qstat', 'qstat_data')
 
     # Create charts from the fetched data

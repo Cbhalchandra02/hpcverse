@@ -1,77 +1,84 @@
 import mysql.connector
+import subprocess
+from datetime import datetime
 
-# Function to read qstat output from local file
-def fetch_qstat_output(file_path="/home/admin/hpc_utility_site/prajna_qstat/qstat_data.txt"):
+# Fetch SLURM data
+def fetch_slurm_data():
     try:
-        with open(file_path, "r") as f:
-            data = f.read()
-        print("Read qstat output from file successfully.")
-        return data
-    except FileNotFoundError:
-        print(f"Error: File {file_path} not found.")
-        return ""
+        ssh_cmd = [
+            "/usr/bin/ssh",
+            "root@prajna.iitb.ac.in",
+            "/opt/slurm/bin/squeue -h -o '%P %T'"
+        ]
 
-# Function to parse and insert into MariaDB
-def parse_and_store_data(qstat_output):
-    lines = qstat_output.strip().splitlines()
+        output = subprocess.check_output(ssh_cmd, text=True)
 
-    # skip header/separator lines
-    data_lines = []
-    start = False
-    for line in lines:
-        if line.startswith("-"):  # start after separator
-            start = True
-            continue
-        if start and line.strip():
-            if line.strip().startswith("-----"):  # stop at footer if any
-                break
-            data_lines.append(line)
+        stats = {}
 
+        for line in output.strip().splitlines():
+            part, state = line.split()
+
+            if part not in stats:
+                stats[part] = {"RUNNING": 0, "PENDING": 0}
+
+            if state == "RUNNING":
+                stats[part]["RUNNING"] += 1
+            elif state == "PENDING":
+                stats[part]["PENDING"] += 1
+
+        return stats
+
+    except subprocess.CalledProcessError as e:
+        print("Error fetching SLURM data:", e)
+        return {}
+
+
+# Store in MariaDB
+def store_slurm_data(stats):
     try:
-        # Connect to MariaDB
         conn = mysql.connector.connect(
             host="localhost",
             user="root",
-            password="021003",   # update if needed
+            password="021003",
             database="pj_qstat"
         )
         cursor = conn.cursor()
 
         # Clear old data
-        cursor.execute("DELETE FROM qstat_data")
+        cursor.execute("TRUNCATE TABLE slurm_partition_stats")
 
-        # Parse each queue line
-        for line in data_lines:
-            parts = line.split()
+        timestamp = datetime.now()
 
-            # Expect format: Queue  Que  Run  Hld  Tot
-            queue = parts[0]
-            que   = int(parts[1])
-            run   = int(parts[2])
-            hld   = int(parts[3])
-            tot   = int(parts[4])
+        for partition, values in stats.items():
+            run = values["RUNNING"]
+            hld = values["PENDING"]
 
-            cursor.execute('''
-                INSERT INTO qstat_data (Queue, Que, Run, Hld, Tot)
-                VALUES (%s, %s, %s, %s, %s)
-            ''', (queue, que, run, hld, tot))
+            cursor.execute("""
+                INSERT INTO slurm_partition_stats 
+                (Que, Run, Hld, timestamp)
+                VALUES (%s, %s, %s, %s)
+            """, (partition, run, hld, timestamp))
 
-            print(f"Inserting data: Queue={queue}, Que={que}, Run={run}, Hld={hld}, Tot={tot}")
+            print(f"Inserted: {partition} | RUN={run} | PEND={hld}")
 
         conn.commit()
-        print("Data inserted successfully.")
+        print("All data inserted successfully.")
 
     except mysql.connector.Error as e:
-        print(f"Database error: {e}")
+        print("Database error:", e)
+
     finally:
         if conn.is_connected():
             cursor.close()
             conn.close()
 
+
+# Main
 def main():
-    qstat_output = fetch_qstat_output("/home/admin/hpc_utility_site/prajna_qstat/qstat_data.txt")
-    if qstat_output:
-        parse_and_store_data(qstat_output)
+    stats = fetch_slurm_data()
+    if stats:
+        store_slurm_data(stats)
+
 
 if __name__ == "__main__":
     main()
