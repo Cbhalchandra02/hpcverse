@@ -69,7 +69,7 @@ def get_data_from_db(database_name, table_name):
     hld_values = []
 
     for row in data:
-        queue.append(row['Que'])
+        queue.append(row['Queue'])
         que_values.append(row['Que'])
         run_values.append(row['Run'])
         hld_values.append(row['Hld'])

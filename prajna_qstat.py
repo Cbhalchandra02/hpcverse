@@ -35,6 +35,9 @@ def fetch_slurm_data():
 
 # Store in MariaDB
 def store_slurm_data(stats):
+    conn = None
+    cursor = None
+
     try:
         conn = mysql.connector.connect(
             host="localhost",
@@ -47,19 +50,19 @@ def store_slurm_data(stats):
         # Clear old data
         cursor.execute("TRUNCATE TABLE slurm_partition_stats")
 
-        timestamp = datetime.now()
-
-        for partition, values in stats.items():
+        for queue, values in stats.items():
+            que = values["PENDING"]
             run = values["RUNNING"]
-            hld = values["PENDING"]
+            hld = 0  # you don't have HOLD state in your fetch logic
+            tot = que + run + hld
 
             cursor.execute("""
                 INSERT INTO slurm_partition_stats 
-                (Que, Run, Hld, timestamp)
-                VALUES (%s, %s, %s, %s)
-            """, (partition, run, hld, timestamp))
+                (Queue, Que, Run, Hld, Tot)
+                VALUES (%s, %s, %s, %s, %s)
+            """, (queue, que, run, hld, tot))
 
-            print(f"Inserted: {partition} | RUN={run} | PEND={hld}")
+            print(f"Inserted: {queue} | QUE={que} RUN={run}")
 
         conn.commit()
         print("All data inserted successfully.")
@@ -68,8 +71,9 @@ def store_slurm_data(stats):
         print("Database error:", e)
 
     finally:
-        if conn.is_connected():
+        if cursor:
             cursor.close()
+        if conn and conn.is_connected():
             conn.close()
 
 
